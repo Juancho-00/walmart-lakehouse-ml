@@ -1,7 +1,7 @@
 [project]
 name = "walmart-lakehouse-ml"
 version = "0.1.0"
-description = "Add your description here"
+description = "Pipeline End-To-End con Airflow, dbt y Databricks + ML"
 readme = "README.md"
 authors = [
     { name = "Juancho-00", email = "juanpakinterorv@gmail.com" }
