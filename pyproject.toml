@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Pipeline End-To-End con Airflow, dbt y Databricks + ML"
 readme = "README.md"
 authors = [
-    { name = "Juancho-00", email = "juanpakinterorv@gmail.com" }
+    { name = "Juancho-00", email = "281286044+Juancho-00@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [

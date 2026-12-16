@@ -40,3 +40,7 @@ data/                 datos locales (ignorado por git)
 uv sync
 Copy-Item .env.example .env   # luego rellena tus credenciales en .env
 ```
+
+## Licencia
+
+Este proyecto está bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
