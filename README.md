@@ -31,6 +31,7 @@ data/                 datos locales (ignorado por git)
 - [ ] 2. dbt Silver
 - [ ] 3. dbt Gold
 - [ ] 4. Orquestación con Airflow
+- [ ] 4b. Ingesta de reseñas desde AWS S3
 - [ ] 5. ML + MLflow
 - [ ] 6. README final, LinkedIn y portafolio
 
