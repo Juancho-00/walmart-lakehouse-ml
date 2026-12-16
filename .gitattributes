@@ -1,0 +1,15 @@
+# Normaliza finales de línea en el repo (ver Fase 0).
+# Regla general: Git detecta qué es texto y lo guarda/extrae con LF,
+# para que los scripts funcionen igual en Windows y dentro de Docker (Linux).
+* text=auto eol=lf
+
+# Excepciones: scripts que solo se ejecutan en Windows necesitan CRLF.
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binarios: Git nunca debe convertirlos ni intentar mostrar su diff.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.parquet binary
