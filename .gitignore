@@ -19,8 +19,8 @@ wheels/
 .aws/
 credentials
 
-# Datos locales
-data/
+# Datos locales (ingestion/data/ sí se versiona: CSV estáticos del sistema origen)
+!ingestion/data/
 
 # Python (herramientas)
 *.pyd
