@@ -34,106 +34,121 @@
 
 # COMMAND ----------
 
-# Obtener la marca de agua con ventana de relectura
+# Configuración
 
-tabla = "stores"
-ventana_min = 5 # Ventana de seguridad en minutos
-
-marca_agua = spark.sql(f"""
-    SELECT COALESCE(MAX(ultima_marca_agua), TIMESTAMP_NTZ '1900-01-01')
-           - INTERVAL {ventana_min} MINUTES AS marca_agua
-    FROM walmart.bronze._control_ingesta
-    WHERE tabla_origen = '{tabla}' AND estado = 'OK'
-""").first()["marca_agua"]
-
-print(f"Marca de agua para {tabla}: {marca_agua}")
-
-# COMMAND ----------
-
-# Lectura JDBC con pushdown desde Neon
-# Credenciales desde Databricks Secrets
-NEON_HOST = dbutils.secrets.get(scope="neon", key="host")
-jdbc_url = f"jdbc:postgresql://{NEON_HOST}:5432/walmart_source?sslmode=require"
-user = dbutils.secrets.get(scope="neon", key="user")
-password = dbutils.secrets.get(scope="neon", key="password")
-
-# Consulta con filtro pushdown
-query_neon = f"SELECT * FROM public.{tabla} WHERE updated_timestamp >= '{marca_agua}'"
-
-# Lectura
-df = (
-    spark.read.format("jdbc")
-    .option("url", jdbc_url)
-    .option("query", query_neon)
-    .option("user", user)
-    .option("password", password)
-    .option("preferTimestampNTZ", "true")
-    .load()
-)
-
-# Esquema
-df.printSchema()
-
-# COMMAND ----------
-
-# Auditoría
 import uuid
 from pyspark.sql import functions as F
 
-batch_id = str(uuid.uuid4())
+# Orden por legibilidad: dimensiones primero, luego hechos
+TABLAS = ["stores", "products", "customers", "employees", "orders", "order_items"]
+VENTANA_MIN = 5  # minutos de relectura para transacciones en vuelo
+ESQUEMA_BRONZE = "walmart.bronze"
+TABLA_CONTROL = f"{ESQUEMA_BRONZE}._control_ingesta"
 
-df_bronze = (
-    df.withColumn("_ingested_at", F.current_timestamp())
-      .withColumn("_source_table", F.lit(tabla))
-      .withColumn("_batch_id", F.lit(batch_id))
-)
-print(f"Batch ID: {batch_id}")
+# Conexión a Neon (se lee una sola vez, no por tabla)
+NEON_HOST = dbutils.secrets.get(scope="neon", key="host")
+JDBC_URL = f"jdbc:postgresql://{NEON_HOST}:5432/walmart_source?sslmode=require"
+JDBC_USER = dbutils.secrets.get(scope="neon", key="user")
+JDBC_PASSWORD = dbutils.secrets.get(scope="neon", key="password")
 
 # COMMAND ----------
 
-tabla_destino = f"walmart.bronze.{tabla}"
-tabla_control = "walmart.bronze._control_ingesta"
+# Funciones
 
-try:
-    # 1) Escribir en Bronze
-    (
-        df_bronze.write
-        .format("delta")
-        .mode("append")
-        .option("mergeSchema", "true")
-        .saveAsTable(tabla_destino)
-    )
+def obtener_marca_agua(tabla: str, ventana_min: int = 0):
+    """MAX(ultima_marca_agua) OK de la tabla, menos la ventana. 1900-01-01 si no hay historial."""
+    return spark.sql(f"""
+        SELECT COALESCE(MAX(ultima_marca_agua), TIMESTAMP_NTZ '1900-01-01')
+               - INTERVAL {ventana_min} MINUTES AS marca_agua
+        FROM {TABLA_CONTROL}
+        WHERE tabla_origen = '{tabla}' AND estado = 'OK'
+    """).first()["marca_agua"]
 
-    # 2) Métricas desde Delta
-    m = spark.sql(f"""
-        SELECT COUNT(*) AS filas, MAX(updated_timestamp) AS nueva_marca
-        FROM {tabla_destino}
-        WHERE _batch_id = '{batch_id}'
-    """).first()
-    filas_ingresadas, nueva_marca_agua = m["filas"], m["nueva_marca"]
 
-    # 3) Lote vacío: conservar la última marca OK real (sin ventana)
-    if nueva_marca_agua is None:
-        nueva_marca_agua = spark.sql(f"""
-            SELECT COALESCE(MAX(ultima_marca_agua), TIMESTAMP_NTZ '1900-01-01')
-            FROM {tabla_control}
-            WHERE tabla_origen = '{tabla}' AND estado = 'OK'
-        """).first()[0]
-
-    # 4) Registrar OK (siempre DESPUÉS de escribir)
+def registrar_control(tabla: str, marca_agua, filas, estado: str) -> None:
+    """Inserta una fila en el log de control. None se guarda como NULL."""
+    marca_sql = f"TIMESTAMP_NTZ '{marca_agua}'" if marca_agua is not None else "NULL"
+    filas_sql = str(filas) if filas is not None else "NULL"
     spark.sql(f"""
-        INSERT INTO {tabla_control}
+        INSERT INTO {TABLA_CONTROL}
             (tabla_origen, ultima_marca_agua, ultima_ejecucion, filas_ingresadas, estado)
-        VALUES ('{tabla}', TIMESTAMP_NTZ '{nueva_marca_agua}',
-                current_timestamp(), {filas_ingresadas}, 'OK')
+        VALUES ('{tabla}', {marca_sql}, current_timestamp(), {filas_sql}, '{estado}')
     """)
-    print(f"OK {tabla}: {filas_ingresadas:,} filas | marca de agua: {nueva_marca_agua}")
 
-except Exception as e:
-    print(f"Error en la ingesta de {tabla}: {e}")
-    spark.sql(f"""
-        INSERT INTO {tabla_control}
-            (tabla_origen, ultima_marca_agua, ultima_ejecucion, filas_ingresadas, estado)
-        VALUES ('{tabla}', NULL, current_timestamp(), NULL, 'FALLIDO')
-    """)
-    raise
+
+def ingestar_tabla(tabla: str) -> dict:
+    """Ingesta incremental Neon → Bronze de una tabla. Nunca lanza excepción: devuelve el resultado."""
+    tabla_destino = f"{ESQUEMA_BRONZE}.{tabla}"
+    batch_id = str(uuid.uuid4())
+
+    try:
+        # 1) Marca de agua con ventana
+        marca_agua = obtener_marca_agua(tabla, VENTANA_MIN)
+
+        # 2) Lectura JDBC con pushdown
+        query_neon = f"SELECT * FROM public.{tabla} WHERE updated_timestamp >= '{marca_agua}'"
+        df = (
+            spark.read.format("jdbc")
+            .option("url", JDBC_URL)
+            .option("query", query_neon)
+            .option("user", JDBC_USER)
+            .option("password", JDBC_PASSWORD)
+            .option("preferTimestampNTZ", "true")
+            .load()
+        )
+
+        # 3) Columnas de auditoría
+        df_bronze = (
+            df.withColumn("_ingested_at", F.current_timestamp())
+              .withColumn("_source_table", F.lit(tabla))
+              .withColumn("_batch_id", F.lit(batch_id))
+        )
+
+        # 4) Escritura en Bronze
+        (
+            df_bronze.write
+            .format("delta")
+            .mode("append")
+            .option("mergeSchema", "true")
+            .saveAsTable(tabla_destino)
+        )
+
+        # 5) Métricas desde Delta (no vuelve a leer Neon)
+        m = spark.sql(f"""
+            SELECT COUNT(*) AS filas, MAX(updated_timestamp) AS nueva_marca
+            FROM {tabla_destino}
+            WHERE _batch_id = '{batch_id}'
+        """).first()
+        filas, nueva_marca = m["filas"], m["nueva_marca"]
+
+        # 6) Lote vacío: conservar la última marca OK real (sin ventana)
+        if nueva_marca is None:
+            nueva_marca = obtener_marca_agua(tabla, 0)
+
+        # 7) Registrar OK (siempre DESPUÉS de escribir)
+        registrar_control(tabla, nueva_marca, filas, "OK")
+        print(f"OK       {tabla:<12} {filas:>8,} filas | marca de agua: {nueva_marca}")
+        return {"tabla": tabla, "estado": "OK", "filas": filas,
+                "marca_agua": str(nueva_marca), "error": None}
+
+    except Exception as e:
+        print(f"FALLIDO  {tabla:<12} {e}")
+        try:
+            registrar_control(tabla, None, None, "FALLIDO")
+        except Exception as e_ctrl:
+            print(f"   No se pudo registrar FALLIDO en control: {e_ctrl}")
+        return {"tabla": tabla, "estado": "FALLIDO", "filas": None,
+                "marca_agua": None, "error": str(e)[:500]}
+
+# COMMAND ----------
+
+resultados = [ingestar_tabla(t) for t in TABLAS]
+
+display(spark.createDataFrame(
+    resultados,
+    schema="tabla string, estado string, filas long, marca_agua string, error string",
+))
+
+fallidas = [r["tabla"] for r in resultados if r["estado"] == "FALLIDO"]
+if fallidas:
+    raise RuntimeError(f"Ingesta Bronze con fallos en: {', '.join(fallidas)}")
