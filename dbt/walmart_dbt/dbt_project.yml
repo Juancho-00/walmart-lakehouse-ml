@@ -32,4 +32,5 @@ clean-targets:         # directories to be removed by `dbt clean`
 models:
   walmart_dbt:
     silver:
+      +schema: silver
       +materialized: view
