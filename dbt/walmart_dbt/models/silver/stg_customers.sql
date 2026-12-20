@@ -1,6 +1,5 @@
 {{ config(
-    unique_key='customer_id',
-    post_hook="delete from {{ this }} where is_active = false"
+    unique_key='customer_id'
 ) }}
 
 with fuente as (
@@ -21,9 +20,7 @@ limpio as (
         nullif(trim(city), '')                   as city,
         nullif(trim(province), '')               as province,
         nullif(trim(country), '')                as country,
-        cast(is_active as boolean)               as is_active,
-        -- si en Bronze es texto, cambia la línea de arriba por algo como:
-        -- case upper(trim(is_active)) when 'Y' then true when 'N' then false end as is_active,
+        case upper(trim(is_active)) when 'Y' then true when 'N' then false end as is_active,
         cast(created_timestamp as timestamp_ntz) as created_timestamp,
         cast(updated_timestamp as timestamp_ntz) as updated_timestamp,
         _ingested_at,
