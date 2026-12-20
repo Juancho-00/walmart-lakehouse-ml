@@ -33,4 +33,5 @@ models:
   walmart_dbt:
     silver:
       +schema: silver
-      +materialized: view
+      +materialized: incremental
+      +incremental_strategy: merge
