@@ -1,37 +1,38 @@
-{{
-    config(
-        unique_key='store_id'
-    )
-}}
+{{ config(
+    unique_key='store_id'
+) }}
 
 with fuente as (
+    select *
+    from {{ source('bronze', 'stores') }}
+    {% if is_incremental() %}
+        where _ingested_at > (select max(_ingested_at) from {{ this }})
+    {% endif %}
+),
+
+limpio as (
     select
-        cast(store_id as bigint) as store_id,
-        nullif(trim(store_name), '') as store_name,
-        nullif(trim(city), '') as city,
-        nullif(trim(province), '') as province,
-        nullif(trim(country), '') as country,
+        cast(store_id as bigint)                 as store_id,
+        nullif(trim(store_name), '')             as store_name,
+        nullif(trim(city), '')                   as city,
+        nullif(trim(province), '')               as province,
+        nullif(trim(country), '')                as country,
+        case upper(trim(is_active)) when 'Y' then true when 'N' then false end as is_active,
         cast(created_timestamp as timestamp_ntz) as created_timestamp,
         cast(updated_timestamp as timestamp_ntz) as updated_timestamp,
-        case
-            when upper(trim(is_active)) in ('Y', '1', 'T') then true
-            when upper(trim(is_active)) in ('N', '0', 'F') then false
-            else null
-        end as is_active,
-        cast(_ingested_at as timestamp) as _ingested_at,
-        cast(_source_table as string) as _source_table,
-        cast(_batch_id as string) as _batch_id
-    from {{ source('bronze', 'stores') }}
+        _ingested_at,
+        _batch_id
+    from fuente
     where store_id is not null
+),
 
-    {% if is_incremental() %}
-        and _ingested_at > (select max(_ingested_at) from {{ this }})
-    {% endif %}
+dedup as (
+    select *
+    from limpio
+    qualify row_number() over (
+        partition by store_id
+        order by updated_timestamp desc, _ingested_at desc, _batch_id desc
+    ) = 1
 )
 
-select *
-from fuente
-qualify row_number() over (
-    partition by store_id
-    order by updated_timestamp desc, _ingested_at desc, _batch_id desc
-) = 1
+select * from dedup
