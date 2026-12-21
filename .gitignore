@@ -30,12 +30,6 @@ credentials
 # Jupyter
 .ipynb_checkpoints/
 
-# dbt
-dbt/**/target/
-dbt/**/dbt_packages/
-dbt/**/logs/
-.user.yml
-
 # Airflow
 airflow/logs/
 airflow/plugins/__pycache__/
@@ -51,3 +45,11 @@ mlartifacts/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# dbt
+dbt/walmart_dbt/target/
+dbt/walmart_dbt/dbt_packages/
+dbt/walmart_dbt/logs/
+dbt/walmart_dbt/.env
+dbt/walmart_dbt/.user.yml
+dbt/walmart_dbt/profiles.yml
