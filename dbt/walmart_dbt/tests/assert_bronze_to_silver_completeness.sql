@@ -11,7 +11,7 @@ with comparacion as (
 {% for t in tablas %}
     select
         '{{ t.bronze }}' as tabla,
-        (select count(distinct {{ t.pk }}) from {{ source('walmart_bronze', t.bronze) }}) as bronze_distinct_pks,
+        (select count(distinct {{ t.pk }}) from {{ source('bronze', t.bronze) }}) as bronze_distinct_pks,
         (select count(distinct {{ t.pk }}) from {{ ref(t.silver) }}) as silver_distinct_pks
     {% if not loop.last %}union all{% endif %}
 {% endfor %}
