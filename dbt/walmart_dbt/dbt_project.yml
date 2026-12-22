@@ -28,3 +28,13 @@ models:
       +materialized: table
       ephemeral:
         +materialized: ephemeral
+
+# Snapshots
+snapshots:
+  walmart_dbt:
+    +schema: gold
+    +strategy: timestamp
+    +updated_at: updated_timestamp
+    +dbt_valid_to_current: "cast('9999-12-31' as timestamp_ntz)"
+    +hard_deletes: ignore
+
