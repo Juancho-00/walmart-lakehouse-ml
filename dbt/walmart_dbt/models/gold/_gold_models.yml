@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: fact_sales
+    description: "Ventas a nivel de línea de pedido (1 fila por order_item_id)."
+    columns:
+      - name: order_item_id
+        data_tests: [unique, not_null]
+      - name: customer_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: dbt_scd_id
+      - name: product_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: dbt_scd_id
+      - name: store_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_stores')
+                field: dbt_scd_id
