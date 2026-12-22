@@ -22,3 +22,9 @@ models:
       +schema: silver
       +materialized: incremental
       +incremental_strategy: merge
+
+    gold:
+      +schema: gold
+      +materialized: table
+      ephemeral:
+        +materialized: ephemeral
