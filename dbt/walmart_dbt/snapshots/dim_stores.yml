@@ -1,0 +1,17 @@
+version: 2
+
+snapshots:
+  - name: dim_stores
+    description: "Dimensión de tiendas con historial SCD2 (1 fila por versión)."
+    relation: ref('eph_stores')
+    config:
+      unique_key: store_id
+    columns:
+      - name: dbt_scd_id
+        data_tests: [unique, not_null]
+      - name: store_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: "dbt_valid_to = '9999-12-31'"

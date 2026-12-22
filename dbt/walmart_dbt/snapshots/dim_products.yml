@@ -1,0 +1,17 @@
+version: 2
+
+snapshots:
+  - name: dim_products
+    description: "Dimensión de productos con historial SCD2 (1 fila por versión)."
+    relation: ref('eph_products')
+    config:
+      unique_key: product_id
+    columns:
+      - name: dbt_scd_id
+        data_tests: [unique, not_null]
+      - name: product_id
+        data_tests:
+          - not_null
+          - unique:
+              config:
+                where: "dbt_valid_to = '9999-12-31'"
