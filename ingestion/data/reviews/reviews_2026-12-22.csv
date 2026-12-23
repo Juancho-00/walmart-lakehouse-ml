@@ -1,0 +1,1501 @@
+review_id,order_item_id,rating,review_text,review_timestamp,updated_timestamp
+1,22539,2,"Calidad regular, esperaba mucho más por el precio.",2026-03-10 00:24:58,2026-03-10 00:24:58
+2,4134,1,"Producto defectuoso, no cumple con lo esperado.",2026-05-04 10:35:34,2026-05-04 10:35:34
+3,895,5,"Excelente calidad, superó mis expectativas por completo.",2026-08-22 19:48:52,2026-08-22 19:48:52
+4,26253,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-19 05:51:28,2026-10-19 05:51:28
+5,9724,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-04 20:08:58,2026-12-04 20:08:58
+6,8684,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-20 12:10:55,2026-10-20 12:10:55
+7,7957,5,"Todo perfecto, 100% recomendado.",2026-09-16 10:04:48,2026-09-16 10:04:48
+8,5134,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-28 04:31:40,2026-11-28 04:31:40
+9,26054,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-03-30 08:12:20,2026-03-30 08:12:20
+10,3765,5,"Excelente calidad, superó mis expectativas por completo.",2026-08-17 10:17:42,2026-08-17 10:17:42
+11,23854,4,"Buen producto, buena relación calidad-precio.",2026-11-18 05:49:14,2026-11-18 05:49:14
+12,26236,2,"No estoy satisfecho, funciona a medias.",2026-05-27 23:17:22,2026-05-27 23:17:22
+13,19202,2,"No estoy satisfecho, funciona a medias.",2026-12-10 15:53:17,2026-12-10 15:53:17
+14,3208,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-04-11 17:58:02,2026-04-11 17:58:02
+15,20884,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-15 09:45:53,2026-11-15 09:45:53
+16,14900,2,"No estoy satisfecho, funciona a medias.",2026-12-17 17:27:42,2026-12-17 17:27:42
+17,1126,2,"Calidad regular, esperaba mucho más por el precio.",2026-07-21 22:16:56,2026-07-21 22:16:56
+18,1050,2,"Calidad regular, esperaba mucho más por el precio.",2026-07-04 06:18:40,2026-07-04 06:18:40
+19,3429,5,"Excelente calidad, superó mis expectativas por completo.",2026-06-29 16:20:51,2026-06-29 16:20:51
+20,7838,5,"Todo perfecto, 100% recomendado.",2026-08-12 21:47:55,2026-08-12 21:47:55
+21,8279,4,"Buen producto, buena relación calidad-precio.",2026-06-29 03:23:50,2026-06-29 03:23:50
+22,17809,2,"No estoy satisfecho, funciona a medias.",2026-01-21 07:37:09,2026-01-21 07:37:09
+23,21300,1,"Producto defectuoso, no cumple con lo esperado.",2026-06-01 19:47:08,2026-06-01 19:47:08
+24,943,2,"Calidad regular, esperaba mucho más por el precio.",2026-04-01 04:44:50,2026-04-01 04:44:50
+25,19701,2,"Calidad regular, esperaba mucho más por el precio.",2026-08-13 09:44:43,2026-08-13 09:44:43
+26,7073,1,"Producto defectuoso, no cumple con lo esperado.",2026-09-28 13:11:37,2026-09-28 13:11:37
+27,25303,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-04-17 14:04:40,2026-04-17 14:04:40
+28,22864,3,"Bien a secas, ni excelente ni terrible.",2026-12-02 19:09:52,2026-12-02 19:09:52
+29,24774,3,"Producto aceptable, cumple su función básica.",2026-11-17 01:39:28,2026-11-17 01:39:28
+30,19194,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-10 12:17:53,2026-10-10 12:17:53
+31,14827,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-08-05 16:32:02,2026-08-05 16:32:02
+32,7883,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-07 17:35:48,2026-11-07 17:35:48
+33,15873,2,"No estoy satisfecho, funciona a medias.",2026-09-09 03:57:25,2026-09-09 03:57:25
+34,20836,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-10 01:35:39,2026-10-10 01:35:39
+35,9802,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-05 11:00:15,2026-11-05 11:00:15
+36,28764,4,"Buen producto, buena relación calidad-precio.",2026-10-24 08:04:42,2026-10-24 08:04:42
+37,235,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-10 20:45:51,2026-11-10 20:45:51
+38,26930,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-17 10:26:16,2026-10-17 10:26:16
+39,28633,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-18 21:58:25,2026-07-18 21:58:25
+40,5751,5,"Todo perfecto, 100% recomendado.",2026-12-05 05:44:56,2026-12-05 05:44:56
+41,24684,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-12 17:18:53,2026-10-12 17:18:53
+42,14951,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-14 10:47:31,2026-12-14 10:47:31
+43,12008,2,"No estoy satisfecho, funciona a medias.",2026-05-15 15:42:28,2026-05-15 15:42:28
+44,9784,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-21 19:50:15,2026-11-21 19:50:15
+45,5631,1,"Producto defectuoso, no cumple con lo esperado.",2026-08-12 04:58:28,2026-08-12 04:58:28
+46,7692,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-08-06 14:19:21,2026-08-06 14:19:21
+47,27070,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-28 07:37:05,2026-11-28 07:37:05
+48,11859,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-21 00:07:38,2026-10-21 00:07:38
+49,3760,4,"Buen producto, buena relación calidad-precio.",2026-12-11 11:56:38,2026-12-11 11:56:38
+50,3404,4,"Buen producto, buena relación calidad-precio.",2026-10-27 01:30:00,2026-10-27 01:30:00
+51,13478,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-13 23:35:44,2026-11-13 23:35:44
+52,3541,2,"No estoy satisfecho, funciona a medias.",2026-09-17 22:27:12,2026-09-17 22:27:12
+53,12727,3,"Entrega puntual, aunque la calidad es promedio.",2026-07-09 11:16:49,2026-07-09 11:16:49
+54,12161,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-04 13:19:37,2026-10-04 13:19:37
+55,21364,1,"Producto defectuoso, no cumple con lo esperado.",2026-08-14 13:14:17,2026-08-14 13:14:17
+56,9349,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-06 11:15:08,2026-12-06 11:15:08
+57,28698,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-07 08:59:48,2026-07-07 08:59:48
+58,1632,5,"Todo perfecto, 100% recomendado.",2026-05-04 21:58:17,2026-05-04 21:58:17
+59,25803,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-21 04:33:24,2026-09-21 04:33:24
+60,16216,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-01 15:19:59,2026-10-01 15:19:59
+61,18927,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-03 22:46:03,2026-11-03 22:46:03
+62,4628,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-28 18:48:52,2026-09-28 18:48:52
+63,13443,5,"Todo perfecto, 100% recomendado.",2026-04-19 15:15:51,2026-04-19 15:15:51
+64,2937,5,"Todo perfecto, 100% recomendado.",2026-12-22 00:09:43,2026-12-22 00:09:43
+65,19406,5,"Todo perfecto, 100% recomendado.",2026-06-16 12:38:55,2026-06-16 12:38:55
+66,10327,2,"No estoy satisfecho, funciona a medias.",2026-08-03 02:41:57,2026-08-03 02:41:57
+67,29394,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-05 02:57:13,2026-12-05 02:57:13
+68,22194,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-08-28 21:22:04,2026-08-28 21:22:04
+69,21892,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-13 19:14:26,2026-12-13 19:14:26
+70,12841,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-31 21:12:22,2026-10-31 21:12:22
+71,20315,5,"Excelente calidad, superó mis expectativas por completo.",2026-05-14 19:24:05,2026-05-14 19:24:05
+72,6841,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-15 03:45:39,2026-12-15 03:45:39
+73,24875,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-24 01:55:10,2026-09-24 01:55:10
+74,2629,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-14 22:04:10,2026-10-14 22:04:10
+75,1736,2,"No estoy satisfecho, funciona a medias.",2026-07-04 00:52:43,2026-07-04 00:52:43
+76,23256,3,"Producto aceptable, cumple su función básica.",2026-11-19 04:03:00,2026-11-19 04:03:00
+77,8099,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-12 21:47:14,2026-12-12 21:47:14
+78,27439,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-21 13:49:19,2026-12-21 13:49:19
+79,10186,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-20 02:08:26,2026-08-20 02:08:26
+80,2966,4,"Buen producto, buena relación calidad-precio.",2026-12-14 20:16:21,2026-12-14 20:16:21
+81,8282,3,"Bien a secas, ni excelente ni terrible.",2026-04-29 09:45:16,2026-04-29 09:45:16
+82,3719,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-06 00:47:41,2026-11-06 00:47:41
+83,13481,2,"No estoy satisfecho, funciona a medias.",2026-12-13 19:14:46,2026-12-13 19:14:46
+84,9796,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-20 07:32:28,2026-12-20 07:32:28
+85,16016,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-07 11:24:10,2026-12-07 11:24:10
+86,22424,4,"Buen producto, buena relación calidad-precio.",2026-12-13 13:26:52,2026-12-13 13:26:52
+87,29532,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-18 23:16:51,2026-07-18 23:16:51
+88,12953,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-08 01:52:45,2026-10-08 01:52:45
+89,5835,3,"Bien a secas, ni excelente ni terrible.",2026-10-01 10:06:18,2026-10-01 10:06:18
+90,13141,2,"No estoy satisfecho, funciona a medias.",2026-12-08 07:19:16,2026-12-08 07:19:16
+91,12553,3,"Bien a secas, ni excelente ni terrible.",2026-07-08 08:17:07,2026-07-08 08:17:07
+92,7461,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-05 03:43:00,2026-11-05 03:43:00
+93,23567,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-04-10 17:52:02,2026-04-10 17:52:02
+94,9420,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-02 14:31:09,2026-12-02 14:31:09
+95,24783,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-21 01:05:21,2026-12-21 01:05:21
+96,24076,4,"Buen producto, buena relación calidad-precio.",2026-10-06 16:56:45,2026-10-06 16:56:45
+97,22832,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-06-22 23:04:38,2026-06-22 23:04:38
+98,2685,5,"Todo perfecto, 100% recomendado.",2026-11-28 19:11:46,2026-11-28 19:11:46
+99,21541,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-02-12 05:57:25,2026-02-12 05:57:25
+100,22388,4,"Buen producto, buena relación calidad-precio.",2026-12-12 15:52:34,2026-12-12 15:52:34
+101,6100,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-24 02:20:57,2026-09-24 02:20:57
+102,18857,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-19 20:51:07,2026-10-19 20:51:07
+103,25776,1,"Producto defectuoso, no cumple con lo esperado.",2026-09-25 22:45:14,2026-09-25 22:45:14
+104,8682,4,"Buen producto, buena relación calidad-precio.",2026-11-26 00:30:58,2026-11-26 00:30:58
+105,5862,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-23 09:53:55,2026-10-23 09:53:55
+106,16345,2,"No estoy satisfecho, funciona a medias.",2026-12-03 20:07:45,2026-12-03 20:07:45
+107,13467,3,"Producto aceptable, cumple su función básica.",2026-07-19 18:51:11,2026-07-19 18:51:11
+108,9526,4,"Buen producto, buena relación calidad-precio.",2026-07-20 13:48:44,2026-07-20 13:48:44
+109,22568,2,"No estoy satisfecho, funciona a medias.",2026-04-26 05:08:02,2026-04-26 05:08:02
+110,24324,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-30 22:50:01,2026-10-30 22:50:01
+111,19570,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-19 08:06:35,2026-11-19 08:06:35
+112,7863,2,"No estoy satisfecho, funciona a medias.",2026-08-30 17:54:55,2026-08-30 17:54:55
+113,24141,5,"Todo perfecto, 100% recomendado.",2026-11-23 12:47:37,2026-11-23 12:47:37
+114,11442,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-07 17:51:50,2026-11-07 17:51:50
+115,27239,3,"Producto aceptable, cumple su función básica.",2026-11-25 06:50:26,2026-11-25 06:50:26
+116,27529,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-28 18:59:42,2026-09-28 18:59:42
+117,2098,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-25 01:04:10,2026-10-25 01:04:10
+118,8126,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-16 14:42:01,2026-11-16 14:42:01
+119,29189,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-12 12:18:39,2026-12-12 12:18:39
+120,1135,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-22 21:38:55,2026-09-22 21:38:55
+121,28613,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-07 01:08:56,2026-12-07 01:08:56
+122,11097,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-07 07:22:03,2026-08-07 07:22:03
+123,14239,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-02 22:20:43,2026-10-02 22:20:43
+124,9445,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-29 00:48:30,2026-11-29 00:48:30
+125,2466,2,"Calidad regular, esperaba mucho más por el precio.",2026-06-30 00:58:29,2026-06-30 00:58:29
+126,7567,3,"Bien a secas, ni excelente ni terrible.",2026-05-02 11:35:40,2026-05-02 11:35:40
+127,19972,2,"Calidad regular, esperaba mucho más por el precio.",2026-03-19 12:17:07,2026-03-19 12:17:07
+128,25370,3,"Bien a secas, ni excelente ni terrible.",2026-10-16 07:29:26,2026-10-16 07:29:26
+129,11082,2,"No estoy satisfecho, funciona a medias.",2026-11-22 16:38:31,2026-11-22 16:38:31
+130,7617,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-10 15:21:12,2026-11-10 15:21:12
+131,23093,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-06-10 19:08:34,2026-06-10 19:08:34
+132,17592,2,"No estoy satisfecho, funciona a medias.",2026-07-31 21:19:44,2026-07-31 21:19:44
+133,14042,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-19 04:01:09,2026-10-19 04:01:09
+134,22651,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-13 20:02:03,2026-11-13 20:02:03
+135,16198,2,"No estoy satisfecho, funciona a medias.",2026-11-01 06:51:12,2026-11-01 06:51:12
+136,5231,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-25 10:33:19,2026-09-25 10:33:19
+137,9355,4,"Buen producto, buena relación calidad-precio.",2026-08-31 03:52:13,2026-08-31 03:52:13
+138,5135,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-25 01:13:35,2026-11-25 01:13:35
+139,8775,1,"Pésima calidad, solicité devolución de inmediato.",2026-07-02 13:30:13,2026-07-02 13:30:13
+140,26365,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-17 20:14:07,2026-09-17 20:14:07
+141,19705,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-19 14:04:46,2026-11-19 14:04:46
+142,19012,5,"Todo perfecto, 100% recomendado.",2026-12-06 13:30:41,2026-12-06 13:30:41
+143,9300,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-27 16:25:19,2026-10-27 16:25:19
+144,26443,5,"Todo perfecto, 100% recomendado.",2026-11-14 23:20:31,2026-11-14 23:20:31
+145,20643,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-11 21:53:26,2026-08-11 21:53:26
+146,15154,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-20 21:20:29,2026-12-20 21:20:29
+147,20597,4,"Buen producto, buena relación calidad-precio.",2026-07-13 04:25:30,2026-07-13 04:25:30
+148,14176,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-04-07 00:53:30,2026-04-07 00:53:30
+149,12846,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-06 13:27:21,2026-11-06 13:27:21
+150,7855,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-16 23:32:18,2026-12-16 23:32:18
+151,5093,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-01 14:29:51,2026-12-01 14:29:51
+152,17943,4,"Buen producto, buena relación calidad-precio.",2026-08-05 03:41:44,2026-08-05 03:41:44
+153,17424,3,"Entrega puntual, aunque la calidad es promedio.",2026-06-15 03:51:25,2026-06-15 03:51:25
+154,3342,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-07 09:10:08,2026-12-07 09:10:08
+155,26802,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-11 05:58:59,2026-07-11 05:58:59
+156,1794,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-16 02:31:39,2026-07-16 02:31:39
+157,4090,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-10 17:42:24,2026-10-10 17:42:24
+158,5563,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-12 07:26:08,2026-12-12 07:26:08
+159,22165,3,"Producto aceptable, cumple su función básica.",2026-05-28 03:58:16,2026-05-28 03:58:16
+160,5757,2,"No estoy satisfecho, funciona a medias.",2026-10-01 13:26:13,2026-10-01 13:26:13
+161,28186,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-08 01:39:48,2026-11-08 01:39:48
+162,23993,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-27 07:19:16,2026-11-27 07:19:16
+163,14933,4,"Buen producto, buena relación calidad-precio.",2026-12-13 14:55:48,2026-12-13 14:55:48
+164,21094,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-06-22 19:23:38,2026-06-22 19:23:38
+165,2348,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-02 01:25:55,2026-12-02 01:25:55
+166,13665,5,"Todo perfecto, 100% recomendado.",2026-10-13 08:08:56,2026-10-13 08:08:56
+167,13552,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-07-04 00:38:28,2026-07-04 00:38:28
+168,21077,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-01 01:09:26,2026-11-01 01:09:26
+169,16557,3,"Producto aceptable, cumple su función básica.",2026-09-30 16:01:05,2026-09-30 16:01:05
+170,18701,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-04 00:56:34,2026-12-04 00:56:34
+171,8932,3,"Producto aceptable, cumple su función básica.",2026-12-01 15:04:46,2026-12-01 15:04:46
+172,19426,2,"No estoy satisfecho, funciona a medias.",2026-09-25 23:16:05,2026-09-25 23:16:05
+173,375,3,"Producto aceptable, cumple su función básica.",2026-11-28 15:55:59,2026-11-28 15:55:59
+174,23977,3,"Bien a secas, ni excelente ni terrible.",2026-12-21 03:28:27,2026-12-21 03:28:27
+175,25468,2,"No estoy satisfecho, funciona a medias.",2026-12-02 13:30:29,2026-12-02 13:30:29
+176,4246,1,"Producto defectuoso, no cumple con lo esperado.",2026-08-24 01:50:59,2026-08-24 01:50:59
+177,24021,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-06-15 20:39:04,2026-06-15 20:39:04
+178,18939,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-16 09:51:07,2026-10-16 09:51:07
+179,26600,2,"Calidad regular, esperaba mucho más por el precio.",2026-05-09 13:58:25,2026-05-09 13:58:25
+180,9408,1,"Producto defectuoso, no cumple con lo esperado.",2026-08-27 23:33:39,2026-08-27 23:33:39
+181,27245,5,"Todo perfecto, 100% recomendado.",2026-11-04 13:16:46,2026-11-04 13:16:46
+182,22591,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-28 17:10:46,2026-10-28 17:10:46
+183,12007,4,"Buen producto, buena relación calidad-precio.",2026-07-02 19:42:31,2026-07-02 19:42:31
+184,4139,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-23 18:39:05,2026-11-23 18:39:05
+185,10337,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-11 11:46:04,2026-12-11 11:46:04
+186,15392,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-10 19:16:31,2026-12-10 19:16:31
+187,5698,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-12 21:39:49,2026-11-12 21:39:49
+188,16023,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-21 20:42:24,2026-09-21 20:42:24
+189,134,3,"Bien a secas, ni excelente ni terrible.",2026-10-14 17:01:28,2026-10-14 17:01:28
+190,25500,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-18 11:21:42,2026-09-18 11:21:42
+191,25420,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-25 11:32:30,2026-11-25 11:32:30
+192,9311,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-13 10:47:35,2026-09-13 10:47:35
+193,17639,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-10 04:26:24,2026-11-10 04:26:24
+194,27029,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-04-27 15:09:51,2026-04-27 15:09:51
+195,6359,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-04-06 04:59:11,2026-04-06 04:59:11
+196,17881,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-19 01:54:28,2026-12-19 01:54:28
+197,3936,5,"Todo perfecto, 100% recomendado.",2026-12-10 12:45:52,2026-12-10 12:45:52
+198,22084,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-22 20:28:10,2026-10-22 20:28:10
+199,10484,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-16 20:57:31,2026-11-16 20:57:31
+200,22517,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-10 00:26:40,2026-12-10 00:26:40
+201,29562,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-19 16:29:50,2026-11-19 16:29:50
+202,21538,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-21 18:55:35,2026-12-21 18:55:35
+203,7078,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-09-01 11:22:21,2026-09-01 11:22:21
+204,29644,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-08 10:13:06,2026-07-08 10:13:06
+205,13263,3,"Bien a secas, ni excelente ni terrible.",2026-12-04 01:28:47,2026-12-04 01:28:47
+206,27043,2,"No estoy satisfecho, funciona a medias.",2026-11-05 02:35:14,2026-11-05 02:35:14
+207,5811,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-29 20:26:56,2026-09-29 20:26:56
+208,19019,4,"Buen producto, buena relación calidad-precio.",2026-10-30 16:49:39,2026-10-30 16:49:39
+209,27625,4,"Buen producto, buena relación calidad-precio.",2026-12-13 09:27:12,2026-12-13 09:27:12
+210,18739,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-21 18:17:58,2026-11-21 18:17:58
+211,32,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-15 17:44:47,2026-12-15 17:44:47
+212,21188,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-09 21:45:22,2026-12-09 21:45:22
+213,11436,2,"No estoy satisfecho, funciona a medias.",2026-05-25 00:47:05,2026-05-25 00:47:05
+214,17255,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-07 06:48:16,2026-11-07 06:48:16
+215,664,2,"No estoy satisfecho, funciona a medias.",2026-12-01 14:37:20,2026-12-01 14:37:20
+216,4153,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-03-13 02:33:38,2026-03-13 02:33:38
+217,12883,1,"Pésima calidad, solicité devolución de inmediato.",2026-05-25 05:00:51,2026-05-25 05:00:51
+218,29463,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-16 20:28:07,2026-09-16 20:28:07
+219,28686,3,"Bien a secas, ni excelente ni terrible.",2026-07-13 20:45:16,2026-07-13 20:45:16
+220,10851,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-03 14:59:07,2026-12-03 14:59:07
+221,8503,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-06 08:30:52,2026-09-06 08:30:52
+222,2171,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-19 14:52:13,2026-10-19 14:52:13
+223,8537,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-10 11:41:27,2026-12-10 11:41:27
+224,19975,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-20 10:27:11,2026-12-20 10:27:11
+225,2936,3,"Producto aceptable, cumple su función básica.",2026-10-02 06:00:14,2026-10-02 06:00:14
+226,3164,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-11 16:37:15,2026-12-11 16:37:15
+227,25894,1,"Producto defectuoso, no cumple con lo esperado.",2026-05-10 17:39:40,2026-05-10 17:39:40
+228,17161,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-08 01:29:24,2026-12-08 01:29:24
+229,28977,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-22 23:57:26,2026-07-22 23:57:26
+230,2621,2,"No estoy satisfecho, funciona a medias.",2026-11-19 03:48:34,2026-11-19 03:48:34
+231,26975,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-29 07:59:56,2026-11-29 07:59:56
+232,18805,2,"No estoy satisfecho, funciona a medias.",2026-03-13 07:42:37,2026-03-13 07:42:37
+233,27153,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-06-21 03:13:47,2026-06-21 03:13:47
+234,4650,2,"Calidad regular, esperaba mucho más por el precio.",2026-04-18 03:13:20,2026-04-18 03:13:20
+235,4735,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-06 21:05:46,2026-11-06 21:05:46
+236,23225,2,"No estoy satisfecho, funciona a medias.",2026-05-16 12:00:28,2026-05-16 12:00:28
+237,16755,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-19 22:23:12,2026-11-19 22:23:12
+238,19336,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-27 12:04:17,2026-06-27 12:04:17
+239,5904,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-21 03:44:06,2026-10-21 03:44:06
+240,9358,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-14 08:19:03,2026-11-14 08:19:03
+241,18654,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-01 20:37:13,2026-10-01 20:37:13
+242,21473,5,"Todo perfecto, 100% recomendado.",2026-12-20 02:06:00,2026-12-20 02:06:00
+243,14959,5,"Todo perfecto, 100% recomendado.",2026-07-02 09:08:43,2026-07-02 09:08:43
+244,7597,2,"No estoy satisfecho, funciona a medias.",2026-11-07 12:04:12,2026-11-07 12:04:12
+245,19017,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-06-08 20:40:37,2026-06-08 20:40:37
+246,26776,2,"No estoy satisfecho, funciona a medias.",2026-11-12 17:39:26,2026-11-12 17:39:26
+247,25816,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-13 21:01:28,2026-11-13 21:01:28
+248,24381,3,"Producto aceptable, cumple su función básica.",2026-11-25 13:05:25,2026-11-25 13:05:25
+249,7173,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-31 21:10:51,2026-07-31 21:10:51
+250,25189,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-16 17:04:15,2026-11-16 17:04:15
+251,10974,2,"No estoy satisfecho, funciona a medias.",2026-11-27 04:45:34,2026-11-27 04:45:34
+252,14164,2,"Calidad regular, esperaba mucho más por el precio.",2026-03-24 07:18:14,2026-03-24 07:18:14
+253,23618,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-02 08:33:54,2026-10-02 08:33:54
+254,29950,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-13 10:45:53,2026-12-13 10:45:53
+255,13235,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-06-22 05:25:15,2026-06-22 05:25:15
+256,15480,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-16 06:04:00,2026-12-16 06:04:00
+257,18222,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-09 13:39:20,2026-12-09 13:39:20
+258,15945,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-30 12:34:27,2026-11-30 12:34:27
+259,4508,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-19 00:27:37,2026-12-19 00:27:37
+260,8807,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-14 15:54:13,2026-10-14 15:54:13
+261,7996,3,"Bien a secas, ni excelente ni terrible.",2026-07-06 22:47:28,2026-07-06 22:47:28
+262,2361,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-22 00:58:14,2026-06-22 00:58:14
+263,11924,3,"Bien a secas, ni excelente ni terrible.",2026-11-10 11:07:39,2026-11-10 11:07:39
+264,728,2,"No estoy satisfecho, funciona a medias.",2026-07-26 11:57:47,2026-07-26 11:57:47
+265,20782,3,"Bien a secas, ni excelente ni terrible.",2026-11-05 16:49:17,2026-11-05 16:49:17
+266,19451,2,"No estoy satisfecho, funciona a medias.",2026-12-06 17:48:02,2026-12-06 17:48:02
+267,8185,2,"No estoy satisfecho, funciona a medias.",2026-07-12 13:12:01,2026-07-12 13:12:01
+268,20789,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-04 03:29:01,2026-11-04 03:29:01
+269,7880,3,"Bien a secas, ni excelente ni terrible.",2026-11-28 13:12:26,2026-11-28 13:12:26
+270,248,4,"Buen producto, buena relación calidad-precio.",2026-10-31 22:18:19,2026-10-31 22:18:19
+271,2679,2,"No estoy satisfecho, funciona a medias.",2026-12-14 04:18:39,2026-12-14 04:18:39
+272,25018,4,"Cumple perfectamente con la descripción, recomendado.",2026-06-28 09:16:02,2026-06-28 09:16:02
+273,22265,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-06-04 12:14:35,2026-06-04 12:14:35
+274,2205,2,"No estoy satisfecho, funciona a medias.",2026-09-29 03:37:19,2026-09-29 03:37:19
+275,8124,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-30 11:49:14,2026-10-30 11:49:14
+276,2551,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-12 20:23:11,2026-08-12 20:23:11
+277,1117,4,"Buen producto, buena relación calidad-precio.",2026-12-17 14:17:45,2026-12-17 14:17:45
+278,11638,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-30 05:34:36,2026-11-30 05:34:36
+279,2668,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-24 15:17:17,2026-09-24 15:17:17
+280,18093,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-13 20:16:54,2026-12-13 20:16:54
+281,8473,5,"Todo perfecto, 100% recomendado.",2026-06-19 16:13:22,2026-06-19 16:13:22
+282,9807,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-16 04:11:43,2026-12-16 04:11:43
+283,23522,1,"Pésima calidad, solicité devolución de inmediato.",2026-04-04 11:51:03,2026-04-04 11:51:03
+284,17148,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-20 17:14:55,2026-10-20 17:14:55
+285,7668,1,"Producto defectuoso, no cumple con lo esperado.",2026-04-19 20:41:09,2026-04-19 20:41:09
+286,19016,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-04 21:09:27,2026-09-04 21:09:27
+287,4899,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-04-15 14:17:35,2026-04-15 14:17:35
+288,25554,4,"Buen producto, buena relación calidad-precio.",2026-11-20 10:04:57,2026-11-20 10:04:57
+289,20119,5,"Todo perfecto, 100% recomendado.",2026-10-05 06:01:43,2026-10-05 06:01:43
+290,20284,3,"Producto aceptable, cumple su función básica.",2026-12-12 09:35:11,2026-12-12 09:35:11
+291,16678,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-29 03:21:07,2026-09-29 03:21:07
+292,8603,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-14 18:27:54,2026-11-14 18:27:54
+293,27890,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-24 22:06:53,2026-11-24 22:06:53
+294,16683,4,"Buen producto, buena relación calidad-precio.",2026-08-07 09:23:55,2026-08-07 09:23:55
+295,28705,2,"Calidad regular, esperaba mucho más por el precio.",2026-02-01 05:46:43,2026-02-01 05:46:43
+296,14439,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-10 03:37:14,2026-11-10 03:37:14
+297,6780,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-21 06:03:04,2026-12-21 06:03:04
+298,3451,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-18 10:34:41,2026-12-18 10:34:41
+299,3551,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-05 07:33:03,2026-10-05 07:33:03
+300,23197,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-03-16 07:52:19,2026-03-16 07:52:19
+301,15248,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-08 23:29:29,2026-08-08 23:29:29
+302,12527,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-18 05:36:49,2026-06-18 05:36:49
+303,14988,2,"No estoy satisfecho, funciona a medias.",2026-11-17 07:18:07,2026-11-17 07:18:07
+304,14562,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-06 05:53:21,2026-10-06 05:53:21
+305,16536,3,"Producto aceptable, cumple su función básica.",2026-07-24 18:16:09,2026-07-24 18:16:09
+306,25775,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-11 16:37:10,2026-11-11 16:37:10
+307,2042,5,"Excelente calidad, superó mis expectativas por completo.",2026-04-19 22:39:18,2026-04-19 22:39:18
+308,23683,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-30 10:13:16,2026-11-30 10:13:16
+309,23007,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-08 13:00:21,2026-11-08 13:00:21
+310,22746,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-20 09:31:00,2026-12-20 09:31:00
+311,3601,3,"Entrega puntual, aunque la calidad es promedio.",2026-05-30 05:36:04,2026-05-30 05:36:04
+312,2243,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-23 19:56:16,2026-10-23 19:56:16
+313,14298,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-06 15:14:35,2026-12-06 15:14:35
+314,25749,3,"Entrega puntual, aunque la calidad es promedio.",2026-08-10 22:48:18,2026-08-10 22:48:18
+315,11988,2,"No estoy satisfecho, funciona a medias.",2026-09-14 18:28:15,2026-09-14 18:28:15
+316,28453,2,"No estoy satisfecho, funciona a medias.",2026-09-19 09:10:41,2026-09-19 09:10:41
+317,4078,4,"Buen producto, buena relación calidad-precio.",2026-12-11 10:53:32,2026-12-11 10:53:32
+318,8824,4,"Buen producto, buena relación calidad-precio.",2026-11-26 12:03:46,2026-11-26 12:03:46
+319,6822,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-10 20:57:18,2026-11-10 20:57:18
+320,6777,5,"Todo perfecto, 100% recomendado.",2026-10-17 21:36:09,2026-10-17 21:36:09
+321,18928,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-18 07:00:13,2026-12-18 07:00:13
+322,15858,4,"Cumple perfectamente con la descripción, recomendado.",2026-05-13 08:06:39,2026-05-13 08:06:39
+323,5148,4,"Buen producto, buena relación calidad-precio.",2026-12-13 21:11:17,2026-12-13 21:11:17
+324,29984,2,"No estoy satisfecho, funciona a medias.",2026-11-10 19:30:23,2026-11-10 19:30:23
+325,6519,3,"Producto aceptable, cumple su función básica.",2026-12-15 21:38:30,2026-12-15 21:38:30
+326,9808,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-13 06:07:20,2026-12-13 06:07:20
+327,16351,3,"Producto aceptable, cumple su función básica.",2026-07-17 08:24:08,2026-07-17 08:24:08
+328,8873,4,"Buen producto, buena relación calidad-precio.",2026-10-11 13:22:23,2026-10-11 13:22:23
+329,2823,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-08-14 01:09:54,2026-08-14 01:09:54
+330,15654,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-06-27 09:00:27,2026-06-27 09:00:27
+331,28719,5,"Todo perfecto, 100% recomendado.",2026-07-16 04:46:52,2026-07-16 04:46:52
+332,19354,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-18 03:21:14,2026-12-18 03:21:14
+333,3585,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-01 22:27:57,2026-10-01 22:27:57
+334,1921,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-20 10:43:21,2026-10-20 10:43:21
+335,22939,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-06 01:30:34,2026-12-06 01:30:34
+336,19053,2,"No estoy satisfecho, funciona a medias.",2026-08-28 02:51:23,2026-08-28 02:51:23
+337,474,5,"Excelente calidad, superó mis expectativas por completo.",2026-04-10 22:52:31,2026-04-10 22:52:31
+338,3422,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-07-30 22:17:06,2026-07-30 22:17:06
+339,26682,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-18 03:20:14,2026-10-18 03:20:14
+340,8416,5,"Todo perfecto, 100% recomendado.",2026-12-19 09:45:28,2026-12-19 09:45:28
+341,5932,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-01 17:10:31,2026-12-01 17:10:31
+342,14384,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-16 08:33:36,2026-09-16 08:33:36
+343,17151,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-16 04:30:28,2026-12-16 04:30:28
+344,16968,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-28 00:23:36,2026-09-28 00:23:36
+345,7645,4,"Buen producto, buena relación calidad-precio.",2026-07-18 05:03:44,2026-07-18 05:03:44
+346,14237,1,"Pésima calidad, solicité devolución de inmediato.",2026-02-22 11:23:15,2026-02-22 11:23:15
+347,2194,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-07 20:48:53,2026-12-07 20:48:53
+348,5894,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-08-29 09:47:44,2026-08-29 09:47:44
+349,13453,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-18 07:20:24,2026-10-18 07:20:24
+350,101,5,"Todo perfecto, 100% recomendado.",2026-04-22 02:29:03,2026-04-22 02:29:03
+351,13845,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-30 23:04:02,2026-11-30 23:04:02
+352,9370,2,"Calidad regular, esperaba mucho más por el precio.",2026-04-06 19:51:11,2026-04-06 19:51:11
+353,27853,2,"No estoy satisfecho, funciona a medias.",2026-05-17 04:15:46,2026-05-17 04:15:46
+354,27914,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-25 18:41:50,2026-10-25 18:41:50
+355,16061,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-07 09:01:19,2026-12-07 09:01:19
+356,10059,1,"Producto defectuoso, no cumple con lo esperado.",2026-03-03 11:32:05,2026-03-03 11:32:05
+357,14957,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-28 20:54:29,2026-09-28 20:54:29
+358,24622,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-07-24 02:04:09,2026-07-24 02:04:09
+359,25844,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-05-21 09:43:52,2026-05-21 09:43:52
+360,27838,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-10 04:15:12,2026-12-10 04:15:12
+361,19522,2,"No estoy satisfecho, funciona a medias.",2026-06-07 03:07:51,2026-06-07 03:07:51
+362,23275,4,"Cumple perfectamente con la descripción, recomendado.",2026-06-06 06:37:49,2026-06-06 06:37:49
+363,25381,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-26 14:48:52,2026-11-26 14:48:52
+364,17179,5,"Excelente calidad, superó mis expectativas por completo.",2026-08-21 10:51:16,2026-08-21 10:51:16
+365,5604,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-03 15:59:31,2026-11-03 15:59:31
+366,6753,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-09 02:53:52,2026-08-09 02:53:52
+367,10426,3,"Producto aceptable, cumple su función básica.",2026-08-27 07:06:15,2026-08-27 07:06:15
+368,7804,4,"Buen producto, buena relación calidad-precio.",2026-11-25 12:28:27,2026-11-25 12:28:27
+369,2192,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-02 09:32:34,2026-12-02 09:32:34
+370,20407,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-01 09:43:59,2026-12-01 09:43:59
+371,26019,4,"Buen producto, buena relación calidad-precio.",2026-07-24 09:34:50,2026-07-24 09:34:50
+372,19099,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-28 09:07:40,2026-11-28 09:07:40
+373,2249,2,"No estoy satisfecho, funciona a medias.",2026-03-20 07:07:22,2026-03-20 07:07:22
+374,26503,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-18 06:32:43,2026-12-18 06:32:43
+375,11062,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-14 15:51:06,2026-08-14 15:51:06
+376,2152,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-05 09:15:04,2026-11-05 09:15:04
+377,1910,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-03 18:37:02,2026-10-03 18:37:02
+378,20624,2,"No estoy satisfecho, funciona a medias.",2026-12-01 20:27:03,2026-12-01 20:27:03
+379,16809,3,"Producto aceptable, cumple su función básica.",2026-10-09 02:29:37,2026-10-09 02:29:37
+380,17715,1,"Producto defectuoso, no cumple con lo esperado.",2026-03-04 11:15:03,2026-03-04 11:15:03
+381,18769,1,"Producto defectuoso, no cumple con lo esperado.",2026-09-16 22:36:14,2026-09-16 22:36:14
+382,5679,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-07-12 20:28:57,2026-07-12 20:28:57
+383,2147,4,"Cumple perfectamente con la descripción, recomendado.",2026-02-08 21:19:12,2026-02-08 21:19:12
+384,17890,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-27 07:34:48,2026-11-27 07:34:48
+385,2971,3,"Entrega puntual, aunque la calidad es promedio.",2026-04-06 02:09:21,2026-04-06 02:09:21
+386,6608,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-28 02:40:00,2026-11-28 02:40:00
+387,2575,2,"No estoy satisfecho, funciona a medias.",2026-08-27 14:28:19,2026-08-27 14:28:19
+388,21048,2,"No estoy satisfecho, funciona a medias.",2026-07-03 03:15:34,2026-07-03 03:15:34
+389,2562,4,"Buen producto, buena relación calidad-precio.",2026-10-11 18:17:46,2026-10-11 18:17:46
+390,23790,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-06 04:05:59,2026-11-06 04:05:59
+391,8372,2,"No estoy satisfecho, funciona a medias.",2026-12-07 02:00:31,2026-12-07 02:00:31
+392,14328,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-26 17:24:05,2026-11-26 17:24:05
+393,4447,5,"Todo perfecto, 100% recomendado.",2026-08-16 12:09:42,2026-08-16 12:09:42
+394,20066,5,"Todo perfecto, 100% recomendado.",2026-11-25 19:43:36,2026-11-25 19:43:36
+395,8768,3,"Producto aceptable, cumple su función básica.",2026-10-02 10:52:53,2026-10-02 10:52:53
+396,20391,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-11 21:20:00,2026-11-11 21:20:00
+397,21025,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-26 07:55:44,2026-09-26 07:55:44
+398,1482,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-17 12:17:31,2026-12-17 12:17:31
+399,21907,2,"No estoy satisfecho, funciona a medias.",2026-10-19 22:47:05,2026-10-19 22:47:05
+400,3029,3,"Bien a secas, ni excelente ni terrible.",2026-08-24 19:01:10,2026-08-24 19:01:10
+401,14818,4,"Cumple perfectamente con la descripción, recomendado.",2026-05-05 22:07:50,2026-05-05 22:07:50
+402,23160,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-05-29 10:50:58,2026-05-29 10:50:58
+403,20610,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-19 17:05:10,2026-11-19 17:05:10
+404,19894,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-13 05:01:30,2026-10-13 05:01:30
+405,18447,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-23 17:33:16,2026-09-23 17:33:16
+406,11148,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-20 15:59:26,2026-12-20 15:59:26
+407,9254,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-04 00:50:38,2026-12-04 00:50:38
+408,7249,1,"Producto defectuoso, no cumple con lo esperado.",2026-09-11 17:52:05,2026-09-11 17:52:05
+409,23553,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-09-19 08:31:16,2026-09-19 08:31:16
+410,25306,5,"Todo perfecto, 100% recomendado.",2026-04-20 15:18:24,2026-04-20 15:18:24
+411,11074,4,"Buen producto, buena relación calidad-precio.",2026-08-08 12:15:39,2026-08-08 12:15:39
+412,8485,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-02 15:44:01,2026-08-02 15:44:01
+413,9378,2,"No estoy satisfecho, funciona a medias.",2026-11-21 13:55:05,2026-11-21 13:55:05
+414,14044,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-27 22:03:24,2026-09-27 22:03:24
+415,4841,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-05-31 01:24:07,2026-05-31 01:24:07
+416,29464,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-30 19:25:19,2026-10-30 19:25:19
+417,22722,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-03-14 17:49:47,2026-03-14 17:49:47
+418,10575,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-02 10:36:59,2026-12-02 10:36:59
+419,16148,2,"No estoy satisfecho, funciona a medias.",2026-09-02 04:41:57,2026-09-02 04:41:57
+420,11145,5,"Excelente calidad, superó mis expectativas por completo.",2026-05-21 12:07:17,2026-05-21 12:07:17
+421,26641,2,"No estoy satisfecho, funciona a medias.",2026-09-10 18:35:29,2026-09-10 18:35:29
+422,2734,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-08 23:23:06,2026-09-08 23:23:06
+423,325,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-27 22:39:00,2026-11-27 22:39:00
+424,16172,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-19 10:04:27,2026-11-19 10:04:27
+425,21961,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-16 22:42:40,2026-06-16 22:42:40
+426,19816,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-04 05:54:32,2026-09-04 05:54:32
+427,3673,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-29 20:37:14,2026-11-29 20:37:14
+428,2765,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-19 05:51:46,2026-12-19 05:51:46
+429,18963,2,"Calidad regular, esperaba mucho más por el precio.",2026-05-02 19:56:53,2026-05-02 19:56:53
+430,7632,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-17 22:28:59,2026-11-17 22:28:59
+431,17833,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-04 01:23:16,2026-12-04 01:23:16
+432,29301,5,"Excelente calidad, superó mis expectativas por completo.",2026-08-13 06:57:26,2026-08-13 06:57:26
+433,4906,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-13 21:50:20,2026-10-13 21:50:20
+434,12302,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-10 17:34:55,2026-11-10 17:34:55
+435,2591,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-22 09:03:54,2026-11-22 09:03:54
+436,8672,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-16 19:10:13,2026-09-16 19:10:13
+437,13119,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-19 17:55:39,2026-12-19 17:55:39
+438,10050,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-09-04 11:56:54,2026-09-04 11:56:54
+439,5684,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-18 00:39:49,2026-12-18 00:39:49
+440,15487,3,"Producto aceptable, cumple su función básica.",2026-10-31 02:22:45,2026-10-31 02:22:45
+441,19135,4,"Buen producto, buena relación calidad-precio.",2026-10-18 10:36:15,2026-10-18 10:36:15
+442,24837,4,"Cumple perfectamente con la descripción, recomendado.",2026-06-19 13:29:45,2026-06-19 13:29:45
+443,10645,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-19 13:35:15,2026-11-19 13:35:15
+444,21649,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-19 17:02:02,2026-11-19 17:02:02
+445,29884,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-12 02:35:19,2026-12-12 02:35:19
+446,23022,3,"Producto aceptable, cumple su función básica.",2026-11-24 05:48:00,2026-11-24 05:48:00
+447,18698,3,"Producto aceptable, cumple su función básica.",2026-12-06 08:23:16,2026-12-06 08:23:16
+448,272,5,"Todo perfecto, 100% recomendado.",2026-11-05 09:53:42,2026-11-05 09:53:42
+449,23477,5,"Todo perfecto, 100% recomendado.",2026-10-05 03:36:33,2026-10-05 03:36:33
+450,29012,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-24 21:21:41,2026-07-24 21:21:41
+451,19462,3,"Entrega puntual, aunque la calidad es promedio.",2026-04-03 14:21:13,2026-04-03 14:21:13
+452,10519,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-03-17 22:58:40,2026-03-17 22:58:40
+453,23330,2,"Calidad regular, esperaba mucho más por el precio.",2026-08-04 13:38:53,2026-08-04 13:38:53
+454,3797,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-29 09:03:00,2026-08-29 09:03:00
+455,4951,2,"Calidad regular, esperaba mucho más por el precio.",2026-07-15 19:39:37,2026-07-15 19:39:37
+456,29885,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-21 17:11:45,2026-12-21 17:11:45
+457,4270,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-28 07:44:56,2026-10-28 07:44:56
+458,3966,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-10 08:44:35,2026-12-10 08:44:35
+459,26287,4,"Buen producto, buena relación calidad-precio.",2026-09-20 14:59:42,2026-09-20 14:59:42
+460,29616,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-31 02:51:28,2026-10-31 02:51:28
+461,5630,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-14 02:03:49,2026-12-14 02:03:49
+462,9596,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-18 18:49:39,2026-11-18 18:49:39
+463,9922,3,"Producto aceptable, cumple su función básica.",2026-10-29 11:10:32,2026-10-29 11:10:32
+464,21403,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-07-21 03:18:49,2026-07-21 03:18:49
+465,7540,2,"No estoy satisfecho, funciona a medias.",2026-10-02 19:21:47,2026-10-02 19:21:47
+466,25365,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-13 11:01:23,2026-12-13 11:01:23
+467,12133,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-05 23:54:25,2026-10-05 23:54:25
+468,7230,5,"Todo perfecto, 100% recomendado.",2026-10-09 19:03:13,2026-10-09 19:03:13
+469,24287,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-03 09:05:26,2026-10-03 09:05:26
+470,22354,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-08 04:00:24,2026-10-08 04:00:24
+471,9332,4,"Buen producto, buena relación calidad-precio.",2026-11-18 22:03:14,2026-11-18 22:03:14
+472,17820,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-03 01:23:03,2026-12-03 01:23:03
+473,17247,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-24 19:32:59,2026-11-24 19:32:59
+474,8919,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-07 15:03:23,2026-12-07 15:03:23
+475,1925,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-22 23:25:02,2026-12-22 23:25:02
+476,3397,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-21 19:03:57,2026-10-21 19:03:57
+477,22355,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-28 17:05:49,2026-10-28 17:05:49
+478,29378,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-04 18:27:54,2026-11-04 18:27:54
+479,9761,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-11 19:28:13,2026-12-11 19:28:13
+480,1661,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-17 18:46:53,2026-07-17 18:46:53
+481,139,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-19 15:42:10,2026-08-19 15:42:10
+482,11706,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-04 03:25:07,2026-11-04 03:25:07
+483,27366,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-18 18:59:02,2026-09-18 18:59:02
+484,4837,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-22 13:39:16,2026-12-22 13:39:16
+485,22467,2,"Calidad regular, esperaba mucho más por el precio.",2026-08-07 19:25:42,2026-08-07 19:25:42
+486,9282,3,"Entrega puntual, aunque la calidad es promedio.",2026-04-12 05:37:01,2026-04-12 05:37:01
+487,5812,2,"Calidad regular, esperaba mucho más por el precio.",2026-08-25 12:26:41,2026-08-25 12:26:41
+488,26245,3,"Bien a secas, ni excelente ni terrible.",2026-11-22 06:49:08,2026-11-22 06:49:08
+489,15588,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-30 17:51:21,2026-11-30 17:51:21
+490,19390,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-20 13:14:32,2026-11-20 13:14:32
+491,24942,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-12 08:23:44,2026-12-12 08:23:44
+492,15123,4,"Buen producto, buena relación calidad-precio.",2026-08-26 11:44:59,2026-08-26 11:44:59
+493,19680,5,"Todo perfecto, 100% recomendado.",2026-08-17 06:06:09,2026-08-17 06:06:09
+494,331,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-09 22:19:24,2026-12-09 22:19:24
+495,29530,3,"Producto aceptable, cumple su función básica.",2026-07-16 10:50:45,2026-07-16 10:50:45
+496,2820,5,"Todo perfecto, 100% recomendado.",2026-12-09 11:02:02,2026-12-09 11:02:02
+497,24405,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-22 00:04:22,2026-12-22 00:04:22
+498,5439,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-18 10:56:29,2026-11-18 10:56:29
+499,19205,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-10 02:43:08,2026-12-10 02:43:08
+500,1340,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-28 10:32:10,2026-10-28 10:32:10
+501,13105,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-10 22:27:56,2026-10-10 22:27:56
+502,20569,4,"Buen producto, buena relación calidad-precio.",2026-10-02 11:06:53,2026-10-02 11:06:53
+503,19414,5,"Todo perfecto, 100% recomendado.",2026-11-05 23:21:18,2026-11-05 23:21:18
+504,5403,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-27 06:51:54,2026-11-27 06:51:54
+505,15197,4,"Buen producto, buena relación calidad-precio.",2026-11-07 06:35:01,2026-11-07 06:35:01
+506,4719,1,"Producto defectuoso, no cumple con lo esperado.",2026-02-15 03:14:16,2026-02-15 03:14:16
+507,1565,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-11 04:11:55,2026-11-11 04:11:55
+508,10872,2,"No estoy satisfecho, funciona a medias.",2026-09-25 02:32:30,2026-09-25 02:32:30
+509,12950,3,"Producto aceptable, cumple su función básica.",2026-08-30 01:40:15,2026-08-30 01:40:15
+510,28331,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-31 12:34:49,2026-08-31 12:34:49
+511,1490,4,"Buen producto, buena relación calidad-precio.",2026-05-20 09:11:30,2026-05-20 09:11:30
+512,12672,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-15 10:47:07,2026-12-15 10:47:07
+513,7513,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-05 12:46:36,2026-10-05 12:46:36
+514,24026,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-04-13 13:26:00,2026-04-13 13:26:00
+515,8861,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-12 20:06:15,2026-07-12 20:06:15
+516,23448,2,"No estoy satisfecho, funciona a medias.",2026-12-19 17:29:37,2026-12-19 17:29:37
+517,3779,4,"Buen producto, buena relación calidad-precio.",2026-10-18 03:27:44,2026-10-18 03:27:44
+518,12511,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-22 07:20:37,2026-12-22 07:20:37
+519,27670,3,"Bien a secas, ni excelente ni terrible.",2026-12-07 15:44:19,2026-12-07 15:44:19
+520,19644,3,"Bien a secas, ni excelente ni terrible.",2026-11-07 18:25:18,2026-11-07 18:25:18
+521,29317,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-15 09:28:39,2026-12-15 09:28:39
+522,21947,5,"Todo perfecto, 100% recomendado.",2026-03-25 16:14:40,2026-03-25 16:14:40
+523,26562,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-28 11:01:30,2026-10-28 11:01:30
+524,5596,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-18 20:25:59,2026-11-18 20:25:59
+525,8439,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-23 22:40:16,2026-11-23 22:40:16
+526,5831,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-04-26 16:21:39,2026-04-26 16:21:39
+527,28433,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-07-23 09:25:14,2026-07-23 09:25:14
+528,28822,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-20 10:55:40,2026-11-20 10:55:40
+529,6320,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-22 14:01:39,2026-12-22 14:01:39
+530,14596,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-03 14:47:41,2026-12-03 14:47:41
+531,890,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-01 03:40:27,2026-12-01 03:40:27
+532,6380,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-27 09:39:44,2026-10-27 09:39:44
+533,26055,5,"Todo perfecto, 100% recomendado.",2026-09-23 15:11:24,2026-09-23 15:11:24
+534,11678,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-24 12:51:24,2026-11-24 12:51:24
+535,27783,3,"Producto aceptable, cumple su función básica.",2026-07-15 10:10:27,2026-07-15 10:10:27
+536,14581,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-03-03 17:45:44,2026-03-03 17:45:44
+537,28527,3,"Producto aceptable, cumple su función básica.",2026-11-30 16:12:36,2026-11-30 16:12:36
+538,23557,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-22 22:34:32,2026-09-22 22:34:32
+539,26005,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-12 02:06:44,2026-07-12 02:06:44
+540,28955,4,"Buen producto, buena relación calidad-precio.",2026-12-16 11:52:03,2026-12-16 11:52:03
+541,8816,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-07-05 23:29:50,2026-07-05 23:29:50
+542,29596,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-09 17:00:14,2026-08-09 17:00:14
+543,5744,5,"Todo perfecto, 100% recomendado.",2026-12-22 21:13:27,2026-12-22 21:13:27
+544,27984,3,"Producto aceptable, cumple su función básica.",2026-11-06 17:53:20,2026-11-06 17:53:20
+545,24766,4,"Cumple perfectamente con la descripción, recomendado.",2026-06-24 03:30:06,2026-06-24 03:30:06
+546,4020,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-04 11:04:06,2026-10-04 11:04:06
+547,13572,1,"Producto defectuoso, no cumple con lo esperado.",2026-06-06 11:39:03,2026-06-06 11:39:03
+548,1427,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-02 23:35:43,2026-11-02 23:35:43
+549,16622,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-18 02:53:27,2026-07-18 02:53:27
+550,7938,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-21 16:28:06,2026-12-21 16:28:06
+551,7112,4,"Buen producto, buena relación calidad-precio.",2026-10-03 08:08:26,2026-10-03 08:08:26
+552,16265,3,"Bien a secas, ni excelente ni terrible.",2026-02-20 15:40:18,2026-02-20 15:40:18
+553,12323,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-07 21:39:21,2026-12-07 21:39:21
+554,10735,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-17 15:44:36,2026-10-17 15:44:36
+555,28296,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-21 14:40:09,2026-12-21 14:40:09
+556,8084,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-06-24 08:20:48,2026-06-24 08:20:48
+557,7948,2,"No estoy satisfecho, funciona a medias.",2026-10-22 08:11:09,2026-10-22 08:11:09
+558,844,4,"Buen producto, buena relación calidad-precio.",2026-12-03 02:46:17,2026-12-03 02:46:17
+559,23235,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-15 04:17:27,2026-10-15 04:17:27
+560,6858,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-20 15:46:00,2026-12-20 15:46:00
+561,14115,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-07-16 00:28:55,2026-07-16 00:28:55
+562,11571,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-27 13:46:39,2026-08-27 13:46:39
+563,9809,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-18 22:44:25,2026-11-18 22:44:25
+564,2627,4,"Cumple perfectamente con la descripción, recomendado.",2026-06-16 07:27:11,2026-06-16 07:27:11
+565,27444,5,"Todo perfecto, 100% recomendado.",2026-07-14 02:12:27,2026-07-14 02:12:27
+566,9821,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-21 08:15:45,2026-12-21 08:15:45
+567,12375,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-27 19:53:39,2026-11-27 19:53:39
+568,22600,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-14 15:36:05,2026-12-14 15:36:05
+569,17941,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-28 20:11:41,2026-08-28 20:11:41
+570,14188,1,"Pésima calidad, solicité devolución de inmediato.",2026-03-23 17:03:28,2026-03-23 17:03:28
+571,23951,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-05 09:19:22,2026-12-05 09:19:22
+572,29870,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-23 01:49:23,2026-11-23 01:49:23
+573,11653,2,"No estoy satisfecho, funciona a medias.",2026-08-11 03:07:30,2026-08-11 03:07:30
+574,962,5,"Todo perfecto, 100% recomendado.",2026-10-26 05:14:09,2026-10-26 05:14:09
+575,4262,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-22 01:18:51,2026-12-22 01:18:51
+576,9261,2,"Calidad regular, esperaba mucho más por el precio.",2026-06-01 05:36:09,2026-06-01 05:36:09
+577,6356,2,"No estoy satisfecho, funciona a medias.",2026-10-27 07:52:07,2026-10-27 07:52:07
+578,20510,3,"Entrega puntual, aunque la calidad es promedio.",2026-02-04 13:12:01,2026-02-04 13:12:01
+579,9374,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-24 22:21:39,2026-10-24 22:21:39
+580,1419,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-13 21:58:31,2026-11-13 21:58:31
+581,4041,3,"Producto aceptable, cumple su función básica.",2026-06-28 15:30:42,2026-06-28 15:30:42
+582,21110,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-21 12:47:11,2026-12-21 12:47:11
+583,15378,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-30 04:45:51,2026-08-30 04:45:51
+584,12210,3,"Bien a secas, ni excelente ni terrible.",2026-11-30 05:25:48,2026-11-30 05:25:48
+585,25759,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-08 06:13:01,2026-11-08 06:13:01
+586,27941,2,"Calidad regular, esperaba mucho más por el precio.",2026-06-02 22:43:05,2026-06-02 22:43:05
+587,11063,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-07-11 05:55:43,2026-07-11 05:55:43
+588,15434,4,"Buen producto, buena relación calidad-precio.",2026-10-04 15:59:38,2026-10-04 15:59:38
+589,21445,5,"Todo perfecto, 100% recomendado.",2026-06-29 01:00:37,2026-06-29 01:00:37
+590,18002,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-06 06:51:26,2026-11-06 06:51:26
+591,4275,5,"Todo perfecto, 100% recomendado.",2026-08-04 09:36:41,2026-08-04 09:36:41
+592,13685,1,"Producto defectuoso, no cumple con lo esperado.",2026-09-17 06:17:06,2026-09-17 06:17:06
+593,20290,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-07-20 05:04:58,2026-07-20 05:04:58
+594,6775,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-22 01:35:31,2026-12-22 01:35:31
+595,9047,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-08 02:57:34,2026-12-08 02:57:34
+596,1687,1,"Producto defectuoso, no cumple con lo esperado.",2026-08-03 18:45:00,2026-08-03 18:45:00
+597,25040,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-14 14:34:42,2026-08-14 14:34:42
+598,15429,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-04 06:37:55,2026-09-04 06:37:55
+599,87,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-14 16:18:30,2026-12-14 16:18:30
+600,18337,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-13 14:34:32,2026-09-13 14:34:32
+601,28647,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-09 15:42:26,2026-11-09 15:42:26
+602,18994,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-31 07:21:36,2026-10-31 07:21:36
+603,24254,3,"Bien a secas, ni excelente ni terrible.",2026-11-21 16:59:52,2026-11-21 16:59:52
+604,25416,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-01 08:37:14,2026-07-01 08:37:14
+605,26270,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-21 11:08:55,2026-11-21 11:08:55
+606,26077,2,"No estoy satisfecho, funciona a medias.",2026-05-21 07:43:21,2026-05-21 07:43:21
+607,23581,2,"No estoy satisfecho, funciona a medias.",2026-08-03 08:50:40,2026-08-03 08:50:40
+608,7010,4,"Buen producto, buena relación calidad-precio.",2026-11-24 08:09:33,2026-11-24 08:09:33
+609,12939,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-30 08:44:29,2026-11-30 08:44:29
+610,15256,4,"Cumple perfectamente con la descripción, recomendado.",2026-05-27 06:42:13,2026-05-27 06:42:13
+611,2647,2,"No estoy satisfecho, funciona a medias.",2026-12-11 15:58:14,2026-12-11 15:58:14
+612,23357,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-26 20:47:55,2026-11-26 20:47:55
+613,11634,5,"Todo perfecto, 100% recomendado.",2026-08-02 04:06:40,2026-08-02 04:06:40
+614,22020,5,"Todo perfecto, 100% recomendado.",2026-11-11 22:35:53,2026-11-11 22:35:53
+615,11070,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-22 08:55:59,2026-08-22 08:55:59
+616,29101,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-30 01:07:51,2026-11-30 01:07:51
+617,4621,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-03-03 15:58:21,2026-03-03 15:58:21
+618,25424,3,"Entrega puntual, aunque la calidad es promedio.",2026-07-25 06:45:51,2026-07-25 06:45:51
+619,10585,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-01 15:59:35,2026-09-01 15:59:35
+620,17868,3,"Bien a secas, ni excelente ni terrible.",2026-11-17 00:06:14,2026-11-17 00:06:14
+621,10911,3,"Entrega puntual, aunque la calidad es promedio.",2026-09-27 23:40:49,2026-09-27 23:40:49
+622,23447,2,"No estoy satisfecho, funciona a medias.",2026-10-17 20:19:07,2026-10-17 20:19:07
+623,14492,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-19 21:48:51,2026-10-19 21:48:51
+624,11516,3,"Bien a secas, ni excelente ni terrible.",2026-10-20 11:10:27,2026-10-20 11:10:27
+625,14293,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-02-06 01:10:31,2026-02-06 01:10:31
+626,24654,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-01 04:23:42,2026-12-01 04:23:42
+627,10406,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-21 22:12:14,2026-11-21 22:12:14
+628,19459,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-29 23:22:32,2026-10-29 23:22:32
+629,4716,2,"No estoy satisfecho, funciona a medias.",2026-12-01 09:47:45,2026-12-01 09:47:45
+630,6829,4,"Buen producto, buena relación calidad-precio.",2026-08-21 04:55:30,2026-08-21 04:55:30
+631,14853,1,"Producto defectuoso, no cumple con lo esperado.",2026-08-17 13:18:18,2026-08-17 13:18:18
+632,23383,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-26 06:30:14,2026-11-26 06:30:14
+633,13457,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-17 03:02:01,2026-12-17 03:02:01
+634,23868,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-07 06:56:44,2026-12-07 06:56:44
+635,26507,2,"No estoy satisfecho, funciona a medias.",2026-05-31 15:25:19,2026-05-31 15:25:19
+636,6211,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-03 14:29:25,2026-12-03 14:29:25
+637,21799,4,"Buen producto, buena relación calidad-precio.",2026-11-21 22:03:39,2026-11-21 22:03:39
+638,20025,5,"Todo perfecto, 100% recomendado.",2026-09-05 13:59:17,2026-09-05 13:59:17
+639,10604,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-21 15:55:32,2026-11-21 15:55:32
+640,14379,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-23 17:34:56,2026-11-23 17:34:56
+641,19258,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-22 18:26:54,2026-12-22 18:26:54
+642,22,2,"Calidad regular, esperaba mucho más por el precio.",2026-06-21 17:19:15,2026-06-21 17:19:15
+643,10701,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-24 14:17:37,2026-11-24 14:17:37
+644,10105,5,"Todo perfecto, 100% recomendado.",2026-12-11 10:35:34,2026-12-11 10:35:34
+645,7515,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-19 06:16:12,2026-10-19 06:16:12
+646,15199,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-12 09:08:21,2026-10-12 09:08:21
+647,27927,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-15 20:16:41,2026-10-15 20:16:41
+648,20460,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-22 03:44:06,2026-12-22 03:44:06
+649,21485,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-30 20:17:26,2026-10-30 20:17:26
+650,23053,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-14 04:33:42,2026-12-14 04:33:42
+651,11364,3,"Producto aceptable, cumple su función básica.",2026-12-06 12:22:54,2026-12-06 12:22:54
+652,16484,3,"Bien a secas, ni excelente ni terrible.",2026-12-07 07:35:40,2026-12-07 07:35:40
+653,15587,2,"No estoy satisfecho, funciona a medias.",2026-05-07 08:01:11,2026-05-07 08:01:11
+654,15600,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-05 06:09:31,2026-06-05 06:09:31
+655,23811,3,"Entrega puntual, aunque la calidad es promedio.",2026-07-03 08:11:38,2026-07-03 08:11:38
+656,7644,2,"No estoy satisfecho, funciona a medias.",2026-11-28 00:15:40,2026-11-28 00:15:40
+657,17995,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-18 22:53:21,2026-09-18 22:53:21
+658,16686,4,"Cumple perfectamente con la descripción, recomendado.",2026-06-20 23:48:49,2026-06-20 23:48:49
+659,28242,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-09 15:17:00,2026-12-09 15:17:00
+660,28330,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-07-18 23:50:23,2026-07-18 23:50:23
+661,26022,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-12 19:55:02,2026-09-12 19:55:02
+662,6051,1,"Pésima calidad, solicité devolución de inmediato.",2026-07-14 11:25:18,2026-07-14 11:25:18
+663,23195,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-31 07:19:30,2026-10-31 07:19:30
+664,3140,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-20 12:00:54,2026-11-20 12:00:54
+665,9978,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-04-06 23:12:12,2026-04-06 23:12:12
+666,18176,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-08 22:52:51,2026-10-08 22:52:51
+667,23349,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-11 17:52:01,2026-10-11 17:52:01
+668,22305,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-23 05:44:23,2026-10-23 05:44:23
+669,21905,3,"Bien a secas, ni excelente ni terrible.",2026-10-16 00:17:53,2026-10-16 00:17:53
+670,11769,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-12 01:27:59,2026-11-12 01:27:59
+671,3424,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-06-20 10:12:19,2026-06-20 10:12:19
+672,26604,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-29 07:54:44,2026-07-29 07:54:44
+673,8355,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-09-28 18:08:15,2026-09-28 18:08:15
+674,23663,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-08 08:04:43,2026-12-08 08:04:43
+675,10951,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-07-01 20:20:07,2026-07-01 20:20:07
+676,7995,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-05-12 09:28:15,2026-05-12 09:28:15
+677,7082,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-14 16:22:16,2026-10-14 16:22:16
+678,5385,2,"No estoy satisfecho, funciona a medias.",2026-10-14 01:57:20,2026-10-14 01:57:20
+679,880,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-12 10:19:49,2026-11-12 10:19:49
+680,1752,5,"Todo perfecto, 100% recomendado.",2026-06-20 08:10:21,2026-06-20 08:10:21
+681,8683,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-13 01:43:40,2026-10-13 01:43:40
+682,16748,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-07 21:39:49,2026-10-07 21:39:49
+683,21643,5,"Excelente calidad, superó mis expectativas por completo.",2026-03-24 10:31:22,2026-03-24 10:31:22
+684,27241,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-16 05:38:08,2026-11-16 05:38:08
+685,2745,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-04-30 18:21:12,2026-04-30 18:21:12
+686,16080,3,"Producto aceptable, cumple su función básica.",2026-12-11 00:10:41,2026-12-11 00:10:41
+687,14666,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-30 18:04:36,2026-09-30 18:04:36
+688,22227,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-04-23 09:36:37,2026-04-23 09:36:37
+689,20274,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-28 23:12:06,2026-11-28 23:12:06
+690,6905,5,"Excelente calidad, superó mis expectativas por completo.",2026-06-11 02:07:11,2026-06-11 02:07:11
+691,25380,4,"Buen producto, buena relación calidad-precio.",2026-12-15 07:13:07,2026-12-15 07:13:07
+692,24619,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-06-05 01:14:00,2026-06-05 01:14:00
+693,13629,5,"Todo perfecto, 100% recomendado.",2026-08-09 02:07:50,2026-08-09 02:07:50
+694,17456,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-19 12:07:07,2026-11-19 12:07:07
+695,14187,1,"Producto defectuoso, no cumple con lo esperado.",2026-02-25 12:19:47,2026-02-25 12:19:47
+696,8646,3,"Producto aceptable, cumple su función básica.",2026-12-08 22:15:38,2026-12-08 22:15:38
+697,5388,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-23 15:29:03,2026-11-23 15:29:03
+698,23111,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-06-07 21:26:21,2026-06-07 21:26:21
+699,24303,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-10 04:32:49,2026-10-10 04:32:49
+700,208,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-08 16:56:47,2026-12-08 16:56:47
+701,26601,2,"No estoy satisfecho, funciona a medias.",2026-10-01 22:00:26,2026-10-01 22:00:26
+702,27292,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-25 09:08:37,2026-11-25 09:08:37
+703,3939,5,"Todo perfecto, 100% recomendado.",2026-12-01 10:24:39,2026-12-01 10:24:39
+704,27612,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-12 16:28:33,2026-09-12 16:28:33
+705,15050,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-17 09:46:55,2026-11-17 09:46:55
+706,7841,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-13 16:19:11,2026-12-13 16:19:11
+707,6284,4,"Buen producto, buena relación calidad-precio.",2026-10-12 05:20:39,2026-10-12 05:20:39
+708,24606,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-08 16:43:35,2026-11-08 16:43:35
+709,18234,3,"Producto aceptable, cumple su función básica.",2026-06-19 07:13:51,2026-06-19 07:13:51
+710,16448,4,"Buen producto, buena relación calidad-precio.",2026-11-18 12:35:37,2026-11-18 12:35:37
+711,1911,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-08 20:51:06,2026-11-08 20:51:06
+712,19580,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-11 09:07:17,2026-12-11 09:07:17
+713,8847,5,"Excelente calidad, superó mis expectativas por completo.",2026-02-06 23:22:25,2026-02-06 23:22:25
+714,4514,4,"Buen producto, buena relación calidad-precio.",2026-07-25 15:28:55,2026-07-25 15:28:55
+715,16124,3,"Producto aceptable, cumple su función básica.",2026-11-18 04:47:53,2026-11-18 04:47:53
+716,4933,2,"No estoy satisfecho, funciona a medias.",2026-11-15 00:39:15,2026-11-15 00:39:15
+717,28488,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-08-30 15:28:49,2026-08-30 15:28:49
+718,16449,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-03 04:01:23,2026-12-03 04:01:23
+719,23472,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-17 23:06:41,2026-10-17 23:06:41
+720,18770,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-14 08:39:54,2026-06-14 08:39:54
+721,19615,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-03 15:36:41,2026-10-03 15:36:41
+722,21059,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-20 00:39:31,2026-09-20 00:39:31
+723,11212,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-20 06:16:56,2026-09-20 06:16:56
+724,29486,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-15 07:46:15,2026-12-15 07:46:15
+725,15639,1,"Pésima calidad, solicité devolución de inmediato.",2026-07-01 11:07:45,2026-07-01 11:07:45
+726,21683,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-27 12:40:19,2026-07-27 12:40:19
+727,25410,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-13 10:52:36,2026-10-13 10:52:36
+728,17772,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-23 00:49:37,2026-09-23 00:49:37
+729,15107,5,"Todo perfecto, 100% recomendado.",2026-12-12 03:11:29,2026-12-12 03:11:29
+730,19257,5,"Todo perfecto, 100% recomendado.",2026-11-25 16:56:07,2026-11-25 16:56:07
+731,15789,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-20 02:24:40,2026-12-20 02:24:40
+732,5743,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-10 00:30:06,2026-11-10 00:30:06
+733,26311,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-11 15:31:25,2026-09-11 15:31:25
+734,16736,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-30 05:16:57,2026-11-30 05:16:57
+735,15891,2,"No estoy satisfecho, funciona a medias.",2026-11-13 11:43:01,2026-11-13 11:43:01
+736,9205,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-09-27 08:11:47,2026-09-27 08:11:47
+737,26640,4,"Buen producto, buena relación calidad-precio.",2026-07-16 06:51:21,2026-07-16 06:51:21
+738,8796,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-16 00:39:42,2026-09-16 00:39:42
+739,22476,3,"Producto aceptable, cumple su función básica.",2026-12-15 06:38:24,2026-12-15 06:38:24
+740,9775,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-09 06:37:06,2026-12-09 06:37:06
+741,29513,2,"Calidad regular, esperaba mucho más por el precio.",2026-07-14 16:39:50,2026-07-14 16:39:50
+742,27579,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-07 18:41:50,2026-09-07 18:41:50
+743,18382,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-09 07:19:53,2026-10-09 07:19:53
+744,17110,5,"Excelente calidad, superó mis expectativas por completo.",2026-02-11 22:41:55,2026-02-11 22:41:55
+745,22152,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-10 10:42:01,2026-11-10 10:42:01
+746,8499,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-04 19:10:46,2026-12-04 19:10:46
+747,9703,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-10 07:55:04,2026-12-10 07:55:04
+748,15532,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-18 06:18:14,2026-11-18 06:18:14
+749,2890,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-27 00:33:10,2026-10-27 00:33:10
+750,25211,1,"Pésima calidad, solicité devolución de inmediato.",2026-07-09 05:43:05,2026-07-09 05:43:05
+751,10072,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-13 06:17:01,2026-12-13 06:17:01
+752,8345,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-07-02 16:02:10,2026-07-02 16:02:10
+753,9575,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-07-12 16:41:02,2026-07-12 16:41:02
+754,11801,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-28 19:56:42,2026-09-28 19:56:42
+755,11274,5,"Todo perfecto, 100% recomendado.",2026-11-07 18:30:43,2026-11-07 18:30:43
+756,19037,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-03 04:35:16,2026-09-03 04:35:16
+757,2979,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-18 11:11:13,2026-11-18 11:11:13
+758,5094,3,"Producto aceptable, cumple su función básica.",2026-11-26 12:55:35,2026-11-26 12:55:35
+759,5508,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-13 21:45:34,2026-09-13 21:45:34
+760,8225,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-05-28 04:20:50,2026-05-28 04:20:50
+761,13592,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-12 14:00:45,2026-11-12 14:00:45
+762,24532,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-15 17:29:23,2026-11-15 17:29:23
+763,5562,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-02 07:14:59,2026-09-02 07:14:59
+764,24961,1,"Producto defectuoso, no cumple con lo esperado.",2026-04-02 17:46:42,2026-04-02 17:46:42
+765,7648,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-08 07:07:46,2026-11-08 07:07:46
+766,2364,5,"Todo perfecto, 100% recomendado.",2026-12-15 06:16:25,2026-12-15 06:16:25
+767,14684,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-09-17 02:24:47,2026-09-17 02:24:47
+768,14469,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-10 09:26:42,2026-11-10 09:26:42
+769,11646,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-02 06:52:35,2026-12-02 06:52:35
+770,19115,3,"Producto aceptable, cumple su función básica.",2026-10-14 05:47:37,2026-10-14 05:47:37
+771,16514,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-02 03:38:24,2026-12-02 03:38:24
+772,14699,4,"Buen producto, buena relación calidad-precio.",2026-12-12 13:47:07,2026-12-12 13:47:07
+773,2301,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-27 11:15:56,2026-11-27 11:15:56
+774,7337,5,"Todo perfecto, 100% recomendado.",2026-08-26 04:30:41,2026-08-26 04:30:41
+775,14837,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-05 02:27:09,2026-12-05 02:27:09
+776,13806,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-23 09:59:03,2026-07-23 09:59:03
+777,27287,5,"Todo perfecto, 100% recomendado.",2026-09-21 11:05:11,2026-09-21 11:05:11
+778,20622,3,"Producto aceptable, cumple su función básica.",2026-12-17 01:03:28,2026-12-17 01:03:28
+779,24600,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-19 18:47:02,2026-11-19 18:47:02
+780,670,2,"Calidad regular, esperaba mucho más por el precio.",2026-07-07 14:17:11,2026-07-07 14:17:11
+781,27149,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-18 05:57:41,2026-12-18 05:57:41
+782,20275,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-16 05:46:23,2026-12-16 05:46:23
+783,13500,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-22 08:38:41,2026-12-22 08:38:41
+784,16813,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-14 21:57:16,2026-11-14 21:57:16
+785,225,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-27 09:13:40,2026-09-27 09:13:40
+786,12405,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-04 04:06:07,2026-10-04 04:06:07
+787,10496,1,"Producto defectuoso, no cumple con lo esperado.",2026-05-13 23:09:20,2026-05-13 23:09:20
+788,26680,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-08 23:24:46,2026-12-08 23:24:46
+789,13822,2,"Calidad regular, esperaba mucho más por el precio.",2026-02-26 10:20:11,2026-02-26 10:20:11
+790,14809,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-07 07:42:50,2026-12-07 07:42:50
+791,18979,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-28 17:24:59,2026-11-28 17:24:59
+792,26462,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-13 02:53:44,2026-08-13 02:53:44
+793,25993,5,"Todo perfecto, 100% recomendado.",2026-05-31 13:19:39,2026-05-31 13:19:39
+794,19216,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-07-02 21:44:19,2026-07-02 21:44:19
+795,21352,1,"Producto defectuoso, no cumple con lo esperado.",2026-08-07 15:32:30,2026-08-07 15:32:30
+796,7885,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-14 21:58:26,2026-12-14 21:58:26
+797,17240,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-10 10:45:24,2026-11-10 10:45:24
+798,7857,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-09 15:14:27,2026-07-09 15:14:27
+799,9616,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-19 01:48:46,2026-10-19 01:48:46
+800,15416,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-13 08:28:25,2026-10-13 08:28:25
+801,29316,1,"Pésima calidad, solicité devolución de inmediato.",2026-07-27 02:17:53,2026-07-27 02:17:53
+802,1006,3,"Producto aceptable, cumple su función básica.",2026-10-03 20:58:44,2026-10-03 20:58:44
+803,13794,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-07-23 19:25:26,2026-07-23 19:25:26
+804,11848,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-15 02:20:38,2026-12-15 02:20:38
+805,23520,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-08 14:37:07,2026-11-08 14:37:07
+806,23929,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-02 20:41:20,2026-12-02 20:41:20
+807,14346,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-07-15 03:48:58,2026-07-15 03:48:58
+808,25575,3,"Producto aceptable, cumple su función básica.",2026-11-17 05:03:49,2026-11-17 05:03:49
+809,5903,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-25 21:50:31,2026-10-25 21:50:31
+810,16546,5,"Todo perfecto, 100% recomendado.",2026-10-14 12:38:33,2026-10-14 12:38:33
+811,4722,5,"Todo perfecto, 100% recomendado.",2026-06-02 11:42:53,2026-06-02 11:42:53
+812,22004,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-06-15 23:24:39,2026-06-15 23:24:39
+813,29756,5,"Todo perfecto, 100% recomendado.",2026-08-16 08:11:20,2026-08-16 08:11:20
+814,951,4,"Buen producto, buena relación calidad-precio.",2026-10-25 20:49:03,2026-10-25 20:49:03
+815,13976,4,"Buen producto, buena relación calidad-precio.",2026-05-31 13:41:34,2026-05-31 13:41:34
+816,20939,3,"Bien a secas, ni excelente ni terrible.",2026-06-21 21:38:52,2026-06-21 21:38:52
+817,19866,3,"Bien a secas, ni excelente ni terrible.",2026-11-18 13:19:26,2026-11-18 13:19:26
+818,23317,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-18 16:31:24,2026-08-18 16:31:24
+819,954,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-04 01:06:01,2026-09-04 01:06:01
+820,3108,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-13 19:45:18,2026-09-13 19:45:18
+821,22649,3,"Entrega puntual, aunque la calidad es promedio.",2026-09-10 01:18:10,2026-09-10 01:18:10
+822,15157,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-07 22:05:14,2026-10-07 22:05:14
+823,5003,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-30 01:25:26,2026-11-30 01:25:26
+824,16317,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-12 04:23:22,2026-09-12 04:23:22
+825,6459,3,"Bien a secas, ni excelente ni terrible.",2026-12-05 18:14:22,2026-12-05 18:14:22
+826,1912,3,"Producto aceptable, cumple su función básica.",2026-10-13 00:02:04,2026-10-13 00:02:04
+827,9221,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-04 23:34:08,2026-09-04 23:34:08
+828,28733,4,"Buen producto, buena relación calidad-precio.",2026-11-15 13:30:29,2026-11-15 13:30:29
+829,11543,2,"Calidad regular, esperaba mucho más por el precio.",2026-08-09 03:09:34,2026-08-09 03:09:34
+830,7594,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-07 05:35:11,2026-07-07 05:35:11
+831,16056,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-25 21:11:11,2026-11-25 21:11:11
+832,11531,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-15 07:51:49,2026-12-15 07:51:49
+833,11886,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-22 19:02:58,2026-11-22 19:02:58
+834,27000,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-30 08:00:43,2026-11-30 08:00:43
+835,28349,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-22 06:32:37,2026-11-22 06:32:37
+836,9803,3,"Producto aceptable, cumple su función básica.",2026-11-29 16:02:38,2026-11-29 16:02:38
+837,26643,3,"Producto aceptable, cumple su función básica.",2026-07-06 10:06:41,2026-07-06 10:06:41
+838,14890,2,"No estoy satisfecho, funciona a medias.",2026-12-11 13:12:39,2026-12-11 13:12:39
+839,8961,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-03 22:48:37,2026-10-03 22:48:37
+840,3023,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-11 15:21:28,2026-12-11 15:21:28
+841,16616,5,"Todo perfecto, 100% recomendado.",2026-10-29 12:04:27,2026-10-29 12:04:27
+842,658,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-17 18:55:34,2026-11-17 18:55:34
+843,26526,5,"Todo perfecto, 100% recomendado.",2026-09-15 18:55:24,2026-09-15 18:55:24
+844,29542,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-06 07:16:32,2026-06-06 07:16:32
+845,1968,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-24 08:36:40,2026-08-24 08:36:40
+846,12332,3,"Entrega puntual, aunque la calidad es promedio.",2026-09-17 00:09:07,2026-09-17 00:09:07
+847,7981,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-29 07:58:53,2026-10-29 07:58:53
+848,22878,3,"Entrega puntual, aunque la calidad es promedio.",2026-06-12 18:59:04,2026-06-12 18:59:04
+849,2577,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-22 06:25:58,2026-12-22 06:25:58
+850,27706,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-27 18:55:03,2026-10-27 18:55:03
+851,22919,4,"Buen producto, buena relación calidad-precio.",2026-08-17 16:04:57,2026-08-17 16:04:57
+852,1504,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-12 08:11:41,2026-09-12 08:11:41
+853,26730,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-29 16:22:45,2026-11-29 16:22:45
+854,1108,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-22 21:46:25,2026-12-22 21:46:25
+855,8797,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-01 08:33:31,2026-10-01 08:33:31
+856,7086,1,"Producto defectuoso, no cumple con lo esperado.",2026-04-29 06:48:22,2026-04-29 06:48:22
+857,693,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-20 22:27:11,2026-11-20 22:27:11
+858,21963,2,"No estoy satisfecho, funciona a medias.",2026-01-05 15:02:48,2026-01-05 15:02:48
+859,5555,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-08 10:36:51,2026-12-08 10:36:51
+860,8483,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-02 10:53:19,2026-10-02 10:53:19
+861,4673,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-12 14:46:14,2026-12-12 14:46:14
+862,16701,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-19 19:56:48,2026-11-19 19:56:48
+863,23549,5,"Todo perfecto, 100% recomendado.",2026-12-17 06:58:24,2026-12-17 06:58:24
+864,4244,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-11 16:05:59,2026-08-11 16:05:59
+865,19858,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-09 22:08:33,2026-12-09 22:08:33
+866,7809,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-21 08:26:57,2026-09-21 08:26:57
+867,16485,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-11 08:55:10,2026-12-11 08:55:10
+868,24725,4,"Cumple perfectamente con la descripción, recomendado.",2026-05-31 21:42:18,2026-05-31 21:42:18
+869,9104,2,"Calidad regular, esperaba mucho más por el precio.",2026-07-02 20:30:40,2026-07-02 20:30:40
+870,27191,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-21 01:39:49,2026-12-21 01:39:49
+871,13099,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-20 15:43:30,2026-10-20 15:43:30
+872,5983,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-09 23:11:01,2026-11-09 23:11:01
+873,21439,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-03 13:47:32,2026-10-03 13:47:32
+874,21499,1,"Producto defectuoso, no cumple con lo esperado.",2026-06-22 05:25:34,2026-06-22 05:25:34
+875,29249,2,"No estoy satisfecho, funciona a medias.",2026-12-07 09:25:33,2026-12-07 09:25:33
+876,29709,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-22 15:48:32,2026-08-22 15:48:32
+877,29607,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-28 08:09:43,2026-11-28 08:09:43
+878,27581,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-08-21 02:47:09,2026-08-21 02:47:09
+879,5874,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-04 20:26:00,2026-11-04 20:26:00
+880,10963,2,"No estoy satisfecho, funciona a medias.",2026-11-14 21:49:18,2026-11-14 21:49:18
+881,28936,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-26 09:44:04,2026-11-26 09:44:04
+882,20374,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-04 12:39:04,2026-12-04 12:39:04
+883,910,4,"Buen producto, buena relación calidad-precio.",2026-12-02 07:41:26,2026-12-02 07:41:26
+884,10979,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-21 00:11:56,2026-12-21 00:11:56
+885,20276,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-04 19:28:42,2026-11-04 19:28:42
+886,28732,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-22 16:27:02,2026-09-22 16:27:02
+887,13323,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-20 06:23:50,2026-10-20 06:23:50
+888,14059,3,"Producto aceptable, cumple su función básica.",2026-10-31 10:54:40,2026-10-31 10:54:40
+889,25263,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-29 05:31:20,2026-07-29 05:31:20
+890,7049,5,"Todo perfecto, 100% recomendado.",2026-05-25 07:23:06,2026-05-25 07:23:06
+891,2839,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-23 14:04:57,2026-06-23 14:04:57
+892,20943,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-01 14:30:56,2026-12-01 14:30:56
+893,24394,5,"Todo perfecto, 100% recomendado.",2026-08-29 01:55:38,2026-08-29 01:55:38
+894,22161,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-04 04:05:46,2026-10-04 04:05:46
+895,8597,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-17 05:39:09,2026-12-17 05:39:09
+896,3751,4,"Buen producto, buena relación calidad-precio.",2026-11-21 05:09:10,2026-11-21 05:09:10
+897,24645,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-17 15:54:23,2026-12-17 15:54:23
+898,27421,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-31 22:07:08,2026-08-31 22:07:08
+899,10625,5,"Todo perfecto, 100% recomendado.",2026-11-10 14:48:39,2026-11-10 14:48:39
+900,24103,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-30 03:49:08,2026-07-30 03:49:08
+901,21236,5,"Excelente calidad, superó mis expectativas por completo.",2026-06-27 11:33:18,2026-06-27 11:33:18
+902,4509,3,"Producto aceptable, cumple su función básica.",2026-02-15 17:06:16,2026-02-15 17:06:16
+903,19922,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-06 21:23:24,2026-11-06 21:23:24
+904,27796,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-22 09:12:37,2026-10-22 09:12:37
+905,1532,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-05 07:20:38,2026-09-05 07:20:38
+906,12269,5,"Excelente calidad, superó mis expectativas por completo.",2026-05-03 15:03:56,2026-05-03 15:03:56
+907,18806,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-21 05:49:00,2026-08-21 05:49:00
+908,15153,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-16 04:05:34,2026-09-16 04:05:34
+909,23267,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-14 23:53:31,2026-12-14 23:53:31
+910,13147,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-06 20:23:28,2026-09-06 20:23:28
+911,2603,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-05 08:06:46,2026-12-05 08:06:46
+912,17834,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-20 14:46:50,2026-12-20 14:46:50
+913,22806,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-21 07:12:42,2026-11-21 07:12:42
+914,12054,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-14 23:54:23,2026-12-14 23:54:23
+915,410,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-14 08:57:55,2026-09-14 08:57:55
+916,14836,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-21 12:43:52,2026-12-21 12:43:52
+917,17318,2,"Calidad regular, esperaba mucho más por el precio.",2026-04-12 10:58:22,2026-04-12 10:58:22
+918,3881,4,"Buen producto, buena relación calidad-precio.",2026-12-17 21:02:47,2026-12-17 21:02:47
+919,15346,5,"Todo perfecto, 100% recomendado.",2026-10-18 02:57:57,2026-10-18 02:57:57
+920,12850,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-12 00:28:05,2026-11-12 00:28:05
+921,22422,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-01 09:08:00,2026-10-01 09:08:00
+922,16230,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-03-20 06:11:17,2026-03-20 06:11:17
+923,24984,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-17 03:30:46,2026-10-17 03:30:46
+924,5565,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-22 18:54:11,2026-12-22 18:54:11
+925,15405,2,"Calidad regular, esperaba mucho más por el precio.",2026-07-14 00:30:45,2026-07-14 00:30:45
+926,6288,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-28 05:35:21,2026-10-28 05:35:21
+927,25948,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-08-31 21:09:28,2026-08-31 21:09:28
+928,18413,2,"No estoy satisfecho, funciona a medias.",2026-11-19 15:38:37,2026-11-19 15:38:37
+929,22890,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-15 03:25:16,2026-08-15 03:25:16
+930,9529,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-10 12:36:43,2026-10-10 12:36:43
+931,21807,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-10 00:53:09,2026-12-10 00:53:09
+932,18978,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-25 13:34:17,2026-11-25 13:34:17
+933,27487,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-16 22:43:31,2026-09-16 22:43:31
+934,17076,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-12 20:48:53,2026-12-12 20:48:53
+935,16461,1,"Producto defectuoso, no cumple con lo esperado.",2026-08-19 11:50:06,2026-08-19 11:50:06
+936,15412,3,"Producto aceptable, cumple su función básica.",2026-10-02 16:02:38,2026-10-02 16:02:38
+937,25857,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-09 14:15:31,2026-11-09 14:15:31
+938,20970,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-08 05:28:30,2026-11-08 05:28:30
+939,9472,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-31 00:30:57,2026-08-31 00:30:57
+940,11365,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-02 17:12:12,2026-12-02 17:12:12
+941,8711,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-01 06:44:13,2026-12-01 06:44:13
+942,3199,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-14 05:39:31,2026-12-14 05:39:31
+943,9814,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-01 20:52:35,2026-09-01 20:52:35
+944,15911,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-19 18:28:21,2026-11-19 18:28:21
+945,8644,3,"Producto aceptable, cumple su función básica.",2026-09-09 04:07:45,2026-09-09 04:07:45
+946,26593,1,"Producto defectuoso, no cumple con lo esperado.",2026-09-26 22:42:27,2026-09-26 22:42:27
+947,16453,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-29 11:49:18,2026-11-29 11:49:18
+948,20069,5,"Todo perfecto, 100% recomendado.",2026-09-11 06:27:59,2026-09-11 06:27:59
+949,21601,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-03 09:51:15,2026-12-03 09:51:15
+950,23505,1,"Pésima calidad, solicité devolución de inmediato.",2026-07-24 13:26:18,2026-07-24 13:26:18
+951,29306,4,"Buen producto, buena relación calidad-precio.",2026-12-18 10:24:17,2026-12-18 10:24:17
+952,11856,3,"Producto aceptable, cumple su función básica.",2026-11-11 03:21:22,2026-11-11 03:21:22
+953,1001,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-04 14:13:27,2026-09-04 14:13:27
+954,17449,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-05 16:39:44,2026-11-05 16:39:44
+955,11479,4,"Buen producto, buena relación calidad-precio.",2026-11-23 04:27:29,2026-11-23 04:27:29
+956,6461,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-09 11:38:47,2026-12-09 11:38:47
+957,17229,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-02 12:33:19,2026-11-02 12:33:19
+958,7602,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-07 11:37:49,2026-12-07 11:37:49
+959,12546,5,"Todo perfecto, 100% recomendado.",2026-09-19 22:32:14,2026-09-19 22:32:14
+960,9174,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-14 20:38:16,2026-10-14 20:38:16
+961,12010,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-06 00:04:01,2026-12-06 00:04:01
+962,9829,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-04-14 16:09:41,2026-04-14 16:09:41
+963,21081,2,"No estoy satisfecho, funciona a medias.",2026-10-05 02:36:48,2026-10-05 02:36:48
+964,24765,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-20 13:33:38,2026-11-20 13:33:38
+965,9752,3,"Producto aceptable, cumple su función básica.",2026-11-18 15:54:23,2026-11-18 15:54:23
+966,19523,5,"Todo perfecto, 100% recomendado.",2026-08-12 21:09:08,2026-08-12 21:09:08
+967,343,2,"No estoy satisfecho, funciona a medias.",2026-04-18 02:25:25,2026-04-18 02:25:25
+968,18203,2,"No estoy satisfecho, funciona a medias.",2026-09-10 03:05:27,2026-09-10 03:05:27
+969,6799,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-01 15:40:38,2026-10-01 15:40:38
+970,3163,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-22 03:15:43,2026-11-22 03:15:43
+971,8545,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-18 19:13:05,2026-10-18 19:13:05
+972,25429,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-03 10:39:45,2026-08-03 10:39:45
+973,28965,5,"Todo perfecto, 100% recomendado.",2026-11-17 00:31:31,2026-11-17 00:31:31
+974,29052,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-20 18:56:29,2026-10-20 18:56:29
+975,19503,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-20 01:35:14,2026-12-20 01:35:14
+976,26903,2,"No estoy satisfecho, funciona a medias.",2026-08-01 19:45:58,2026-08-01 19:45:58
+977,8524,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-11 04:15:17,2026-08-11 04:15:17
+978,24393,5,"Todo perfecto, 100% recomendado.",2026-08-11 19:40:31,2026-08-11 19:40:31
+979,16780,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-14 20:49:59,2026-10-14 20:49:59
+980,22741,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-09-12 00:27:36,2026-09-12 00:27:36
+981,25134,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-09 11:08:06,2026-12-09 11:08:06
+982,17333,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-25 14:09:16,2026-11-25 14:09:16
+983,15849,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-19 10:24:09,2026-12-19 10:24:09
+984,592,3,"Bien a secas, ni excelente ni terrible.",2026-02-21 08:39:57,2026-02-21 08:39:57
+985,3415,3,"Entrega puntual, aunque la calidad es promedio.",2026-07-05 23:16:40,2026-07-05 23:16:40
+986,10373,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-10 18:45:10,2026-12-10 18:45:10
+987,7902,3,"Entrega puntual, aunque la calidad es promedio.",2026-08-26 09:27:44,2026-08-26 09:27:44
+988,14347,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-03-09 09:44:56,2026-03-09 09:44:56
+989,24444,3,"Producto aceptable, cumple su función básica.",2026-10-23 05:53:24,2026-10-23 05:53:24
+990,8615,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-07 22:40:48,2026-11-07 22:40:48
+991,10810,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-07-20 01:45:07,2026-07-20 01:45:07
+992,23351,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-11 04:20:14,2026-09-11 04:20:14
+993,20540,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-09-18 22:02:55,2026-09-18 22:02:55
+994,13102,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-04 20:43:52,2026-09-04 20:43:52
+995,16690,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-27 08:49:59,2026-09-27 08:49:59
+996,19435,4,"Buen producto, buena relación calidad-precio.",2026-11-10 18:43:49,2026-11-10 18:43:49
+997,18756,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-04-21 02:28:08,2026-04-21 02:28:08
+998,12150,3,"Bien a secas, ni excelente ni terrible.",2026-12-09 04:07:20,2026-12-09 04:07:20
+999,15060,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-27 01:13:12,2026-10-27 01:13:12
+1000,26402,1,"Producto defectuoso, no cumple con lo esperado.",2026-08-01 14:37:31,2026-08-01 14:37:31
+1001,19355,3,"Bien a secas, ni excelente ni terrible.",2026-09-10 10:15:30,2026-09-10 10:15:30
+1002,11644,5,"Todo perfecto, 100% recomendado.",2026-08-08 02:11:42,2026-08-08 02:11:42
+1003,12406,1,"Producto defectuoso, no cumple con lo esperado.",2026-09-14 13:26:27,2026-09-14 13:26:27
+1004,24826,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-12 12:12:54,2026-12-12 12:12:54
+1005,16024,3,"Bien a secas, ni excelente ni terrible.",2026-09-01 14:39:46,2026-09-01 14:39:46
+1006,9549,3,"Entrega puntual, aunque la calidad es promedio.",2026-08-28 22:44:28,2026-08-28 22:44:28
+1007,10825,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-24 10:44:01,2026-11-24 10:44:01
+1008,8923,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-28 17:48:27,2026-11-28 17:48:27
+1009,8204,5,"Todo perfecto, 100% recomendado.",2026-10-06 02:00:40,2026-10-06 02:00:40
+1010,4494,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-03 17:11:39,2026-12-03 17:11:39
+1011,25480,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-24 01:54:28,2026-09-24 01:54:28
+1012,6846,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-26 18:49:51,2026-10-26 18:49:51
+1013,11115,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-20 17:17:34,2026-07-20 17:17:34
+1014,4439,3,"Producto aceptable, cumple su función básica.",2026-10-22 14:29:34,2026-10-22 14:29:34
+1015,26298,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-05 20:22:27,2026-09-05 20:22:27
+1016,18914,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-22 05:52:07,2026-09-22 05:52:07
+1017,27033,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-02 03:16:08,2026-11-02 03:16:08
+1018,24386,4,"Buen producto, buena relación calidad-precio.",2026-05-28 14:28:10,2026-05-28 14:28:10
+1019,6578,2,"No estoy satisfecho, funciona a medias.",2026-04-27 00:48:16,2026-04-27 00:48:16
+1020,6807,2,"Calidad regular, esperaba mucho más por el precio.",2026-07-27 21:15:46,2026-07-27 21:15:46
+1021,7763,4,"Buen producto, buena relación calidad-precio.",2026-10-17 06:37:05,2026-10-17 06:37:05
+1022,26122,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-02 03:39:28,2026-10-02 03:39:28
+1023,17104,3,"Entrega puntual, aunque la calidad es promedio.",2026-09-06 00:13:25,2026-09-06 00:13:25
+1024,9758,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-16 13:33:49,2026-09-16 13:33:49
+1025,25600,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-28 21:30:18,2026-11-28 21:30:18
+1026,20848,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-05 15:42:43,2026-09-05 15:42:43
+1027,26966,3,"Producto aceptable, cumple su función básica.",2026-09-27 08:26:27,2026-09-27 08:26:27
+1028,18514,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-20 09:31:50,2026-10-20 09:31:50
+1029,21113,3,"Producto aceptable, cumple su función básica.",2026-09-01 00:15:30,2026-09-01 00:15:30
+1030,9965,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-17 01:14:01,2026-11-17 01:14:01
+1031,3699,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-22 16:11:50,2026-08-22 16:11:50
+1032,6900,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-03 13:24:44,2026-09-03 13:24:44
+1033,10415,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-14 17:54:23,2026-11-14 17:54:23
+1034,8083,3,"Entrega puntual, aunque la calidad es promedio.",2026-08-25 11:38:36,2026-08-25 11:38:36
+1035,12817,4,"Buen producto, buena relación calidad-precio.",2026-09-10 04:55:57,2026-09-10 04:55:57
+1036,6381,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-03 22:54:30,2026-12-03 22:54:30
+1037,10641,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-03-22 17:37:47,2026-03-22 17:37:47
+1038,455,5,"Todo perfecto, 100% recomendado.",2026-05-03 09:05:09,2026-05-03 09:05:09
+1039,25021,2,"Calidad regular, esperaba mucho más por el precio.",2026-08-28 01:46:09,2026-08-28 01:46:09
+1040,28365,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-28 02:08:08,2026-10-28 02:08:08
+1041,4682,4,"Buen producto, buena relación calidad-precio.",2026-11-11 06:55:23,2026-11-11 06:55:23
+1042,9689,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-17 19:08:24,2026-12-17 19:08:24
+1043,1723,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-31 17:25:31,2026-08-31 17:25:31
+1044,2048,4,"Buen producto, buena relación calidad-precio.",2026-06-30 15:57:18,2026-06-30 15:57:18
+1045,19428,5,"Excelente calidad, superó mis expectativas por completo.",2026-05-07 11:50:49,2026-05-07 11:50:49
+1046,10302,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-12 03:14:27,2026-12-12 03:14:27
+1047,24657,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-16 14:00:52,2026-12-16 14:00:52
+1048,28268,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-14 06:37:06,2026-10-14 06:37:06
+1049,22481,5,"Excelente calidad, superó mis expectativas por completo.",2026-06-28 16:36:07,2026-06-28 16:36:07
+1050,26661,5,"Excelente calidad, superó mis expectativas por completo.",2026-08-21 18:09:49,2026-08-21 18:09:49
+1051,17334,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-05 22:19:27,2026-07-05 22:19:27
+1052,3766,5,"Todo perfecto, 100% recomendado.",2026-08-30 23:13:54,2026-08-30 23:13:54
+1053,396,2,"No estoy satisfecho, funciona a medias.",2026-12-14 13:24:54,2026-12-14 13:24:54
+1054,20204,2,"Calidad regular, esperaba mucho más por el precio.",2026-05-22 16:10:59,2026-05-22 16:10:59
+1055,10019,2,"Calidad regular, esperaba mucho más por el precio.",2026-08-24 09:20:44,2026-08-24 09:20:44
+1056,16587,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-08 04:06:04,2026-09-08 04:06:04
+1057,16870,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-17 01:37:07,2026-11-17 01:37:07
+1058,15544,3,"Bien a secas, ni excelente ni terrible.",2026-10-03 12:00:28,2026-10-03 12:00:28
+1059,12036,2,"No estoy satisfecho, funciona a medias.",2026-12-04 15:40:54,2026-12-04 15:40:54
+1060,6542,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-04 05:23:31,2026-10-04 05:23:31
+1061,1938,4,"Buen producto, buena relación calidad-precio.",2026-08-21 17:43:43,2026-08-21 17:43:43
+1062,8970,4,"Buen producto, buena relación calidad-precio.",2026-11-21 00:48:36,2026-11-21 00:48:36
+1063,16840,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-25 22:52:09,2026-11-25 22:52:09
+1064,4235,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-07 11:01:31,2026-11-07 11:01:31
+1065,2441,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-05 14:31:42,2026-12-05 14:31:42
+1066,14221,3,"Entrega puntual, aunque la calidad es promedio.",2026-08-07 07:19:53,2026-08-07 07:19:53
+1067,17380,2,"No estoy satisfecho, funciona a medias.",2026-03-08 00:29:44,2026-03-08 00:29:44
+1068,2783,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-21 19:36:29,2026-11-21 19:36:29
+1069,20308,2,"No estoy satisfecho, funciona a medias.",2026-12-04 15:20:29,2026-12-04 15:20:29
+1070,22221,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-14 04:39:49,2026-10-14 04:39:49
+1071,24232,3,"Entrega puntual, aunque la calidad es promedio.",2026-09-29 03:15:46,2026-09-29 03:15:46
+1072,2022,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-08 22:00:56,2026-12-08 22:00:56
+1073,5522,3,"Bien a secas, ni excelente ni terrible.",2026-12-19 05:58:26,2026-12-19 05:58:26
+1074,5441,3,"Bien a secas, ni excelente ni terrible.",2026-11-21 01:03:03,2026-11-21 01:03:03
+1075,19806,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-06-22 18:06:22,2026-06-22 18:06:22
+1076,28718,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-20 17:22:28,2026-09-20 17:22:28
+1077,3146,4,"Buen producto, buena relación calidad-precio.",2026-02-10 05:55:54,2026-02-10 05:55:54
+1078,8817,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-10 10:43:41,2026-07-10 10:43:41
+1079,4396,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-08-06 21:26:42,2026-08-06 21:26:42
+1080,19592,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-01 13:36:57,2026-12-01 13:36:57
+1081,27101,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-10 16:56:56,2026-07-10 16:56:56
+1082,14705,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-06 04:57:33,2026-08-06 04:57:33
+1083,21446,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-09 13:35:52,2026-12-09 13:35:52
+1084,21080,5,"Todo perfecto, 100% recomendado.",2026-08-09 13:52:48,2026-08-09 13:52:48
+1085,21891,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-03 02:39:30,2026-12-03 02:39:30
+1086,8015,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-02-26 14:57:46,2026-02-26 14:57:46
+1087,27517,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-08-23 21:15:15,2026-08-23 21:15:15
+1088,18434,2,"No estoy satisfecho, funciona a medias.",2026-09-24 05:27:13,2026-09-24 05:27:13
+1089,28422,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-28 09:23:21,2026-09-28 09:23:21
+1090,15902,2,"Calidad regular, esperaba mucho más por el precio.",2026-05-06 17:43:21,2026-05-06 17:43:21
+1091,15642,5,"Excelente calidad, superó mis expectativas por completo.",2026-01-21 19:31:36,2026-01-21 19:31:36
+1092,10455,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-08 01:14:56,2026-12-08 01:14:56
+1093,20790,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-22 11:36:36,2026-06-22 11:36:36
+1094,15160,2,"Calidad regular, esperaba mucho más por el precio.",2026-04-15 12:19:44,2026-04-15 12:19:44
+1095,10753,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-13 00:41:09,2026-11-13 00:41:09
+1096,20010,2,"Calidad regular, esperaba mucho más por el precio.",2026-08-18 11:26:59,2026-08-18 11:26:59
+1097,21957,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-16 12:59:00,2026-10-16 12:59:00
+1098,2233,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-13 09:01:15,2026-11-13 09:01:15
+1099,21558,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-15 17:25:55,2026-09-15 17:25:55
+1100,26187,3,"Bien a secas, ni excelente ni terrible.",2026-01-26 19:04:27,2026-01-26 19:04:27
+1101,3619,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-28 04:31:02,2026-11-28 04:31:02
+1102,27047,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-01 23:57:59,2026-11-01 23:57:59
+1103,7368,2,"No estoy satisfecho, funciona a medias.",2026-10-16 04:59:07,2026-10-16 04:59:07
+1104,22102,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-18 12:53:29,2026-11-18 12:53:29
+1105,7568,5,"Todo perfecto, 100% recomendado.",2026-09-14 19:40:30,2026-09-14 19:40:30
+1106,9351,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-31 17:18:37,2026-10-31 17:18:37
+1107,23242,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-22 13:39:28,2026-10-22 13:39:28
+1108,3002,4,"Cumple perfectamente con la descripción, recomendado.",2026-04-26 20:25:21,2026-04-26 20:25:21
+1109,5673,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-30 07:13:48,2026-10-30 07:13:48
+1110,8516,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-13 04:21:33,2026-10-13 04:21:33
+1111,6207,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-31 21:46:44,2026-10-31 21:46:44
+1112,19405,3,"Producto aceptable, cumple su función básica.",2026-06-01 00:10:36,2026-06-01 00:10:36
+1113,2812,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-05-21 22:54:40,2026-05-21 22:54:40
+1114,5660,4,"Buen producto, buena relación calidad-precio.",2026-05-11 09:30:14,2026-05-11 09:30:14
+1115,113,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-04 13:14:21,2026-12-04 13:14:21
+1116,14498,2,"No estoy satisfecho, funciona a medias.",2026-11-25 20:21:09,2026-11-25 20:21:09
+1117,27695,5,"Todo perfecto, 100% recomendado.",2026-12-05 06:56:50,2026-12-05 06:56:50
+1118,24362,4,"Cumple perfectamente con la descripción, recomendado.",2026-06-02 10:48:26,2026-06-02 10:48:26
+1119,21006,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-02 20:46:21,2026-12-02 20:46:21
+1120,16610,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-06 17:01:04,2026-07-06 17:01:04
+1121,10261,5,"Todo perfecto, 100% recomendado.",2026-08-21 01:46:51,2026-08-21 01:46:51
+1122,1144,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-30 05:20:23,2026-11-30 05:20:23
+1123,8229,4,"Buen producto, buena relación calidad-precio.",2026-10-11 22:42:13,2026-10-11 22:42:13
+1124,10147,2,"No estoy satisfecho, funciona a medias.",2026-10-07 09:37:36,2026-10-07 09:37:36
+1125,24975,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-03 03:05:40,2026-07-03 03:05:40
+1126,9950,5,"Todo perfecto, 100% recomendado.",2026-11-10 11:10:25,2026-11-10 11:10:25
+1127,24828,3,"Bien a secas, ni excelente ni terrible.",2026-04-19 18:43:02,2026-04-19 18:43:02
+1128,16028,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-20 12:47:10,2026-10-20 12:47:10
+1129,2682,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-09 11:57:14,2026-11-09 11:57:14
+1130,24286,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-19 14:10:23,2026-10-19 14:10:23
+1131,8315,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-26 09:53:42,2026-11-26 09:53:42
+1132,9350,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-14 10:19:11,2026-10-14 10:19:11
+1133,22066,5,"Excelente calidad, superó mis expectativas por completo.",2026-08-26 22:09:59,2026-08-26 22:09:59
+1134,20852,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-13 23:07:03,2026-10-13 23:07:03
+1135,23254,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-08 19:17:52,2026-12-08 19:17:52
+1136,7031,5,"Todo perfecto, 100% recomendado.",2026-12-21 04:07:11,2026-12-21 04:07:11
+1137,28580,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-14 01:05:04,2026-12-14 01:05:04
+1138,4253,5,"Todo perfecto, 100% recomendado.",2026-08-23 17:19:54,2026-08-23 17:19:54
+1139,19186,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-14 12:44:20,2026-12-14 12:44:20
+1140,7999,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-12 01:13:09,2026-10-12 01:13:09
+1141,22807,4,"Buen producto, buena relación calidad-precio.",2026-06-24 05:47:38,2026-06-24 05:47:38
+1142,5438,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-18 23:26:53,2026-11-18 23:26:53
+1143,9379,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-09 18:29:28,2026-10-09 18:29:28
+1144,5209,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-08-11 08:34:02,2026-08-11 08:34:02
+1145,29770,5,"Excelente calidad, superó mis expectativas por completo.",2026-06-11 18:16:11,2026-06-11 18:16:11
+1146,2221,4,"Cumple perfectamente con la descripción, recomendado.",2026-03-21 00:29:00,2026-03-21 00:29:00
+1147,5923,3,"Producto aceptable, cumple su función básica.",2026-12-01 19:41:38,2026-12-01 19:41:38
+1148,10852,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-03 08:08:50,2026-11-03 08:08:50
+1149,29235,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-09 07:27:49,2026-11-09 07:27:49
+1150,26524,3,"Entrega puntual, aunque la calidad es promedio.",2026-08-07 05:59:28,2026-08-07 05:59:28
+1151,20036,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-06-08 07:28:03,2026-06-08 07:28:03
+1152,10159,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-07 13:24:45,2026-12-07 13:24:45
+1153,15511,2,"No estoy satisfecho, funciona a medias.",2026-09-20 10:23:07,2026-09-20 10:23:07
+1154,4613,2,"No estoy satisfecho, funciona a medias.",2026-10-18 14:00:35,2026-10-18 14:00:35
+1155,16570,2,"No estoy satisfecho, funciona a medias.",2026-05-18 20:40:17,2026-05-18 20:40:17
+1156,24338,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-15 12:09:36,2026-10-15 12:09:36
+1157,10710,2,"No estoy satisfecho, funciona a medias.",2026-06-21 15:54:53,2026-06-21 15:54:53
+1158,24729,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-01 14:02:45,2026-10-01 14:02:45
+1159,14296,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-20 14:58:03,2026-12-20 14:58:03
+1160,9594,3,"Bien a secas, ni excelente ni terrible.",2026-09-07 09:54:36,2026-09-07 09:54:36
+1161,17637,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-14 14:37:34,2026-12-14 14:37:34
+1162,19035,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-08-09 23:51:48,2026-08-09 23:51:48
+1163,17432,5,"Todo perfecto, 100% recomendado.",2026-06-28 18:49:18,2026-06-28 18:49:18
+1164,15473,3,"Bien a secas, ni excelente ni terrible.",2026-08-26 01:46:13,2026-08-26 01:46:13
+1165,2976,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-03 08:14:33,2026-10-03 08:14:33
+1166,21155,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-17 03:27:37,2026-09-17 03:27:37
+1167,29517,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-09 23:58:22,2026-12-09 23:58:22
+1168,15280,5,"Excelente calidad, superó mis expectativas por completo.",2026-07-20 23:49:07,2026-07-20 23:49:07
+1169,25991,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-16 18:10:50,2026-08-16 18:10:50
+1170,28094,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-29 15:27:36,2026-10-29 15:27:36
+1171,29886,2,"No estoy satisfecho, funciona a medias.",2026-12-10 18:00:39,2026-12-10 18:00:39
+1172,8888,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-16 01:44:13,2026-12-16 01:44:13
+1173,914,3,"Entrega puntual, aunque la calidad es promedio.",2026-06-07 09:40:22,2026-06-07 09:40:22
+1174,3349,4,"Buen producto, buena relación calidad-precio.",2026-11-18 17:47:24,2026-11-18 17:47:24
+1175,29421,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-02 13:34:45,2026-08-02 13:34:45
+1176,23757,3,"Entrega puntual, aunque la calidad es promedio.",2026-09-15 15:37:33,2026-09-15 15:37:33
+1177,20263,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-06-10 18:08:50,2026-06-10 18:08:50
+1178,20733,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-10 07:57:21,2026-12-10 07:57:21
+1179,717,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-27 17:14:49,2026-10-27 17:14:49
+1180,27111,3,"Producto aceptable, cumple su función básica.",2026-11-12 16:05:17,2026-11-12 16:05:17
+1181,23636,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-23 17:55:19,2026-09-23 17:55:19
+1182,9514,2,"Calidad regular, esperaba mucho más por el precio.",2026-07-04 23:00:22,2026-07-04 23:00:22
+1183,20285,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-25 13:28:37,2026-10-25 13:28:37
+1184,28294,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-13 23:10:38,2026-10-13 23:10:38
+1185,27063,3,"Bien a secas, ni excelente ni terrible.",2026-08-10 17:50:45,2026-08-10 17:50:45
+1186,26829,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-24 05:50:23,2026-09-24 05:50:23
+1187,6259,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-18 10:29:45,2026-11-18 10:29:45
+1188,16619,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-03 23:27:21,2026-11-03 23:27:21
+1189,18309,5,"Excelente calidad, superó mis expectativas por completo.",2026-09-19 01:26:34,2026-09-19 01:26:34
+1190,22912,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-25 08:08:07,2026-11-25 08:08:07
+1191,15601,4,"Buen producto, buena relación calidad-precio.",2026-05-23 17:28:21,2026-05-23 17:28:21
+1192,29934,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-08 17:19:54,2026-11-08 17:19:54
+1193,6444,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-06-11 20:24:20,2026-06-11 20:24:20
+1194,20660,1,"Pésima calidad, solicité devolución de inmediato.",2026-01-30 05:45:58,2026-01-30 05:45:58
+1195,15417,4,"Cumple perfectamente con la descripción, recomendado.",2026-06-28 01:32:15,2026-06-28 01:32:15
+1196,22378,3,"Bien a secas, ni excelente ni terrible.",2026-11-18 07:11:31,2026-11-18 07:11:31
+1197,27778,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-25 09:06:02,2026-09-25 09:06:02
+1198,3347,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-15 17:19:47,2026-09-15 17:19:47
+1199,16611,4,"Buen producto, buena relación calidad-precio.",2026-12-17 03:38:49,2026-12-17 03:38:49
+1200,12281,3,"Producto aceptable, cumple su función básica.",2026-12-09 04:51:49,2026-12-09 04:51:49
+1201,14491,2,"No estoy satisfecho, funciona a medias.",2026-11-18 19:05:13,2026-11-18 19:05:13
+1202,11702,4,"Cumple perfectamente con la descripción, recomendado.",2026-04-10 01:59:50,2026-04-10 01:59:50
+1203,11325,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-17 00:33:56,2026-10-17 00:33:56
+1204,23566,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-06-01 17:39:59,2026-06-01 17:39:59
+1205,3856,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-10 04:21:25,2026-12-10 04:21:25
+1206,5789,3,"Producto aceptable, cumple su función básica.",2026-11-24 14:41:50,2026-11-24 14:41:50
+1207,11628,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-08-07 08:09:03,2026-08-07 08:09:03
+1208,14580,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-09 15:30:26,2026-12-09 15:30:26
+1209,24528,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-09 03:51:13,2026-12-09 03:51:13
+1210,17501,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-29 04:53:07,2026-07-29 04:53:07
+1211,10153,4,"Buen producto, buena relación calidad-precio.",2026-09-26 19:20:08,2026-09-26 19:20:08
+1212,23297,2,"No estoy satisfecho, funciona a medias.",2026-10-04 05:37:24,2026-10-04 05:37:24
+1213,14212,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-18 16:14:09,2026-09-18 16:14:09
+1214,26974,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-19 16:05:39,2026-10-19 16:05:39
+1215,19346,3,"Entrega puntual, aunque la calidad es promedio.",2026-01-29 04:15:56,2026-01-29 04:15:56
+1216,1365,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-23 08:25:08,2026-11-23 08:25:08
+1217,16058,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-16 10:54:51,2026-12-16 10:54:51
+1218,3239,4,"Cumple perfectamente con la descripción, recomendado.",2026-08-02 22:29:53,2026-08-02 22:29:53
+1219,11080,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-14 03:29:59,2026-10-14 03:29:59
+1220,8969,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-27 02:28:01,2026-10-27 02:28:01
+1221,11400,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-09 03:35:18,2026-10-09 03:35:18
+1222,4280,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-12 10:32:12,2026-10-12 10:32:12
+1223,27426,3,"Producto aceptable, cumple su función básica.",2026-11-10 00:23:38,2026-11-10 00:23:38
+1224,14341,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-12 04:50:56,2026-11-12 04:50:56
+1225,18103,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-22 08:11:50,2026-11-22 08:11:50
+1226,68,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-20 14:35:55,2026-12-20 14:35:55
+1227,23169,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-08-26 22:05:06,2026-08-26 22:05:06
+1228,19114,3,"Producto aceptable, cumple su función básica.",2026-06-08 14:27:00,2026-06-08 14:27:00
+1229,16322,5,"Todo perfecto, 100% recomendado.",2026-09-27 01:53:45,2026-09-27 01:53:45
+1230,14637,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-13 17:22:59,2026-12-13 17:22:59
+1231,2043,5,"Todo perfecto, 100% recomendado.",2026-09-14 11:02:51,2026-09-14 11:02:51
+1232,6670,4,"Cumple perfectamente con la descripción, recomendado.",2026-04-22 04:04:22,2026-04-22 04:04:22
+1233,18288,5,"Todo perfecto, 100% recomendado.",2026-11-25 17:47:01,2026-11-25 17:47:01
+1234,12843,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-02 22:41:46,2026-12-02 22:41:46
+1235,22010,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-18 15:08:07,2026-09-18 15:08:07
+1236,26848,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-04 12:20:23,2026-11-04 12:20:23
+1237,17574,3,"Producto aceptable, cumple su función básica.",2026-12-09 16:43:42,2026-12-09 16:43:42
+1238,22086,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-26 01:44:11,2026-11-26 01:44:11
+1239,15595,1,"Producto defectuoso, no cumple con lo esperado.",2026-11-08 19:57:02,2026-11-08 19:57:02
+1240,26962,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-21 22:40:11,2026-12-21 22:40:11
+1241,1956,1,"Pésima calidad, solicité devolución de inmediato.",2026-03-08 02:46:31,2026-03-08 02:46:31
+1242,29067,4,"Buen producto, buena relación calidad-precio.",2026-12-15 07:18:16,2026-12-15 07:18:16
+1243,9421,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-18 20:42:04,2026-11-18 20:42:04
+1244,19311,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-09-07 21:18:14,2026-09-07 21:18:14
+1245,4846,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-03 18:12:32,2026-12-03 18:12:32
+1246,10146,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-05-29 16:06:19,2026-05-29 16:06:19
+1247,15486,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-05 07:37:17,2026-12-05 07:37:17
+1248,24688,3,"Bien a secas, ni excelente ni terrible.",2026-09-23 09:55:26,2026-09-23 09:55:26
+1249,17116,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-08-03 00:34:54,2026-08-03 00:34:54
+1250,4521,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-15 20:28:00,2026-09-15 20:28:00
+1251,1003,3,"Entrega puntual, aunque la calidad es promedio.",2026-10-20 15:22:19,2026-10-20 15:22:19
+1252,22239,3,"Bien a secas, ni excelente ni terrible.",2026-12-04 04:54:55,2026-12-04 04:54:55
+1253,21536,4,"Buen producto, buena relación calidad-precio.",2026-10-16 21:16:31,2026-10-16 21:16:31
+1254,8500,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-11 02:42:04,2026-11-11 02:42:04
+1255,25064,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-07-24 14:04:23,2026-07-24 14:04:23
+1256,5701,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-03 16:19:17,2026-12-03 16:19:17
+1257,10957,3,"Bien a secas, ni excelente ni terrible.",2026-10-15 11:11:51,2026-10-15 11:11:51
+1258,19370,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-06 15:01:46,2026-11-06 15:01:46
+1259,441,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-04 07:12:42,2026-09-04 07:12:42
+1260,19410,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-20 09:29:02,2026-12-20 09:29:02
+1261,14478,4,"Buen producto, buena relación calidad-precio.",2026-08-09 20:53:57,2026-08-09 20:53:57
+1262,3421,1,"Pésima calidad, solicité devolución de inmediato.",2026-05-20 18:19:46,2026-05-20 18:19:46
+1263,29455,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-27 10:03:11,2026-10-27 10:03:11
+1264,4219,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-09 15:34:28,2026-12-09 15:34:28
+1265,16311,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-12 05:51:50,2026-09-12 05:51:50
+1266,4368,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-03-15 16:38:44,2026-03-15 16:38:44
+1267,22824,3,"Producto aceptable, cumple su función básica.",2026-09-18 01:57:14,2026-09-18 01:57:14
+1268,5583,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-06 22:14:32,2026-12-06 22:14:32
+1269,17572,2,"No estoy satisfecho, funciona a medias.",2026-10-08 23:30:18,2026-10-08 23:30:18
+1270,25316,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-03 03:07:12,2026-11-03 03:07:12
+1271,10297,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-11-05 05:37:19,2026-11-05 05:37:19
+1272,17930,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-25 22:14:27,2026-07-25 22:14:27
+1273,24919,5,"Todo perfecto, 100% recomendado.",2026-12-05 03:42:34,2026-12-05 03:42:34
+1274,9624,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-11 23:50:46,2026-11-11 23:50:46
+1275,14694,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-09-27 06:42:11,2026-09-27 06:42:11
+1276,17018,3,"Bien a secas, ni excelente ni terrible.",2026-10-09 00:23:26,2026-10-09 00:23:26
+1277,16670,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-13 08:51:49,2026-12-13 08:51:49
+1278,8635,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-09 05:23:52,2026-11-09 05:23:52
+1279,16133,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-30 20:55:35,2026-11-30 20:55:35
+1280,19383,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-06 20:02:38,2026-09-06 20:02:38
+1281,5285,4,"Buen producto, buena relación calidad-precio.",2026-11-29 02:34:08,2026-11-29 02:34:08
+1282,13613,1,"Producto defectuoso, no cumple con lo esperado.",2026-05-11 20:50:15,2026-05-11 20:50:15
+1283,6787,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-11 10:44:29,2026-11-11 10:44:29
+1284,21211,3,"Entrega puntual, aunque la calidad es promedio.",2026-08-26 12:52:10,2026-08-26 12:52:10
+1285,17897,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-03 13:30:45,2026-11-03 13:30:45
+1286,26422,1,"Pésima calidad, solicité devolución de inmediato.",2026-07-16 20:05:31,2026-07-16 20:05:31
+1287,5041,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-15 02:05:04,2026-12-15 02:05:04
+1288,2644,2,"No estoy satisfecho, funciona a medias.",2026-12-12 05:43:51,2026-12-12 05:43:51
+1289,28043,5,"Todo perfecto, 100% recomendado.",2026-11-29 03:55:27,2026-11-29 03:55:27
+1290,14685,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-04-08 22:08:55,2026-04-08 22:08:55
+1291,12002,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-28 12:35:25,2026-10-28 12:35:25
+1292,17882,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-22 07:05:20,2026-11-22 07:05:20
+1293,9423,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-18 17:37:28,2026-12-18 17:37:28
+1294,112,3,"Entrega puntual, aunque la calidad es promedio.",2026-07-31 04:42:39,2026-07-31 04:42:39
+1295,9960,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-09-03 16:29:41,2026-09-03 16:29:41
+1296,25647,5,"Excelente calidad, superó mis expectativas por completo.",2026-07-20 07:15:13,2026-07-20 07:15:13
+1297,10495,2,"No estoy satisfecho, funciona a medias.",2026-10-07 14:18:47,2026-10-07 14:18:47
+1298,20729,4,"Buen producto, buena relación calidad-precio.",2026-12-12 04:00:45,2026-12-12 04:00:45
+1299,20443,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-17 06:01:49,2026-12-17 06:01:49
+1300,23231,3,"Producto aceptable, cumple su función básica.",2026-05-29 11:05:55,2026-05-29 11:05:55
+1301,17301,5,"Todo perfecto, 100% recomendado.",2026-12-06 13:43:40,2026-12-06 13:43:40
+1302,5426,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-23 06:43:08,2026-10-23 06:43:08
+1303,15805,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-20 00:37:39,2026-10-20 00:37:39
+1304,18997,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-18 07:20:54,2026-08-18 07:20:54
+1305,17106,4,"Cumple perfectamente con la descripción, recomendado.",2026-04-21 05:42:23,2026-04-21 05:42:23
+1306,12199,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-01 02:48:24,2026-11-01 02:48:24
+1307,11682,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-03 21:27:27,2026-12-03 21:27:27
+1308,19404,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-18 06:13:37,2026-09-18 06:13:37
+1309,27058,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-09 16:37:06,2026-10-09 16:37:06
+1310,19138,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-28 20:56:02,2026-10-28 20:56:02
+1311,13416,5,"Todo perfecto, 100% recomendado.",2026-10-09 07:34:35,2026-10-09 07:34:35
+1312,16079,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-28 19:01:29,2026-11-28 19:01:29
+1313,11357,4,"Buen producto, buena relación calidad-precio.",2026-08-18 09:11:26,2026-08-18 09:11:26
+1314,6705,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-24 09:27:57,2026-11-24 09:27:57
+1315,24658,2,"No estoy satisfecho, funciona a medias.",2026-11-05 19:30:54,2026-11-05 19:30:54
+1316,8492,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-03 13:49:00,2026-12-03 13:49:00
+1317,20148,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-15 09:47:16,2026-11-15 09:47:16
+1318,13586,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-20 03:18:52,2026-10-20 03:18:52
+1319,8317,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-27 16:18:46,2026-11-27 16:18:46
+1320,14557,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-12 04:20:36,2026-10-12 04:20:36
+1321,1636,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-05 08:51:33,2026-11-05 08:51:33
+1322,11235,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-01 00:57:22,2026-11-01 00:57:22
+1323,26344,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-13 16:39:33,2026-12-13 16:39:33
+1324,29392,4,"Buen producto, buena relación calidad-precio.",2026-08-08 22:50:40,2026-08-08 22:50:40
+1325,24916,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-09-05 20:22:12,2026-09-05 20:22:12
+1326,13545,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-15 00:52:38,2026-10-15 00:52:38
+1327,13710,4,"Buen producto, buena relación calidad-precio.",2026-11-26 08:43:11,2026-11-26 08:43:11
+1328,23335,2,"No estoy satisfecho, funciona a medias.",2026-07-30 06:48:48,2026-07-30 06:48:48
+1329,22937,5,"Todo perfecto, 100% recomendado.",2026-10-15 04:40:44,2026-10-15 04:40:44
+1330,5551,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-12 00:47:46,2026-09-12 00:47:46
+1331,17497,5,"Excelente calidad, superó mis expectativas por completo.",2026-05-29 19:07:44,2026-05-29 19:07:44
+1332,1375,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-01 17:39:19,2026-11-01 17:39:19
+1333,27822,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-21 10:04:35,2026-08-21 10:04:35
+1334,17694,2,"No estoy satisfecho, funciona a medias.",2026-08-22 21:09:57,2026-08-22 21:09:57
+1335,20875,3,"Entrega puntual, aunque la calidad es promedio.",2026-08-28 17:16:25,2026-08-28 17:16:25
+1336,11673,2,"No estoy satisfecho, funciona a medias.",2026-12-19 11:58:27,2026-12-19 11:58:27
+1337,3681,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-03 18:22:27,2026-12-03 18:22:27
+1338,15541,3,"Producto aceptable, cumple su función básica.",2026-11-09 20:17:06,2026-11-09 20:17:06
+1339,3667,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-27 07:38:32,2026-11-27 07:38:32
+1340,18588,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-30 22:20:17,2026-11-30 22:20:17
+1341,16136,3,"Producto aceptable, cumple su función básica.",2026-09-07 09:00:15,2026-09-07 09:00:15
+1342,503,4,"Buen producto, buena relación calidad-precio.",2026-10-26 00:51:24,2026-10-26 00:51:24
+1343,25513,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-25 16:07:57,2026-11-25 16:07:57
+1344,5273,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-07-11 22:55:50,2026-07-11 22:55:50
+1345,14536,4,"Buen producto, buena relación calidad-precio.",2026-10-26 01:33:45,2026-10-26 01:33:45
+1346,23054,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-14 15:15:32,2026-12-14 15:15:32
+1347,5593,2,"No estoy satisfecho, funciona a medias.",2026-11-16 11:43:53,2026-11-16 11:43:53
+1348,2803,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-06-14 15:32:21,2026-06-14 15:32:21
+1349,16591,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-20 01:55:50,2026-12-20 01:55:50
+1350,29494,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-08-28 13:34:44,2026-08-28 13:34:44
+1351,11935,5,"Todo perfecto, 100% recomendado.",2026-12-14 09:25:53,2026-12-14 09:25:53
+1352,22023,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-06-15 01:44:12,2026-06-15 01:44:12
+1353,24473,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-08 06:40:56,2026-12-08 06:40:56
+1354,14078,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-06-03 02:29:01,2026-06-03 02:29:01
+1355,22863,4,"Buen producto, buena relación calidad-precio.",2026-11-23 04:20:15,2026-11-23 04:20:15
+1356,2974,4,"Buen producto, buena relación calidad-precio.",2026-12-19 07:48:50,2026-12-19 07:48:50
+1357,11576,2,"Calidad regular, esperaba mucho más por el precio.",2026-07-27 23:35:31,2026-07-27 23:35:31
+1358,23758,4,"Buen producto, buena relación calidad-precio.",2026-09-19 20:41:27,2026-09-19 20:41:27
+1359,18848,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-04-10 05:53:14,2026-04-10 05:53:14
+1360,13480,3,"Producto aceptable, cumple su función básica.",2026-10-15 12:37:49,2026-10-15 12:37:49
+1361,11170,3,"Producto aceptable, cumple su función básica.",2026-07-12 08:07:34,2026-07-12 08:07:34
+1362,22153,5,"Todo perfecto, 100% recomendado.",2026-10-11 10:45:18,2026-10-11 10:45:18
+1363,25386,4,"Buen producto, buena relación calidad-precio.",2026-11-08 03:24:09,2026-11-08 03:24:09
+1364,26953,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-10-21 20:21:33,2026-10-21 20:21:33
+1365,17235,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-17 05:01:08,2026-12-17 05:01:08
+1366,19063,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-08-25 08:10:27,2026-08-25 08:10:27
+1367,1330,3,"Entrega puntual, aunque la calidad es promedio.",2026-07-19 03:59:48,2026-07-19 03:59:48
+1368,21859,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-12 14:36:00,2026-06-12 14:36:00
+1369,2574,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-31 14:12:49,2026-10-31 14:12:49
+1370,8353,4,"Buen producto, buena relación calidad-precio.",2026-11-26 00:58:14,2026-11-26 00:58:14
+1371,22266,1,"Pésima calidad, solicité devolución de inmediato.",2026-07-30 15:12:55,2026-07-30 15:12:55
+1372,24135,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-04 04:51:51,2026-12-04 04:51:51
+1373,10133,4,"Cumple perfectamente con la descripción, recomendado.",2026-07-26 02:59:49,2026-07-26 02:59:49
+1374,29300,1,"Producto defectuoso, no cumple con lo esperado.",2026-09-28 18:08:27,2026-09-28 18:08:27
+1375,26434,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-05 06:51:43,2026-12-05 06:51:43
+1376,3324,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-06-01 04:12:49,2026-06-01 04:12:49
+1377,15354,2,"Calidad regular, esperaba mucho más por el precio.",2026-09-02 07:27:13,2026-09-02 07:27:13
+1378,29370,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-13 01:44:06,2026-09-13 01:44:06
+1379,26968,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-10 08:00:00,2026-09-10 08:00:00
+1380,22323,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-25 18:07:05,2026-10-25 18:07:05
+1381,24854,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-11-28 18:58:20,2026-11-28 18:58:20
+1382,3698,4,"Cumple perfectamente con la descripción, recomendado.",2026-05-30 20:00:28,2026-05-30 20:00:28
+1383,15672,5,"Todo perfecto, 100% recomendado.",2026-12-08 21:13:08,2026-12-08 21:13:08
+1384,5933,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-17 14:40:24,2026-11-17 14:40:24
+1385,24543,5,"Todo perfecto, 100% recomendado.",2026-09-06 15:39:02,2026-09-06 15:39:02
+1386,10536,5,"Excelente calidad, superó mis expectativas por completo.",2026-04-10 08:48:55,2026-04-10 08:48:55
+1387,1005,5,"Todo perfecto, 100% recomendado.",2026-09-26 13:44:10,2026-09-26 13:44:10
+1388,1739,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-10 19:49:04,2026-12-10 19:49:04
+1389,11443,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-16 17:58:37,2026-12-16 17:58:37
+1390,2104,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-04 02:17:26,2026-12-04 02:17:26
+1391,10330,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-07 07:01:29,2026-12-07 07:01:29
+1392,12696,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-03-03 17:52:42,2026-03-03 17:52:42
+1393,13303,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-27 08:04:54,2026-10-27 08:04:54
+1394,15239,3,"Bien a secas, ni excelente ni terrible.",2026-12-22 19:32:31,2026-12-22 19:32:31
+1395,5336,1,"Pésima calidad, solicité devolución de inmediato.",2026-07-24 06:33:29,2026-07-24 06:33:29
+1396,8666,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-31 13:33:13,2026-10-31 13:33:13
+1397,28550,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-22 02:46:35,2026-07-22 02:46:35
+1398,14587,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-23 05:59:03,2026-09-23 05:59:03
+1399,29632,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-03 15:23:32,2026-11-03 15:23:32
+1400,24022,2,"Calidad regular, esperaba mucho más por el precio.",2026-08-11 11:45:19,2026-08-11 11:45:19
+1401,6399,1,"Pésima calidad, solicité devolución de inmediato.",2026-10-15 00:46:39,2026-10-15 00:46:39
+1402,6070,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-27 06:10:46,2026-11-27 06:10:46
+1403,6253,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-11-28 18:03:13,2026-11-28 18:03:13
+1404,2939,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-20 06:19:49,2026-12-20 06:19:49
+1405,21555,3,"Producto aceptable, cumple su función básica.",2026-12-13 10:14:20,2026-12-13 10:14:20
+1406,28935,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-12 04:11:18,2026-12-12 04:11:18
+1407,21922,2,"No estoy satisfecho, funciona a medias.",2026-12-09 09:31:43,2026-12-09 09:31:43
+1408,24065,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-11 22:03:16,2026-10-11 22:03:16
+1409,8532,1,"Producto defectuoso, no cumple con lo esperado.",2026-10-09 07:15:22,2026-10-09 07:15:22
+1410,17555,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-19 02:29:20,2026-12-19 02:29:20
+1411,20585,4,"Cumple perfectamente con la descripción, recomendado.",2026-10-27 04:58:05,2026-10-27 04:58:05
+1412,5240,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-01 04:11:07,2026-12-01 04:11:07
+1413,8257,2,"No estoy satisfecho, funciona a medias.",2026-12-03 04:49:47,2026-12-03 04:49:47
+1414,16291,1,"Producto defectuoso, no cumple con lo esperado.",2026-08-29 10:41:46,2026-08-29 10:41:46
+1415,22482,3,"Producto aceptable, cumple su función básica.",2026-10-19 02:00:33,2026-10-19 02:00:33
+1416,9020,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-01 09:58:21,2026-12-01 09:58:21
+1417,16218,5,"Excelente calidad, superó mis expectativas por completo.",2026-08-01 10:01:36,2026-08-01 10:01:36
+1418,9060,1,"Producto defectuoso, no cumple con lo esperado.",2026-09-16 09:06:14,2026-09-16 09:06:14
+1419,23441,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-28 09:03:13,2026-11-28 09:03:13
+1420,326,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-15 20:24:17,2026-12-15 20:24:17
+1421,16488,2,"Calidad regular, esperaba mucho más por el precio.",2026-08-08 18:59:29,2026-08-08 18:59:29
+1422,10139,1,"Producto defectuoso, no cumple con lo esperado.",2026-07-11 21:41:53,2026-07-11 21:41:53
+1423,23878,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-06-09 06:47:02,2026-06-09 06:47:02
+1424,19229,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-09 17:46:52,2026-11-09 17:46:52
+1425,5690,4,"Buen producto, buena relación calidad-precio.",2026-11-16 01:51:03,2026-11-16 01:51:03
+1426,2780,4,"Buen producto, buena relación calidad-precio.",2026-03-05 14:14:07,2026-03-05 14:14:07
+1427,15586,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-07-21 02:20:50,2026-07-21 02:20:50
+1428,12208,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-07 11:33:07,2026-12-07 11:33:07
+1429,20749,5,"Todo perfecto, 100% recomendado.",2026-06-26 16:05:49,2026-06-26 16:05:49
+1430,10512,3,"Entrega puntual, aunque la calidad es promedio.",2026-12-19 23:19:38,2026-12-19 23:19:38
+1431,29555,1,"Pésima calidad, solicité devolución de inmediato.",2026-09-25 16:28:05,2026-09-25 16:28:05
+1432,15032,2,"No estoy satisfecho, funciona a medias.",2026-11-28 17:53:07,2026-11-28 17:53:07
+1433,24389,2,"No estoy satisfecho, funciona a medias.",2026-11-15 14:42:02,2026-11-15 14:42:02
+1434,8883,3,"Bien a secas, ni excelente ni terrible.",2026-10-18 19:29:30,2026-10-18 19:29:30
+1435,16134,3,"Producto aceptable, cumple su función básica.",2026-10-14 13:03:29,2026-10-14 13:03:29
+1436,10633,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-26 07:58:59,2026-10-26 07:58:59
+1437,7083,1,"Producto defectuoso, no cumple con lo esperado.",2026-09-28 14:53:05,2026-09-28 14:53:05
+1438,13663,4,"Buen producto, buena relación calidad-precio.",2026-08-07 12:45:53,2026-08-07 12:45:53
+1439,17068,1,"Pésima calidad, solicité devolución de inmediato.",2026-04-24 23:28:44,2026-04-24 23:28:44
+1440,3940,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-09 22:47:14,2026-12-09 22:47:14
+1441,8451,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-14 16:53:53,2026-11-14 16:53:53
+1442,13548,1,"Producto defectuoso, no cumple con lo esperado.",2026-04-29 08:34:08,2026-04-29 08:34:08
+1443,20150,4,"Buen producto, buena relación calidad-precio.",2026-09-10 06:25:50,2026-09-10 06:25:50
+1444,29897,3,"Bien a secas, ni excelente ni terrible.",2026-06-16 11:05:22,2026-06-16 11:05:22
+1445,20235,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-02 09:15:03,2026-11-02 09:15:03
+1446,10409,5,"Excelente calidad, superó mis expectativas por completo.",2026-05-05 00:40:34,2026-05-05 00:40:34
+1447,24716,1,"Pésima calidad, solicité devolución de inmediato.",2026-12-04 17:09:15,2026-12-04 17:09:15
+1448,10397,4,"Cumple perfectamente con la descripción, recomendado.",2026-11-07 20:59:58,2026-11-07 20:59:58
+1449,752,1,"Pésima calidad, solicité devolución de inmediato.",2026-07-31 21:17:35,2026-07-31 21:17:35
+1450,23178,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-07-31 04:07:29,2026-07-31 04:07:29
+1451,29191,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-05 05:01:13,2026-12-05 05:01:13
+1452,9694,1,"Pésima calidad, solicité devolución de inmediato.",2026-11-12 07:51:55,2026-11-12 07:51:55
+1453,284,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-12-18 06:33:45,2026-12-18 06:33:45
+1454,27017,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-12 16:33:55,2026-10-12 16:33:55
+1455,24190,3,"Entrega puntual, aunque la calidad es promedio.",2026-11-15 09:42:35,2026-11-15 09:42:35
+1456,26343,3,"Producto aceptable, cumple su función básica.",2026-11-01 23:52:19,2026-11-01 23:52:19
+1457,1871,4,"Cumple perfectamente con la descripción, recomendado.",2026-09-01 21:49:03,2026-09-01 21:49:03
+1458,21448,2,"Calidad regular, esperaba mucho más por el precio.",2026-11-13 21:25:14,2026-11-13 21:25:14
+1459,26368,3,"Bien a secas, ni excelente ni terrible.",2026-08-27 02:35:44,2026-08-27 02:35:44
+1460,17531,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-12-14 11:17:44,2026-12-14 11:17:44
+1461,10085,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-08-04 12:02:01,2026-08-04 12:02:01
+1462,29436,2,"Calidad regular, esperaba mucho más por el precio.",2026-10-07 17:32:27,2026-10-07 17:32:27
+1463,21496,1,"Producto defectuoso, no cumple con lo esperado.",2026-02-05 00:58:35,2026-02-05 00:58:35
+1464,12433,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-08-24 23:41:21,2026-08-24 23:41:21
+1465,7847,2,"Calidad regular, esperaba mucho más por el precio.",2026-06-29 07:17:14,2026-06-29 07:17:14
+1466,22448,5,Increíble producto y entrega súper rápida. Lo volvería a comprar.,2026-08-05 13:08:03,2026-08-05 13:08:03
+1467,6776,5,"Excelente calidad, superó mis expectativas por completo.",2026-12-13 21:40:12,2026-12-13 21:40:12
+1468,21951,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-12-22 21:28:52,2026-12-22 21:28:52
+1469,8894,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-25 03:02:59,2026-11-25 03:02:59
+1470,23882,5,"Excelente calidad, superó mis expectativas por completo.",2026-08-03 16:36:45,2026-08-03 16:36:45
+1471,26799,5,"Excelente calidad, superó mis expectativas por completo.",2026-10-29 09:24:36,2026-10-29 09:24:36
+1472,25474,2,"Calidad regular, esperaba mucho más por el precio.",2026-12-18 09:36:44,2026-12-18 09:36:44
+1473,23201,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-10-22 20:54:10,2026-10-22 20:54:10
+1474,24002,1,"Pésima calidad, solicité devolución de inmediato.",2026-08-08 08:45:41,2026-08-08 08:45:41
+1475,5045,5,"Todo perfecto, 100% recomendado.",2026-12-16 00:37:13,2026-12-16 00:37:13
+1476,22188,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-12-09 13:15:56,2026-12-09 13:15:56
+1477,3554,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-05-17 13:53:07,2026-05-17 13:53:07
+1478,29643,3,"Producto aceptable, cumple su función básica.",2026-06-04 19:35:40,2026-06-04 19:35:40
+1479,22753,3,"Bien a secas, ni excelente ni terrible.",2026-09-23 01:15:24,2026-09-23 01:15:24
+1480,1459,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-10-03 15:30:22,2026-10-03 15:30:22
+1481,10889,4,"Buen producto, buena relación calidad-precio.",2026-06-29 11:50:29,2026-06-29 11:50:29
+1482,15556,5,"Todo perfecto, 100% recomendado.",2026-12-12 17:04:01,2026-12-12 17:04:01
+1483,1170,5,"Todo perfecto, 100% recomendado.",2026-12-07 05:50:33,2026-12-07 05:50:33
+1484,20421,3,"Producto aceptable, cumple su función básica.",2026-08-27 16:53:26,2026-08-27 16:53:26
+1485,29787,3,"Producto aceptable, cumple su función básica.",2026-12-22 14:43:25,2026-12-22 14:43:25
+1486,25901,5,"Todo perfecto, 100% recomendado.",2026-10-23 21:37:58,2026-10-23 21:37:58
+1487,4873,1,"Pésima calidad, solicité devolución de inmediato.",2026-06-01 18:00:17,2026-06-01 18:00:17
+1488,3318,5,"Excelente calidad, superó mis expectativas por completo.",2026-11-09 22:33:02,2026-11-09 22:33:02
+1489,10395,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-22 12:38:03,2026-11-22 12:38:03
+1490,11526,3,"Bien a secas, ni excelente ni terrible.",2026-07-17 02:35:41,2026-07-17 02:35:41
+1491,26461,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-07 15:43:57,2026-08-07 15:43:57
+1492,27264,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-10-26 09:29:18,2026-10-26 09:29:18
+1493,6278,4,"Muy satisfecho con la compra, llegó en buen estado.",2026-11-04 11:07:03,2026-11-04 11:07:03
+1494,7163,2,El empaque venía maltratado y el producto tiene fallas menores.,2026-06-18 04:31:35,2026-06-18 04:31:35
+1495,4897,4,"Cumple perfectamente con la descripción, recomendado.",2026-12-02 10:09:31,2026-12-02 10:09:31
+1496,28324,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-09-03 05:40:14,2026-09-03 05:40:14
+1497,13002,5,"Todo perfecto, 100% recomendado.",2026-12-09 23:13:02,2026-12-09 23:13:02
+1498,18755,1,"Pésima calidad, solicité devolución de inmediato.",2026-05-17 02:48:22,2026-05-17 02:48:22
+1499,17681,1,"Muy mala experiencia, llegó dañado y tardó demasiado.",2026-08-06 17:52:47,2026-08-06 17:52:47
+1500,9599,1,"Producto defectuoso, no cumple con lo esperado.",2026-12-04 03:05:37,2026-12-04 03:05:37
