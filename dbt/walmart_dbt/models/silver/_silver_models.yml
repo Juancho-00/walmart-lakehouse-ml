@@ -113,3 +113,28 @@ models:
         data_tests: [unique, not_null]
       - name: order_item_is_active
         data_tests: [not_null]
+  
+  - name: stg_reviews
+    description: "Reseñas de clientes deduplicadas por review_id (1 fila por review_id)."
+    columns:
+      - name: review_id
+        data_tests: [unique, not_null]
+      - name: order_item_id
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_order_items')
+                field: order_item_id
+      - name: rating
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5]
+                quote: false
+      - name: review_timestamp
+        data_tests: [not_null]
+      - name: updated_timestamp
+        data_tests: [not_null]

@@ -4,7 +4,8 @@
     {"bronze": "products",    "silver": "stg_products",    "pk": "product_id"},
     {"bronze": "employees",   "silver": "stg_employees",   "pk": "employee_id"},
     {"bronze": "orders",      "silver": "stg_orders",      "pk": "order_id"},
-    {"bronze": "order_items", "silver": "stg_order_items", "pk": "order_item_id"}
+    {"bronze": "order_items", "silver": "stg_order_items", "pk": "order_item_id"},
+    {"bronze": "reviews",     "silver": "stg_reviews",     "pk": "review_id"}
 ] %}
 
 with comparacion as (
