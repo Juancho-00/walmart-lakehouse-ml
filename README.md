@@ -6,7 +6,7 @@ Pipeline end-to-end de ingeniería de datos con un modelo de ML al final, basado
 
 ![Diagrama de arquitectura: Postgres y S3, Databricks, dbt y Airflow](docs/walmart-lakehouse-ml.png)
 
-> Vista general del diseño. En la implementación, la ingesta desde Postgres es incremental por watermark (sin CDC) y `dim_employees` no se conecta al fact. S3, Airflow y ML corresponden a fases posteriores.
+> Vista general del diseño. En la implementación, la ingesta desde Postgres es incremental por watermark (sin CDC) y `dim_employees` no se conecta al fact. S3 y ML corresponden a fases posteriores.
 
 ## Stack
 
@@ -23,7 +23,7 @@ Neon Postgres ──► Databricks Free Edition (Bronze · Delta · Unity Catalo
 ingestion/            scripts de carga a Neon y S3
 databricks/notebooks/ notebooks de ingesta Bronze
 dbt/                  proyecto dbt (Silver, Gold, snapshots)
-airflow/dags/         DAGs de orquestación
+airflow/              imagen Docker, compose y DAG diario
 ml/                   modelado y experimentos MLflow
 docs/                 diagramas y notas
 src/walmart_lakehouse_ml/ paquete Python compartido
@@ -35,7 +35,7 @@ src/walmart_lakehouse_ml/ paquete Python compartido
 - [x] 1. Ingesta Bronze
 - [x] 2. dbt Silver
 - [x] 3. dbt Gold
-- [ ] 4. Orquestación con Airflow
+- [x] 4. Orquestación con Airflow
 - [ ] 4b. Ingesta de reseñas desde AWS S3
 - [ ] 5. ML + MLflow
 - [ ] 6. README final, LinkedIn y portafolio
@@ -63,12 +63,37 @@ src/walmart_lakehouse_ml/ paquete Python compartido
 - **Calidad**: una sola versión vigente por llave, versiones sin huecos ni solapes, integridad entre fact y dimensiones, y cuadre de filas y ventas contra `stg_order_items`.
 - **Limitaciones conocidas**: el historial empieza en el primer snapshot; varios cambios entre dos corridas se guardan como uno solo; hay pedidos sintéticos con fecha futura, cuya llave puede cambiar al reconstruir el fact.
 
+## Decisiones de diseño — Orquestación
+
+DAG `walmart_diario`, todos los días a las 9:00 (America/Bogota):
+
+`bronze → freshness → silver → snapshots → gold`
+
+- **Airflow coordina y Databricks procesa**: la ingesta corre como Job serverless y dbt usa el SQL warehouse. Por eso basta `LocalExecutor`, sin Redis ni workers.
+- **dbt en un entorno virtual aparte** dentro de la imagen: `dbt-databricks` y Airflow 3.4.1 requieren versiones incompatibles de `pydantic`.
+- **`dbt build` por capa**: si falla un test de Silver, no corren los snapshots ni Gold. Es clave en SCD2, porque una versión errónea quedaría guardada en el historial.
+- **`--indirect-selection buildable`**: cada test corre una sola vez, cuando sus tablas ya están actualizadas.
+- **Freshness sobre `_control_ingesta`**: mide la última ingesta correcta de cada tabla.
+- **Solo Bronze reintenta**: repetir un test que falló por datos solo gastaría cuota.
+- **Service principal con OAuth M2M** y permisos limitados: solo lectura en Bronze y sin acceso a las credenciales de Neon. Los secretos viven fuera del repo.
+- **Limitaciones conocidas**: el DAG solo corre con la PC y Docker encendidos, y todavía no envía alertas cuando falla.
+
+**Prueba de fallo**: con un test de Silver en error, el resto del pipeline no se ejecuta.
+
+![Silver falla; snapshots y gold no se ejecutan](docs/airflow-fallo-silver.png)
+
+Tras corregirlo, la corrida se recupera desde Silver, sin repetir la ingesta.
+
+![Las 5 tareas en verde después de la recuperación](docs/airflow-recuperado.png)
+
 ## Instalación
 
 ```powershell
 uv sync
 Copy-Item .env.example .env   # luego rellena tus credenciales en .env
 ```
+
+Para correr dbt, consulta [dbt/walmart_dbt/README.md](dbt/walmart_dbt/README.md). Para levantar Airflow, [airflow/README.md](airflow/README.md).
 
 ## Licencia
 

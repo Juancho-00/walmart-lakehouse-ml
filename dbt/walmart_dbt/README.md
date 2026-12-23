@@ -26,6 +26,10 @@ Proyecto dbt Core + dbt-databricks que transforma `walmart.bronze` en `walmart.s
 - Genéricos de Gold (`_gold_models.yml` y `snapshots/*.yml`): `unique` / `not_null` en `order_item_id` y `dbt_scd_id`, una sola versión vigente por llave natural, y `not_null` + `relationships` en las llaves de `fact_sales`.
 - Singulares de Gold (`tests/`): `assert_fact_sales_matches_order_items` (filas y `sum(line_amount)`) y `assert_dimensiones_scd2_sin_solapes` (sin huecos ni solapes entre versiones).
 
+## Freshness
+
+`dbt source freshness` lee `max(ultima_ejecucion)` de `walmart.bronze._control_ingesta` con `estado = 'OK'` (`loaded_at_query` en `_source_bronze.yml`). Avisa a las 26 horas sin una ingesta correcta y falla a las 50.
+
 ## Cómo correrlo
 
 Requiere `~/.dbt/profiles.yml` con el perfil `walmart_dbt` (OAuth U2M contra el SQL warehouse). Ese archivo vive fuera del repo: no lleva credenciales a git.
@@ -36,3 +40,5 @@ uv run dbt debug
 uv run dbt source freshness
 uv run dbt build
 ```
+
+En Airflow, dbt usa otro perfil: `airflow/dbt_profiles/profiles.yml`, con un service principal (OAuth M2M) y las credenciales en variables de entorno. Consulta [airflow/README.md](../../airflow/README.md).
