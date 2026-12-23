@@ -7,6 +7,7 @@ Proyecto dbt Core + dbt-databricks que transforma `walmart.bronze` en `walmart.s
 | Modelo | Grano | Materialización |
 |---|---|---|
 | `stg_customers`, `stg_stores`, `stg_products`, `stg_employees`, `stg_orders`, `stg_order_items` | 1 fila por PK | incremental `merge` (filtra por `_ingested_at`, deduplica con `qualify row_number()`) |
+| `stg_reviews` | 1 fila por `review_id` | incremental `merge`; una versión antigua no reemplaza a una más reciente (`matched_condition`) |
 | `obt_sales` | 1 fila por `order_item_id` | `table` (generada con Jinja a partir de metadatos) |
 
 ## Gold (`models/gold/`, `snapshots/`)
@@ -21,7 +22,7 @@ Proyecto dbt Core + dbt-databricks que transforma `walmart.bronze` en `walmart.s
 
 ## Tests
 
-- Genéricos (`_silver_models.yml`): `unique` / `not_null` en PKs, `not_null` + `relationships` en FKs, `not_null` en métricas y `is_active`, `accepted_values` en `order_status` (error) y `payment_method` (warn).
+- Genéricos (`_silver_models.yml`): `unique` / `not_null` en PKs, `not_null` + `relationships` en FKs, `not_null` en métricas y `is_active`, `accepted_values` en `order_status` y `rating` (error) y en `payment_method` (warn).
 - Singulares (`tests/`): completitud Bronze → Silver por PK y cuadre de filas y `sum(line_amount)` entre `obt_sales` y `stg_order_items`.
 - Genéricos de Gold (`_gold_models.yml` y `snapshots/*.yml`): `unique` / `not_null` en `order_item_id` y `dbt_scd_id`, una sola versión vigente por llave natural, y `not_null` + `relationships` en las llaves de `fact_sales`.
 - Singulares de Gold (`tests/`): `assert_fact_sales_matches_order_items` (filas y `sum(line_amount)`) y `assert_dimensiones_scd2_sin_solapes` (sin huecos ni solapes entre versiones).
