@@ -1,18 +1,22 @@
 version: 2
 
 sources:
-  - name: bronze          
-    database: walmart     # en Databricks, "database" = catálogo
+  - name: bronze
+    database: walmart
     schema: bronze
     config:
-      loaded_at_field: _ingested_at
+      loaded_at_query: |
+        select max(ultima_ejecucion)
+        from {{ this.database }}.{{ this.schema }}._control_ingesta
+        where tabla_origen = '{{ this.name }}'
+          and estado = 'OK'
       freshness:
         warn_after: {count: 26, period: hour}
         error_after: {count: 50, period: hour}
     tables:
+      - name: customers
+      - name: stores
+      - name: products
+      - name: employees
       - name: orders
       - name: order_items
-      - name: customers
-      - name: employees
-      - name: products
-      - name: stores
