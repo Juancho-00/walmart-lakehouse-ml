@@ -6,7 +6,7 @@ Pipeline end-to-end de ingeniería de datos con un modelo de ML al final, basado
 
 ![Diagrama de arquitectura: Postgres y S3, Databricks, dbt y Airflow](docs/walmart-lakehouse-ml.png)
 
-> Vista general del diseño. En la implementación, la ingesta desde Postgres es incremental por watermark (sin CDC) y `dim_employees` no se conecta al fact. S3 y ML corresponden a fases posteriores.
+> Vista general del diseño. En la implementación, la ingesta desde Postgres es incremental por watermark (sin CDC) y `dim_employees` no se conecta al fact. Las reseñas de S3 llegan hasta Silver, y ML corresponde a una fase posterior.
 
 ## Stack
 
@@ -20,7 +20,7 @@ Neon Postgres ──► Databricks Free Edition (Bronze · Delta · Unity Catalo
 ## Estructura
 
 ```
-ingestion/            scripts de carga a Neon y S3
+ingestion/            carga a Neon y generador de reseñas
 databricks/notebooks/ notebooks de ingesta Bronze
 dbt/                  proyecto dbt (Silver, Gold, snapshots)
 airflow/              imagen Docker, compose y DAG diario
@@ -36,7 +36,7 @@ src/walmart_lakehouse_ml/ paquete Python compartido
 - [x] 2. dbt Silver
 - [x] 3. dbt Gold
 - [x] 4. Orquestación con Airflow
-- [ ] 4b. Ingesta de reseñas desde AWS S3
+- [x] 4b. Ingesta de reseñas desde AWS S3
 - [ ] 5. ML + MLflow
 - [ ] 6. README final, LinkedIn y portafolio
 
@@ -63,11 +63,27 @@ src/walmart_lakehouse_ml/ paquete Python compartido
 - **Calidad**: una sola versión vigente por llave, versiones sin huecos ni solapes, integridad entre fact y dimensiones, y cuadre de filas y ventas contra `stg_order_items`.
 - **Limitaciones conocidas**: el historial empieza en el primer snapshot; varios cambios entre dos corridas se guardan como uno solo; hay pedidos sintéticos con fecha futura, cuya llave puede cambiar al reconstruir el fact.
 
+## Decisiones de diseño — Reseñas desde S3
+
+`S3 (raw/reviews/) → Auto Loader → bronze.reviews → silver.stg_reviews`
+
+- **Datos sintéticos y reproducibles**: el tutorial no publica su archivo, así que `ingestion/generate_reviews.py` genera las reseñas con semilla fija y sobre compras reales del dataset. `reviews_2026-12-21.csv` se preparó aparte para probar un archivo tardío.
+- **Sin claves de AWS**: Unity Catalog asume un rol de IAM con credenciales temporales y *external ID*. El rol solo puede listar y leer `raw/reviews/`, y la credencial también es de solo lectura en Databricks.
+- **Ingesta incremental por archivo**, con Auto Loader y `availableNow`. Una marca de agua por fecha obligaría a releer todos los CSV y perdería los archivos que llegan tarde.
+- **Bronze guarda todo como texto** y conserva cada versión. Los tipos se aplican en Silver con `try_cast`: un valor inválido queda nulo y lo detecta un test, sin detener la carga.
+- **Una versión antigua no reemplaza a una más reciente**: el `merge` de `stg_reviews` solo actualiza si `updated_timestamp` es igual o posterior (`matched_condition`).
+- **Job propio, en paralelo con el de Neon**: si falla S3, se reintenta sin repetir la otra ingesta.
+- **Limitaciones conocidas**: si la ingesta de reseñas falla, Silver y Gold no se actualizan ese día (se prefirió un único corte de datos). Las reseñas todavía no llegan a Gold. Un archivo que se sobrescribe con el mismo nombre no se vuelve a cargar.
+
+**Prueba con un archivo tardío**: el DAG cargó solo sus 3 filas, agregó las 2 reseñas nuevas y conservó la versión corregida de la tercera.
+
+![DAG con bronze y bronze_reviews en paralelo y las 6 tareas en verde](docs/airflow-dag-resenas.png)
+
 ## Decisiones de diseño — Orquestación
 
 DAG `walmart_diario`, todos los días a las 9:00 (America/Bogota):
 
-`bronze → freshness → silver → snapshots → gold`
+`[bronze, bronze_reviews] → freshness → silver → snapshots → gold`
 
 - **Airflow coordina y Databricks procesa**: la ingesta corre como Job serverless y dbt usa el SQL warehouse. Por eso basta `LocalExecutor`, sin Redis ni workers.
 - **dbt en un entorno virtual aparte** dentro de la imagen: `dbt-databricks` y Airflow 3.4.1 requieren versiones incompatibles de `pydantic`.

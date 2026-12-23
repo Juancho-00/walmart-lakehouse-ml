@@ -10,6 +10,17 @@ DBT = "/opt/dbt-venv/bin/dbt"
 DBT_DIR = "/opt/airflow/dbt/walmart_dbt"
 
 
+def tarea_databricks(task_id: str, env_var_job_id: str) -> DatabricksRunNowOperator:
+    return DatabricksRunNowOperator(
+        task_id=task_id,
+        databricks_conn_id="databricks_default",
+        job_id=os.environ[env_var_job_id],
+        retries=1,
+        retry_delay=timedelta(minutes=5),
+        execution_timeout=timedelta(minutes=30),
+    )
+
+
 def tarea_dbt(task_id: str, comando: str) -> BashOperator:
     return BashOperator(task_id=task_id, cwd=DBT_DIR, bash_command=f"{DBT} {comando}")
 
@@ -22,14 +33,10 @@ def tarea_dbt(task_id: str, comando: str) -> BashOperator:
     tags=["walmart"],
 )
 def walmart_diario():
-    bronze = DatabricksRunNowOperator(
-        task_id="bronze",
-        databricks_conn_id="databricks_default",
-        job_id=os.environ["DATABRICKS_BRONZE_JOB_ID"],
-        retries=1,
-        retry_delay=timedelta(minutes=5),
-        execution_timeout=timedelta(minutes=30),
-    )
+    bronze = tarea_databricks("bronze", "DATABRICKS_BRONZE_JOB_ID")
+    bronze_reviews = tarea_databricks(
+        "bronze_reviews", "DATABRICKS_REVIEWS_JOB_ID")
+
     freshness = tarea_dbt("freshness", "source freshness")
     silver = tarea_dbt(
         "silver", "build --select path:models/silver --indirect-selection buildable")
@@ -38,7 +45,7 @@ def walmart_diario():
     gold = tarea_dbt(
         "gold", "build --select path:models/gold --indirect-selection buildable")
 
-    bronze >> freshness >> silver >> snapshots >> gold
+    [bronze, bronze_reviews] >> freshness >> silver >> snapshots >> gold
 
 
 walmart_diario()

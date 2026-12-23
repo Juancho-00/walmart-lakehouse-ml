@@ -20,3 +20,4 @@ sources:
       - name: employees
       - name: orders
       - name: order_items
+      - name: reviews
