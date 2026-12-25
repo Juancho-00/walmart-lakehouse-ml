@@ -111,6 +111,11 @@ Copy-Item .env.example .env   # luego rellena tus credenciales en .env
 
 Para correr dbt, consulta [dbt/walmart_dbt/README.md](dbt/walmart_dbt/README.md). Para levantar Airflow, [airflow/README.md](airflow/README.md).
 
+## Autor
+
+**Juan Pablo Quintero**, Data Engineer | Analytics Engineer
+[Portafolio](https://juancho-00.github.io) · [LinkedIn](https://www.linkedin.com/in/juan-quintero-/) · [GitHub](https://github.com/Juancho-00)
+
 ## Licencia
 
 Este proyecto está bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
