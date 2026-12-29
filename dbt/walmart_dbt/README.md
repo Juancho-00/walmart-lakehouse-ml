@@ -17,6 +17,8 @@ Proyecto dbt Core + dbt-databricks que transforma `walmart.bronze` en `walmart.s
 | `eph_customers`, `eph_products`, `eph_stores`, `eph_employees` | 1 fila por PK | `ephemeral` |
 | `dim_customers`, `dim_products`, `dim_stores`, `dim_employees` | 1 fila por versión | snapshot SCD2 |
 | `fact_sales` | 1 fila por `order_item_id` | `table` |
+| `demanda_diaria` | 1 fila por categoría y día terminado, sin huecos | `table` |
+| `features_demanda` | 1 fila por categoría y día, más la del próximo día por predecir | `table` |
 
 > No borres las tablas `dim_*`: su historial no se recupera al volver a ejecutar dbt.
 
@@ -26,6 +28,7 @@ Proyecto dbt Core + dbt-databricks que transforma `walmart.bronze` en `walmart.s
 - Singulares (`tests/`): completitud Bronze → Silver por PK y cuadre de filas y `sum(line_amount)` entre `obt_sales` y `stg_order_items`.
 - Genéricos de Gold (`_gold_models.yml` y `snapshots/*.yml`): `unique` / `not_null` en `order_item_id` y `dbt_scd_id`, una sola versión vigente por llave natural, y `not_null` + `relationships` en las llaves de `fact_sales`.
 - Singulares de Gold (`tests/`): `assert_fact_sales_matches_order_items` (filas y `sum(line_amount)`) y `assert_dimensiones_scd2_sin_solapes` (sin huecos ni solapes entre versiones).
+- De ML (en Gold): grano único por categoría y fecha en `features_demanda`, y `assert_features_demanda_sin_fuga`, que comprueba que las features solo usan días anteriores.
 
 ## Freshness
 

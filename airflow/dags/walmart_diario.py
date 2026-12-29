@@ -44,8 +44,9 @@ def walmart_diario():
         "snapshots", "build --select resource_type:snapshot --indirect-selection buildable")
     gold = tarea_dbt(
         "gold", "build --select path:models/gold --indirect-selection buildable")
+    pronostico = tarea_databricks("pronostico", "DATABRICKS_FORECAST_JOB_ID")
 
-    [bronze, bronze_reviews] >> freshness >> silver >> snapshots >> gold
+    [bronze, bronze_reviews] >> freshness >> silver >> snapshots >> gold >> pronostico
 
 
 walmart_diario()

@@ -3,9 +3,18 @@
 # [tool.databricks.environment]
 # environment_version = "6"
 # ///
+from mlflow import MlflowClient
+import numpy as np
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from sklearn.pipeline import make_pipeline
+from sklearn.linear_model import PoissonRegressor
+from sklearn.ensemble import HistGradientBoostingRegressor
+from sklearn.compose import make_column_transformer
+import mlflow
 import pandas as pd
 from sklearn.metrics import mean_absolute_error
 
+spark.sql("CREATE SCHEMA IF NOT EXISTS walmart.ml")
 datos = spark.table("walmart.gold.features_demanda").toPandas()
 datos["fecha"] = pd.to_datetime(datos["fecha"])
 historia = datos[datos["unidades"].notna()]
@@ -38,7 +47,8 @@ for entrenamiento, prueba in crear_ventanas(historia):
 
 # COMMAND ----------
 
-LINEAS_BASE = ["promedio_historico", "promedio_28_dias", "unidades_hace_7_dias"]
+LINEAS_BASE = ["promedio_historico",
+               "promedio_28_dias", "unidades_hace_7_dias"]
 
 resultados = []
 for numero, (_, prueba) in enumerate(crear_ventanas(historia), start=1):
@@ -46,18 +56,13 @@ for numero, (_, prueba) in enumerate(crear_ventanas(historia), start=1):
         mae = mean_absolute_error(prueba["unidades"], prueba[columna])
         resultados.append({"ventana": numero, "metodo": columna, "mae": mae})
 
-tabla = pd.DataFrame(resultados).pivot(index="metodo", columns="ventana", values="mae")
+tabla = pd.DataFrame(resultados).pivot(
+    index="metodo", columns="ventana", values="mae")
 tabla["promedio"] = tabla.mean(axis=1)
 print(tabla.sort_values("promedio").round(2))
 
 # COMMAND ----------
 
-import mlflow
-from sklearn.compose import make_column_transformer
-from sklearn.ensemble import HistGradientBoostingRegressor
-from sklearn.linear_model import PoissonRegressor
-from sklearn.pipeline import make_pipeline
-from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 CATEGORICAS = ["category", "dia_semana"]
 NUMERICAS = [
@@ -81,6 +86,7 @@ def crear_modelo(nombre):
     return make_pipeline(preparar, modelos[nombre])
 
 # COMMAND ----------
+
 
 mlflow.autolog(disable=True)  # registramos solo lo que elegimos
 mlflow.set_experiment("/Shared/walmart_ml")
@@ -117,14 +123,15 @@ def comparar(df, origen):
             mlflow.log_metric("mae", resumen[metodo])
     return pd.Series(resumen, name="mae").sort_values()
 
+
 resultado_real = comparar(historia, "real")
 print(resultado_real.round(2))
 
 # COMMAND ----------
 
-import numpy as np
 
-PESO_DIA = {1: 1.10, 2: 0.85, 3: 0.85, 4: 0.90, 5: 1.00, 6: 1.20, 7: 1.35}  # 1 = domingo
+PESO_DIA = {1: 1.10, 2: 0.85, 3: 0.85, 4: 0.90,
+            5: 1.00, 6: 1.20, 7: 1.35}  # 1 = domingo
 
 
 def simular_demanda(demanda, semilla=42):
@@ -132,7 +139,8 @@ def simular_demanda(demanda, semilla=42):
     azar = np.random.default_rng(semilla)
     control = demanda[["category", "fecha"]].copy()
     peso_dia = (control["fecha"].dt.dayofweek + 1).mod(7).add(1).map(PESO_DIA)
-    ola_anual = 1 + 0.20 * np.sin(2 * np.pi * control["fecha"].dt.dayofyear / 365)
+    ola_anual = 1 + 0.20 * \
+        np.sin(2 * np.pi * control["fecha"].dt.dayofyear / 365)
     patron = peso_dia * ola_anual
     esperado = demanda["unidades"].mean() * patron / patron.mean()
     control["unidades"] = azar.poisson(esperado)
@@ -146,12 +154,16 @@ def crear_features(demanda):
     df["dia_semana"] = (df["fecha"].dt.dayofweek + 1).mod(7).add(1)
     df["unidades_hace_1_dia"] = ventas.shift(1)
     df["unidades_hace_7_dias"] = ventas.shift(7)
-    df["promedio_7_dias"] = ventas.transform(lambda s: s.shift(1).rolling(7).mean())
-    df["promedio_28_dias"] = ventas.transform(lambda s: s.shift(1).rolling(28).mean())
-    df["promedio_historico"] = ventas.transform(lambda s: s.shift(1).expanding().mean())
+    df["promedio_7_dias"] = ventas.transform(
+        lambda s: s.shift(1).rolling(7).mean())
+    df["promedio_28_dias"] = ventas.transform(
+        lambda s: s.shift(1).rolling(28).mean())
+    df["promedio_historico"] = ventas.transform(
+        lambda s: s.shift(1).expanding().mean())
     return df[df.groupby("category").cumcount() >= 28]
 
 # COMMAND ----------
+
 
 demanda = spark.table("walmart.gold.demanda_diaria").toPandas()
 demanda["fecha"] = pd.to_datetime(demanda["fecha"])
@@ -159,18 +171,20 @@ demanda = demanda.sort_values(["category", "fecha"]).reset_index(drop=True)
 
 # Las fórmulas de pandas deben dar lo mismo que las de dbt
 orden = ["category", "fecha"]
-en_pandas = crear_features(demanda).sort_values(orden)[NUMERICAS + ["dia_semana"]]
+en_pandas = crear_features(demanda).sort_values(orden)[
+    NUMERICAS + ["dia_semana"]]
 en_dbt = historia.sort_values(orden)[NUMERICAS + ["dia_semana"]]
-assert np.allclose(en_pandas.astype(float), en_dbt.astype(float)), "pandas y dbt no coinciden"
+assert np.allclose(en_pandas.astype(float), en_dbt.astype(
+    float)), "pandas y dbt no coinciden"
 
 control = simular_demanda(demanda)
-spark.createDataFrame(control).write.mode("overwrite").saveAsTable("walmart.ml.demanda_control")
+spark.createDataFrame(control).write.mode(
+    "overwrite").saveAsTable("walmart.ml.demanda_control")
 
 print(comparar(crear_features(control), "control").round(2))
 
 # COMMAND ----------
 
-from mlflow import MlflowClient
 
 NOMBRE_MODELO = "walmart.ml.demanda_categoria"
 mlflow.set_registry_uri("databricks-uc")
@@ -195,7 +209,8 @@ with mlflow.start_run(run_name="registro_promedio_28_dias"):
     )
 
 with mlflow.start_run(run_name="registro_poisson"):
-    modelo_final = crear_modelo("poisson").fit(historia[FEATURES], historia["unidades"])
+    modelo_final = crear_modelo("poisson").fit(
+        historia[FEATURES], historia["unidades"])
     mlflow.log_params({"metodo": "poisson", "origen": "real"})
     mlflow.log_metric("mae", resultado_real["poisson"])
     retador = mlflow.sklearn.log_model(
@@ -206,8 +221,10 @@ with mlflow.start_run(run_name="registro_poisson"):
     )
 
 cliente = MlflowClient()
-cliente.set_registered_model_alias(NOMBRE_MODELO, "champion", campeon.registered_model_version)
-cliente.set_registered_model_alias(NOMBRE_MODELO, "challenger", retador.registered_model_version)
+cliente.set_registered_model_alias(
+    NOMBRE_MODELO, "champion", campeon.registered_model_version)
+cliente.set_registered_model_alias(
+    NOMBRE_MODELO, "challenger", retador.registered_model_version)
 
 # COMMAND ----------
 

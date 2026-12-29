@@ -12,6 +12,7 @@ Airflow 3.4.1 en Docker con `LocalExecutor`. Ejecuta el DAG `walmart_diario` tod
 | `silver` | `dbt build` de `models/silver` |
 | `snapshots` | `dbt build` de los snapshots SCD2 |
 | `gold` | `dbt build` de `models/gold` |
+| `pronostico` | Lanza el Job `walmart_ml_pronostico`, que predice la demanda con el modelo `champion` (1 reintento) |
 
 Si una tarea falla, las siguientes no se ejecutan.
 
@@ -28,15 +29,16 @@ Si una tarea falla, las siguientes no se ejecutan.
 
 ## Requisitos en Databricks
 
-- Dos Jobs, sin horario ni reintentos propios:
+- Tres Jobs, sin horario ni reintentos propios:
   - `walmart_bronze_ingesta`, con el notebook `01_bronze_ingesta`.
   - `walmart_bronze_reviews`, con el notebook `02_bronze_reviews`. Necesita la external location `ext_s3_reviews`.
+  - `walmart_ml_pronostico`, con el notebook `ml/02_predecir_demanda`. Antes hay que ejecutar una vez `ml/01_entrenar_demanda`, que registra el modelo.
 - Service principal con un secreto OAuth y estos permisos:
 
 | Dónde | Permiso |
 |---|---|
 | Workspace | `Databricks SQL access` |
-| Los dos Jobs | `Can Manage Run` |
+| Los tres Jobs | `Can Manage Run` |
 | SQL warehouse | `Can use` |
 | Catálogo `walmart` | `USE CATALOG` |
 | `walmart.bronze` | `USE SCHEMA`, `SELECT` |

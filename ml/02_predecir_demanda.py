@@ -3,12 +3,6 @@
 # [tool.databricks.environment]
 # environment_version = "6"
 # ///
-import sys
-
-# Limpia restos de importaciones mlflow fallidas previas en la sesión,
-# que rompen la re-importación con un error de importación circular
-for _clave in [k for k in list(sys.modules) if k == "mlflow" or k.startswith("mlflow.")]:
-    del sys.modules[_clave]
 
 import mlflow
 from mlflow import MlflowClient
@@ -20,7 +14,8 @@ TABLA_PRONOSTICO = "walmart.ml.pronostico_demanda"
 mlflow.set_registry_uri("databricks-uc")
 
 # Qué versión tiene hoy la etiqueta champion
-version = MlflowClient().get_model_version_by_alias(NOMBRE_MODELO, "champion").version
+version = MlflowClient().get_model_version_by_alias(
+    NOMBRE_MODELO, "champion").version
 modelo = mlflow.pyfunc.load_model(f"models:/{NOMBRE_MODELO}/{version}")
 print(f"Usando la versión {version}")
 
@@ -66,4 +61,5 @@ spark.sql(f"""
          origen.version_modelo, current_timestamp())
 """)
 
-print(spark.table(TABLA_PRONOSTICO).orderBy("fecha", "category").toPandas().to_string(index=False))
+print(spark.table(TABLA_PRONOSTICO).orderBy(
+    "fecha", "category").toPandas().to_string(index=False))
