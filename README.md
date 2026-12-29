@@ -6,7 +6,7 @@ Pipeline end-to-end de ingeniería de datos con un modelo de ML al final, basado
 
 ![Diagrama de arquitectura: Postgres y S3, Databricks, dbt y Airflow](docs/walmart-lakehouse-ml.png)
 
-> Vista general del diseño. En la implementación, la ingesta desde Postgres es incremental por watermark (sin CDC) y `dim_employees` no se conecta al fact. Las reseñas de S3 llegan hasta Silver, y ML corresponde a una fase posterior.
+> Vista general del diseño. En la implementación, la ingesta desde Postgres es incremental por watermark (sin CDC) y `dim_employees` no se conecta al fact. Las reseñas de S3 llegan hasta Silver.
 
 ## Stack
 
@@ -24,7 +24,7 @@ ingestion/            carga a Neon y generador de reseñas
 databricks/notebooks/ notebooks de ingesta Bronze
 dbt/                  proyecto dbt (Silver, Gold, snapshots)
 airflow/              imagen Docker, compose y DAG diario
-ml/                   modelado y experimentos MLflow
+ml/                   entrenamiento, registro en MLflow y pronóstico diario
 docs/                 diagramas y notas
 src/walmart_lakehouse_ml/ paquete Python compartido
 ```
@@ -37,7 +37,7 @@ src/walmart_lakehouse_ml/ paquete Python compartido
 - [x] 3. dbt Gold
 - [x] 4. Orquestación con Airflow
 - [x] 4b. Ingesta de reseñas desde AWS S3
-- [ ] 5. ML + MLflow
+- [x] 5. ML + MLflow
 - [ ] 6. README final, LinkedIn y portafolio
 
 ## Decisiones de diseño — Silver
@@ -79,18 +79,48 @@ src/walmart_lakehouse_ml/ paquete Python compartido
 
 ![DAG con bronze y bronze_reviews en paralelo y las 6 tareas en verde](docs/airflow-dag-resenas.png)
 
+## Decisiones de diseño — ML
+
+`gold.demanda_diaria → gold.features_demanda → modelo champion → ml.pronostico_demanda`
+
+**Problema**: pronosticar las unidades que se venderán hoy en cada categoría, con las ventas hasta ayer.
+
+**Resultado**: con los datos reales, ningún modelo supera a un promedio simple. El dataset es sintético y sus ventas son casi aleatorias. Para comprobar que el límite está en los datos y no en el código, los mismos modelos se evaluaron también con un **control simulado** que tiene un patrón semanal y anual conocido. Ahí Poisson reduce el error un 26 % frente a la mejor línea base.
+
+| Método | MAE con datos reales | MAE con control simulado |
+|---|---|---|
+| Promedio de 28 días (`champion`) | **9.48** | 6.23 |
+| Promedio histórico | 9.50 | 8.42 |
+| Poisson (`challenger`) | 9.54 | **4.45** |
+| Gradient boosting | 9.58 | 4.60 |
+| Mismo día de la semana anterior | 13.14 | 6.05 |
+
+MAE = error medio en unidades por categoría y día. Es el promedio de 4 ventanas consecutivas de 28 días (del 8 de septiembre al 28 de diciembre de 2026). Los métodos se comparan dentro de cada columna: el control también tiene menos ruido.
+
+- **`champion` = promedio de 28 días**: ante un empate técnico, gana la opción más simple, barata y fácil de mantener.
+- **Validación temporal**: cada ventana entrena con el pasado y evalúa los días siguientes. Una división al azar filtraría información del futuro.
+- **Sin fuga de datos**: las features solo usan días anteriores al que se predice. Un test de dbt lo comprueba recalculando dos de ellas por otro camino.
+- **Mismas fórmulas para entrenar y predecir**: `features_demanda` incluye la fila del próximo día, con `unidades` nulas.
+- **No se usa el estado del pedido**: solo se conoce el actual, no el que tenía en cada fecha.
+- **Modelos en Unity Catalog con alias**: `champion` y `challenger` comparten la misma firma. Cambiar de modelo es mover la etiqueta, sin tocar el código.
+- **A diario solo se predice**. Se reentrena a mano, cuando hay features nuevas o crece el error.
+- **`MERGE` por categoría y fecha**: un reintento no duplica pronósticos. Cada fila guarda la versión del modelo que la generó.
+- **Limitaciones conocidas**: las ventas del dataset terminan el 1 de enero de 2027. Después, el DAG seguirá en verde, pero repetirá el pronóstico del 2 de enero. El error de los pronósticos diarios todavía no se mide de forma automática.
+
 ## Decisiones de diseño — Orquestación
 
 DAG `walmart_diario`, todos los días a las 9:00 (America/Bogota):
 
-`[bronze, bronze_reviews] → freshness → silver → snapshots → gold`
+`[bronze, bronze_reviews] → freshness → silver → snapshots → gold → pronostico`
 
-- **Airflow coordina y Databricks procesa**: la ingesta corre como Job serverless y dbt usa el SQL warehouse. Por eso basta `LocalExecutor`, sin Redis ni workers.
+![DAG con las 7 tareas en verde, de bronze a pronostico](docs/airflow-dag-pronostico.png)
+
+- **Airflow coordina y Databricks procesa**: la ingesta y el pronóstico corren como Jobs serverless y dbt usa el SQL warehouse. Por eso basta `LocalExecutor`, sin Redis ni workers.
 - **dbt en un entorno virtual aparte** dentro de la imagen: `dbt-databricks` y Airflow 3.4.1 requieren versiones incompatibles de `pydantic`.
 - **`dbt build` por capa**: si falla un test de Silver, no corren los snapshots ni Gold. Es clave en SCD2, porque una versión errónea quedaría guardada en el historial.
 - **`--indirect-selection buildable`**: cada test corre una sola vez, cuando sus tablas ya están actualizadas.
 - **Freshness sobre `_control_ingesta`**: mide la última ingesta correcta de cada tabla.
-- **Solo Bronze reintenta**: repetir un test que falló por datos solo gastaría cuota.
+- **Solo reintentan los Jobs de Databricks** (ingesta y pronóstico): repetir un test que falló por datos solo gastaría cuota.
 - **Service principal con OAuth M2M** y permisos limitados: solo lectura en Bronze y sin acceso a las credenciales de Neon. Los secretos viven fuera del repo.
 - **Limitaciones conocidas**: el DAG solo corre con la PC y Docker encendidos, y todavía no envía alertas cuando falla.
 

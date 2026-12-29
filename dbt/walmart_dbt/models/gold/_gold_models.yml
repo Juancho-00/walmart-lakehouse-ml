@@ -27,3 +27,25 @@ models:
               arguments:
                 to: ref('dim_stores')
                 field: dbt_scd_id
+  - name: demanda_diaria
+    description: "Unidades por categoría y día (días terminados, sin huecos)."
+    columns:
+      - name: category
+        data_tests: [not_null]
+      - name: fecha
+        data_tests: [not_null]
+      - name: unidades
+        data_tests: [not_null]
+  - name: features_demanda
+    description: "Features para predecir unidades por categoría y día. Solo usan días anteriores, la última fecha tiene unidades nulas porque es la que se predice."
+    data_tests:
+      - unique:
+          arguments:
+            column_name: "concat_ws('|', category, fecha)"
+    columns:
+      - name: category
+        data_tests: [not_null]
+      - name: fecha
+        data_tests: [not_null]
+      - name: promedio_28_dias
+        data_tests: [not_null]
