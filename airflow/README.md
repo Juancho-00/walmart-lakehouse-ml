@@ -14,7 +14,7 @@ Airflow 3.4.1 en Docker con `LocalExecutor`. Ejecuta el DAG `walmart_diario` tod
 | `gold` | `dbt build` de `models/gold` |
 | `pronostico` | Lanza el Job `walmart_ml_pronostico`, que predice la demanda con el modelo `champion` (1 reintento) |
 
-Si una tarea falla, las siguientes no se ejecutan.
+Si una tarea falla, las siguientes no se ejecutan y llega un solo correo por corrida, con la tarea que falló.
 
 ## Archivos
 
@@ -48,7 +48,7 @@ Si una tarea falla, las siguientes no se ejecutan.
 
 ## Cómo levantarlo (Windows)
 
-1. Copia `airflow.env.example` a `%USERPROFILE%\.walmart\airflow.env` y rellena los valores.
+1. Copia `airflow.env.example` a `%USERPROFILE%\.walmart\airflow.env` y rellena los valores. Para las alertas necesitas una [contraseña de aplicación de Google](https://support.google.com/accounts/answer/185833), escrita sin espacios.
 2. Genera las dos claves de Airflow:
 
    ```powershell
@@ -76,3 +76,4 @@ Si una tarea falla, las siguientes no se ejecutan.
 - **Apagar sin perder el historial**: `docker compose down`. Con `-v` se borran la base de datos y los logs de Airflow.
 - **No compartas la salida de `docker compose config`**: imprime los secretos.
 - **El secreto OAuth caduca**: genera uno nuevo antes de esa fecha, actualiza `airflow.env` y ejecuta `docker compose up -d`.
+- **Si no llega una alerta**: busca `Callback failed` en los logs de `airflow-dag-processor`, que es quien envía el correo. Si cambias la contraseña de tu cuenta de Google, la de aplicación deja de servir y hay que crear otra.
