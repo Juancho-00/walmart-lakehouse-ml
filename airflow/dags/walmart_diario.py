@@ -3,11 +3,22 @@ from datetime import timedelta
 
 import pendulum
 from airflow.providers.databricks.operators.databricks import DatabricksRunNowOperator
+from airflow.providers.smtp.notifications.smtp import SmtpNotifier
 from airflow.providers.standard.operators.bash import BashOperator
 from airflow.sdk import dag
 
 DBT = "/opt/dbt-venv/bin/dbt"
 DBT_DIR = "/opt/airflow/dbt/walmart_dbt"
+
+avisar_fallo = SmtpNotifier(
+    to=os.environ["ALERTAS_DESTINO"],
+    subject="[Airflow] Falló {{ dag.dag_id }} en {{ ti.task_id }}",
+    html_content="""
+    <p>El DAG <b>{{ dag.dag_id }}</b> falló en la tarea <b>{{ ti.task_id }}</b>.</p>
+    <p>Corrida: {{ run_id }}</p>
+    <p><a href="{{ ti.log_url }}">Ver el log</a> (con Airflow encendido)</p>
+    """,
+)
 
 
 def tarea_databricks(task_id: str, env_var_job_id: str) -> DatabricksRunNowOperator:
@@ -30,6 +41,7 @@ def tarea_dbt(task_id: str, comando: str) -> BashOperator:
     start_date=pendulum.datetime(2026, 12, 23, tz="America/Bogota"),
     catchup=False,
     max_active_runs=1,
+    on_failure_callback=avisar_fallo,
     tags=["walmart"],
 )
 def walmart_diario():
